@@ -41,5 +41,24 @@
         { "name": "Coppa Italia Serie C", "nTier": true, "teams": 60, "major": false }
       ]
     }
+  ],
+  "womenLeagues": [
+    {
+      "name": "Serie A / B Femminile",
+      "group": true,
+      "children": [
+        { "name": "Serie A Femminile", "gTier": 1, "teams": 10, "major": true },
+        { "name": "Serie B Femminile", "gTier": 2, "teams": 14, "major": false },
+        { "name": "Serie C Femminile", "gTier": 3, "teams": 40, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Coppa Italia Femminile", "nTier": true, "teams": 24, "major": true },
+        { "name": "Supercoppa Italiana Femminile", "nTier": true, "teams": 2, "major": false }
+      ]
+    }
   ]
 }
