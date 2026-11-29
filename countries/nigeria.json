@@ -1,0 +1,14 @@
+{
+  "country": "ナイジェリア",
+  "flag": "🇳🇬",
+  "leagues": [
+    {
+      "name": "NFF",
+      "group": true,
+      "children": [
+        { "name": "NPFL", "gTier": 1, "teams": 20, "major": true },
+        { "name": "Nigeria National League", "gTier": 2, "teams": 40, "major": false }
+      ]
+    }
+  ]
+}
