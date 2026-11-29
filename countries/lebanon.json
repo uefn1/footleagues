@@ -1,8 +1,23 @@
 {
   "country": "レバノン",
   "flag": "🇱🇧",
-  "leagues": [{ "name": "FLFA", "group": true, "children": [
-    { "name": "Premier League", "gTier": 1, "teams": 12, "major": true },
-    { "name": "Second Division", "gTier": 2, "teams": 12, "major": false }
-  ] }]
+  "leagues": [
+    {
+      "name": "全国リーグ",
+      "group": true,
+      "children": [
+        { "name": "Premier League", "gTier": 1, "teams": 12, "major": true },
+        { "name": "Second Division", "gTier": 2, "teams": 12, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "FA Cup", "nTier": true, "teams": 16, "major": true },
+        { "name": "Elite Cup", "nTier": true, "teams": 6, "major": false },
+        { "name": "Super Cup", "nTier": true, "teams": 2, "major": false }
+      ]
+    }
+  ]
 }
