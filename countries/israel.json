@@ -1,0 +1,14 @@
+{
+  "country": "イスラエル",
+  "flag": "🇮🇱",
+  "leagues": [
+    {
+      "name": "IFA",
+      "group": true,
+      "children": [
+        { "name": "Ligat Ha'Al", "gTier": 1, "teams": 14, "major": true },
+        { "name": "Liga Leumit", "gTier": 2, "teams": 16, "major": false }
+      ]
+    }
+  ]
+}
