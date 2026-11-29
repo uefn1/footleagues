@@ -3,12 +3,29 @@
   "flag": "🇨🇭",
   "leagues": [
     {
-      "name": "Swiss pyramid",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "Super League", "gTier": 1, "teams": 12, "major": true },
         { "name": "Challenge League", "gTier": 2, "teams": 10, "major": false },
-        { "name": "Promotion League", "gTier": 3, "teams": 18, "major": false }
+        { "name": "Promotion League", "gTier": 3, "teams": 18, "major": false },
+        { "name": "1. Liga Classic", "gTier": 4, "teams": 48, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Swiss Cup", "nTier": true, "teams": 64, "major": true }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Women's Super League", "gTier": 1, "teams": 10, "major": true }
       ]
     }
   ]
