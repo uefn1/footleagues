@@ -2,7 +2,9 @@
   "country": "ポルトガル",
   "flag": "🇵🇹",
   "leagues": [
-    { "name": "Primeira Liga", "tier": 1, "teams": 18 },
-    { "name": "Liga Portugal 2", "tier": 2, "teams": 18 }
+    { "name": "Primeira Liga", "tier": 1, "teams": 18, "major": true },
+    { "name": "Liga Portugal 2", "tier": 2, "teams": 18, "major": false },
+    { "name": "Liga 3", "tier": 3, "teams": 20, "major": false },
+    { "name": "Campeonato de Portugal", "tier": 4, "teams": 56, "major": false }
   ]
 }
