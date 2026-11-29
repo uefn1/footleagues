@@ -3,19 +3,43 @@
   "flag": "🇦🇷",
   "leagues": [
     {
-      "name": "AF A",
+      "name": "1部・2部",
       "group": true,
       "children": [
-        { "name": "Liga Profesional", "gTier": 1, "teams": 28, "major": true },
+        { "name": "Liga Profesional de Fútbol", "gTier": 1, "teams": 30, "major": true },
         { "name": "Primera Nacional", "gTier": 2, "teams": 38, "major": false }
       ]
     },
     {
-      "name": "3部相当",
+      "name": "3部",
       "group": true,
       "children": [
         { "name": "Primera B Metropolitana", "nTier": true, "teams": 17, "major": false },
         { "name": "Torneo Federal A", "nTier": true, "teams": 38, "major": false }
+      ]
+    },
+    {
+      "name": "4部",
+      "group": true,
+      "children": [
+        { "name": "Primera C", "nTier": true, "teams": 20, "major": false },
+        { "name": "Torneo Regional Federal Amateur", "nTier": true, "teams": 200, "major": false }
+      ]
+    },
+    {
+      "name": "5部（首都圏）",
+      "group": true,
+      "children": [
+        { "name": "Primera D", "gTier": 1, "teams": 11, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Copa Argentina", "nTier": true, "teams": 64, "major": true },
+        { "name": "Copa de la Liga Profesional", "nTier": true, "teams": 30, "major": true },
+        { "name": "Trofeo de Campeones", "nTier": true, "teams": 2, "major": false }
       ]
     }
   ]
