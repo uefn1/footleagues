@@ -32,14 +32,23 @@
       ]
     },
     {
-      "name": "ユース・年齢制限",
+      "name": "年齢制限 MLS NEXT",
       "group": true,
       "children": [
-        { "name": "MLS NEXT（U-13〜U-19）", "gTier": 1, "teams": 150, "major": true },
-        { "name": "MLS NEXT Pro（ユース経路）", "nTier": true, "teams": 29, "major": false },
-        { "name": "USL Academy", "nTier": true, "teams": 80, "major": false },
+        { "name": "MLS NEXT U-19", "gTier": 1, "teams": 80, "major": true },
+        { "name": "MLS NEXT U-17", "gTier": 1, "teams": 80, "major": true },
+        { "name": "MLS NEXT U-16 / U-15", "gTier": 2, "teams": 100, "major": false },
+        { "name": "MLS NEXT U-14 / U-13", "gTier": 3, "teams": 100, "major": false }
+      ]
+    },
+    {
+      "name": "年齢制限 大学・アカデミー",
+      "group": true,
+      "children": [
         { "name": "NCAA Division I Men's Soccer", "nTier": true, "teams": 200, "major": true },
-        { "name": "NCAA Division II / III", "nTier": true, "teams": 400, "major": false }
+        { "name": "NCAA Division II / III", "nTier": true, "teams": 400, "major": false },
+        { "name": "USL Academy", "nTier": true, "teams": 80, "major": false },
+        { "name": "ECNL / Girls Academy", "nTier": true, "teams": 150, "major": false }
       ]
     },
     {
