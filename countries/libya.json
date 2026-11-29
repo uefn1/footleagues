@@ -1,0 +1,7 @@
+{
+  "country": "リビア",
+  "flag": "🇱🇾",
+  "leagues": [{ "name": "LFF", "group": true, "children": [
+    { "name": "Premier League", "gTier": 1, "teams": 20, "major": true }
+  ] }]
+}
