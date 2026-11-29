@@ -1,0 +1,14 @@
+{
+  "country": "香港",
+  "flag": "🇭🇰",
+  "leagues": [
+    {
+      "name": "HKFA",
+      "group": true,
+      "children": [
+        { "name": "Hong Kong Premier League", "gTier": 1, "teams": 10, "major": true },
+        { "name": "First Division", "gTier": 2, "teams": 14, "major": false }
+      ]
+    }
+  ]
+}
