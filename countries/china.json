@@ -2,7 +2,8 @@
   "country": "中国",
   "flag": "🇨🇳",
   "leagues": [
-    { "name": "中超聯賽 (CSL)", "tier": 1, "teams": 16 },
-    { "name": "中甲聯賽", "tier": 2, "teams": 16 }
+    { "name": "中超聯賽 (CSL)", "tier": 1, "teams": 16, "major": true },
+    { "name": "中甲聯賽", "tier": 2, "teams": 16, "major": false },
+    { "name": "中乙聯賽", "tier": 3, "teams": 20, "major": false }
   ]
 }
