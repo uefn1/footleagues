@@ -1,0 +1,7 @@
+{
+  "country": "赤道ギニア",
+  "flag": "🇬🇶",
+  "leagues": [{ "name": "FEGUIFUT", "group": true, "children": [
+    { "name": "Primera División", "gTier": 1, "teams": 12, "major": true }
+  ] }]
+}
