@@ -3,11 +3,29 @@
   "flag": "🇺🇿",
   "leagues": [
     {
-      "name": "UFA",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "Uzbekistan Super League", "gTier": 1, "teams": 14, "major": true },
-        { "name": "Pro League", "gTier": 2, "teams": 16, "major": false }
+        { "name": "Pro League", "gTier": 2, "teams": 16, "major": false },
+        { "name": "First League", "gTier": 3, "teams": 20, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Uzbekistan Cup", "nTier": true, "teams": 32, "major": true },
+        { "name": "Uzbekistan Super Cup", "nTier": true, "teams": 2, "major": false }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Uzbekistan Women's League", "gTier": 1, "teams": 10, "major": true }
       ]
     }
   ]
