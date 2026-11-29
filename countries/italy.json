@@ -19,17 +19,28 @@
       ]
     },
     {
-      "name": "Eccellenza（5部）",
+      "name": "Eccellenza（5部・地域）",
       "group": true,
       "children": [
-        { "name": "Eccellenza（各州）", "nTier": true, "teams": 480, "major": false }
+        { "name": "Eccellenza Lombardia", "nTier": true, "teams": 32, "major": false },
+        { "name": "Eccellenza Lazio", "nTier": true, "teams": 32, "major": false },
+        { "name": "Eccellenza Campania", "nTier": true, "teams": 32, "major": false },
+        { "name": "Eccellenza Sicilia", "nTier": true, "teams": 32, "major": false },
+        { "name": "Eccellenza Toscana", "nTier": true, "teams": 32, "major": false },
+        { "name": "Eccellenza Veneto", "nTier": true, "teams": 32, "major": false },
+        { "name": "Eccellenza Piemonte-Valle d'Aosta", "nTier": true, "teams": 32, "major": false },
+        { "name": "Eccellenza Emilia-Romagna", "nTier": true, "teams": 32, "major": false },
+        { "name": "Eccellenza Puglia", "nTier": true, "teams": 16, "major": false },
+        { "name": "その他州 Eccellenza", "nTier": true, "teams": 200, "major": false }
       ]
     },
     {
-      "name": "Promozione（6部）",
+      "name": "Promozione / 1ª Categoria（6部以下）",
       "group": true,
       "children": [
-        { "name": "Promozione（各州）", "nTier": true, "teams": 800, "major": false }
+        { "name": "Promozione（各州）", "nTier": true, "teams": 800, "major": false },
+        { "name": "Prima Categoria", "nTier": true, "teams": 1200, "major": false },
+        { "name": "Seconda Categoria", "nTier": true, "teams": 2000, "major": false }
       ]
     },
     {
