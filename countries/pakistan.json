@@ -1,0 +1,7 @@
+{
+  "country": "パキスタン",
+  "flag": "🇵🇰",
+  "leagues": [{ "name": "PFF", "group": true, "children": [
+    { "name": "Pakistan Premier League", "gTier": 1, "teams": 12, "major": true }
+  ] }]
+}
