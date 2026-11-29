@@ -18,7 +18,7 @@
       ]
     },
     {
-      "name": "Regionalliga",
+      "name": "Regionalliga（4部）",
       "group": true,
       "children": [
         { "name": "Regionalliga Nord", "nTier": true, "teams": 18, "major": false },
@@ -26,6 +26,32 @@
         { "name": "Regionalliga West", "nTier": true, "teams": 18, "major": false },
         { "name": "Regionalliga Südwest", "nTier": true, "teams": 18, "major": false },
         { "name": "Regionalliga Bayern", "nTier": true, "teams": 18, "major": false }
+      ]
+    },
+    {
+      "name": "Oberliga（5部）",
+      "group": true,
+      "children": [
+        { "name": "Oberliga Niedersachsen", "nTier": true, "teams": 18, "major": false },
+        { "name": "Oberliga Hamburg", "nTier": true, "teams": 18, "major": false },
+        { "name": "Oberliga Schleswig-Holstein", "nTier": true, "teams": 16, "major": false },
+        { "name": "Oberliga Bremen", "nTier": true, "teams": 16, "major": false },
+        { "name": "Oberliga Nordost", "nTier": true, "teams": 32, "major": false },
+        { "name": "Oberliga Westfalen", "nTier": true, "teams": 18, "major": false },
+        { "name": "Oberliga Mittelrhein", "nTier": true, "teams": 16, "major": false },
+        { "name": "Oberliga Niederrhein", "nTier": true, "teams": 18, "major": false },
+        { "name": "Oberliga Rheinland-Pfalz/Saar", "nTier": true, "teams": 18, "major": false },
+        { "name": "Oberliga Hessen", "nTier": true, "teams": 18, "major": false },
+        { "name": "Oberliga Baden-Württemberg", "nTier": true, "teams": 18, "major": false },
+        { "name": "Bayernliga", "nTier": true, "teams": 36, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "DFB-Pokal", "nTier": true, "teams": 64, "major": true },
+        { "name": "DFL-Supercup", "nTier": true, "teams": 2, "major": false }
       ]
     }
   ]
