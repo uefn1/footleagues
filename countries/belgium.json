@@ -3,12 +3,37 @@
   "flag": "🇧🇪",
   "leagues": [
     {
-      "name": "Belgian pyramid",
+      "name": "プロ",
       "group": true,
       "children": [
-        { "name": "Pro League", "gTier": 1, "teams": 16, "major": true },
-        { "name": "Challenger Pro League", "gTier": 2, "teams": 16, "major": false },
-        { "name": "Nationale 1", "gTier": 3, "teams": 16, "major": false }
+        { "name": "Belgian Pro League", "gTier": 1, "teams": 16, "major": true },
+        { "name": "Challenger Pro League", "gTier": 2, "teams": 16, "major": false }
+      ]
+    },
+    {
+      "name": "アマチュア上位",
+      "group": true,
+      "children": [
+        { "name": "Nationale 1", "gTier": 1, "teams": 16, "major": false },
+        { "name": "Division 2 ACFF/VV", "gTier": 2, "teams": 32, "major": false },
+        { "name": "Division 3 ACFF/VV", "gTier": 3, "teams": 64, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Belgian Cup", "nTier": true, "teams": 64, "major": true },
+        { "name": "Belgian Super Cup", "nTier": true, "teams": 2, "major": false }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Belgian Women's Super League", "gTier": 1, "teams": 8, "major": true }
       ]
     }
   ]
