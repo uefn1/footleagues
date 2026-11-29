@@ -1,0 +1,8 @@
+{
+  "country": "ベルギー",
+  "flag": "🇧🇪",
+  "leagues": [
+    { "name": "Pro League", "tier": 1, "teams": 16 },
+    { "name": "Challenger Pro League", "tier": 2, "teams": 16 }
+  ]
+}
