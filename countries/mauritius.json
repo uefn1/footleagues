@@ -1,0 +1,7 @@
+{
+  "country": "モーリシャス",
+  "flag": "🇲🇺",
+  "leagues": [{ "name": "MFA", "group": true, "children": [
+    { "name": "Premier League", "gTier": 1, "teams": 10, "major": true }
+  ] }]
+}
