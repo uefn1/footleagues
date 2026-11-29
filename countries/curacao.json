@@ -1,0 +1,7 @@
+{
+  "country": "キュラソー",
+  "flag": "🇨🇼",
+  "leagues": [{ "name": "FFK", "group": true, "children": [
+    { "name": "Sekshon Pagá", "gTier": 1, "teams": 10, "major": true }
+  ] }]
+}
