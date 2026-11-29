@@ -20,6 +20,15 @@
       ]
     },
     {
+      "name": "年齢制限 U21 / U18",
+      "group": true,
+      "children": [
+        { "name": "Reserve Pro League / U21", "gTier": 1, "teams": 16, "major": true },
+        { "name": "U18 Pro League", "gTier": 1, "teams": 16, "major": true },
+        { "name": "U16 / U15 National", "nTier": true, "teams": 32, "major": false }
+      ]
+    },
+    {
       "name": "カップ戦",
       "group": true,
       "children": [
