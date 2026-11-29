@@ -39,6 +39,15 @@
       ]
     },
     {
+      "name": "ユース・年齢制限",
+      "group": true,
+      "children": [
+        { "name": "K League U18 / Youth", "gTier": 1, "teams": 20, "major": true },
+        { "name": "全国高校サッカー選手権（韓国）", "nTier": true, "teams": 48, "major": false },
+        { "name": "大学サッカー連盟リーグ", "nTier": true, "teams": 60, "major": false }
+      ]
+    },
+    {
       "name": "カップ戦",
       "group": true,
       "children": [
