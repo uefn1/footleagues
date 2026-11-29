@@ -1,0 +1,14 @@
+{
+  "country": "カタール",
+  "flag": "🇶🇦",
+  "leagues": [
+    {
+      "name": "QFA",
+      "group": true,
+      "children": [
+        { "name": "Qatar Stars League", "gTier": 1, "teams": 12, "major": true },
+        { "name": "Qatari Second Division", "gTier": 2, "teams": 8, "major": false }
+      ]
+    }
+  ]
+}
