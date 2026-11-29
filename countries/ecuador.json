@@ -3,11 +3,26 @@
   "flag": "🇪🇨",
   "leagues": [
     {
-      "name": "FEF",
+      "name": "プロリーグ",
       "group": true,
       "children": [
-        { "name": "Serie A", "gTier": 1, "teams": 16, "major": true },
-        { "name": "Serie B", "gTier": 2, "teams": 10, "major": false }
+        { "name": "LigaPro Serie A", "gTier": 1, "teams": 16, "major": true },
+        { "name": "LigaPro Serie B", "gTier": 2, "teams": 10, "major": false }
+      ]
+    },
+    {
+      "name": "アマチュア",
+      "group": true,
+      "children": [
+        { "name": "Segunda Categoría", "gTier": 1, "teams": 22, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Copa Ecuador", "nTier": true, "teams": 48, "major": true },
+        { "name": "Supercopa Ecuador", "nTier": true, "teams": 2, "major": false }
       ]
     }
   ]
