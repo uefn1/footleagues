@@ -3,11 +3,30 @@
   "flag": "🇮🇱",
   "leagues": [
     {
-      "name": "IFA",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "Ligat Ha'Al", "gTier": 1, "teams": 14, "major": true },
-        { "name": "Liga Leumit", "gTier": 2, "teams": 16, "major": false }
+        { "name": "Liga Leumit", "gTier": 2, "teams": 16, "major": false },
+        { "name": "Liga Alef", "gTier": 3, "teams": 32, "major": false },
+        { "name": "Liga Bet", "gTier": 4, "teams": 64, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Israel State Cup", "nTier": true, "teams": 64, "major": true },
+        { "name": "Toto Cup", "nTier": true, "teams": 28, "major": false }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Ligat Nashim", "gTier": 1, "teams": 8, "major": true }
       ]
     }
   ]
