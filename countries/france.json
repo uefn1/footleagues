@@ -45,12 +45,21 @@
       ]
     },
     {
-      "name": "ユース・年齢制限",
+      "name": "年齢制限 U19 / U17",
       "group": true,
       "children": [
         { "name": "Championnat National U19", "gTier": 1, "teams": 56, "major": true },
         { "name": "Championnat National U17", "gTier": 1, "teams": 56, "major": true },
         { "name": "Coupe Gambardella（U-18）", "nTier": true, "teams": 500, "major": true }
+      ]
+    },
+    {
+      "name": "年齢制限 U15 以下",
+      "group": true,
+      "children": [
+        { "name": "Championnat National U15", "nTier": true, "teams": 48, "major": false },
+        { "name": "Régional U15 / U14", "nTier": true, "teams": 200, "major": false },
+        { "name": "U13 / U11 地域リーグ", "nTier": true, "teams": 400, "major": false }
       ]
     },
     {
