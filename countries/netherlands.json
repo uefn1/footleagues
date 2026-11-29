@@ -2,7 +2,9 @@
   "country": "オランダ",
   "flag": "🇳🇱",
   "leagues": [
-    { "name": "Eredivisie", "tier": 1, "teams": 18 },
-    { "name": "Eerste Divisie", "tier": 2, "teams": 20 }
+    { "name": "Eredivisie", "tier": 1, "teams": 18, "major": true },
+    { "name": "Eerste Divisie", "tier": 2, "teams": 20, "major": false },
+    { "name": "Tweede Divisie", "tier": 3, "teams": 18, "major": false },
+    { "name": "Derde Divisie", "tier": 4, "teams": 36, "major": false }
   ]
 }
