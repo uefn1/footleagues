@@ -45,6 +45,15 @@
       ]
     },
     {
+      "name": "ユース・年齢制限",
+      "group": true,
+      "children": [
+        { "name": "Championnat National U19", "gTier": 1, "teams": 56, "major": true },
+        { "name": "Championnat National U17", "gTier": 1, "teams": 56, "major": true },
+        { "name": "Coupe Gambardella（U-18）", "nTier": true, "teams": 500, "major": true }
+      ]
+    },
+    {
       "name": "カップ戦",
       "group": true,
       "children": [
