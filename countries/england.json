@@ -58,5 +58,24 @@
         { "name": "Community Shield", "nTier": true, "teams": 2, "major": false }
       ]
     }
+  ],
+  "womenLeagues": [
+    {
+      "name": "WSL / Championship",
+      "group": true,
+      "children": [
+        { "name": "Barclays Women's Super League", "gTier": 1, "teams": 12, "major": true },
+        { "name": "Women's Championship", "gTier": 2, "teams": 12, "major": false },
+        { "name": "FA Women's National League", "gTier": 3, "teams": 48, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Women's FA Cup", "nTier": true, "teams": 400, "major": true },
+        { "name": "FA Women's League Cup", "nTier": true, "teams": 24, "major": false }
+      ]
+    }
   ]
 }
