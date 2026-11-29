@@ -1,0 +1,7 @@
+{
+  "country": "トルクメニスタン",
+  "flag": "🇹🇲",
+  "leagues": [{ "name": "TFF", "group": true, "children": [
+    { "name": "Ýokary Liga", "gTier": 1, "teams": 9, "major": true }
+  ] }]
+}
