@@ -1,0 +1,7 @@
+{
+  "country": "東ティモール",
+  "flag": "🇹🇱",
+  "leagues": [{ "name": "FFTL", "group": true, "children": [
+    { "name": "Liga Futebol Amadora", "gTier": 1, "teams": 8, "major": true }
+  ] }]
+}
