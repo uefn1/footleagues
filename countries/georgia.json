@@ -1,8 +1,23 @@
 {
   "country": "ジョージア",
   "flag": "🇬🇪",
-  "leagues": [{ "name": "GFF", "group": true, "children": [
-    { "name": "Erovnuli Liga", "gTier": 1, "teams": 10, "major": true },
-    { "name": "Erovnuli Liga 2", "gTier": 2, "teams": 10, "major": false }
-  ] }]
+  "leagues": [
+    {
+      "name": "全国リーグ",
+      "group": true,
+      "children": [
+        { "name": "Erovnuli Liga", "gTier": 1, "teams": 10, "major": true },
+        { "name": "Erovnuli Liga 2", "gTier": 2, "teams": 10, "major": false },
+        { "name": "Liga 3", "gTier": 3, "teams": 16, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Georgian Cup", "nTier": true, "teams": 32, "major": true },
+        { "name": "Super Cup", "nTier": true, "teams": 2, "major": false }
+      ]
+    }
+  ]
 }
