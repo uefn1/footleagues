@@ -3,7 +3,7 @@
   "flag": "🇳🇱",
   "leagues": [
     {
-      "name": "Eredivisie 系",
+      "name": "プロ",
       "group": true,
       "children": [
         { "name": "Eredivisie", "gTier": 1, "teams": 18, "major": true },
@@ -11,11 +11,29 @@
       ]
     },
     {
-      "name": "アマチュア",
+      "name": "アマチュア上位",
       "group": true,
       "children": [
         { "name": "Tweede Divisie", "gTier": 1, "teams": 18, "major": false },
-        { "name": "Derde Divisie", "gTier": 2, "teams": 36, "major": false }
+        { "name": "Derde Divisie", "gTier": 2, "teams": 36, "major": false },
+        { "name": "Vierde Divisie", "gTier": 3, "teams": 64, "major": false }
+      ]
+    },
+    {
+      "name": "Hoofdklasse 以下",
+      "group": true,
+      "children": [
+        { "name": "Hoofdklasse", "nTier": true, "teams": 96, "major": false },
+        { "name": "Eerste Klasse", "nTier": true, "teams": 200, "major": false },
+        { "name": "Tweede Klasse 以下", "nTier": true, "teams": 1000, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "KNVB Beker", "nTier": true, "teams": 110, "major": true },
+        { "name": "Johan Cruijff Schaal", "nTier": true, "teams": 2, "major": false }
       ]
     }
   ]
