@@ -3,11 +3,28 @@
   "flag": "🇬🇹",
   "leagues": [
     {
-      "name": "FENAFUTG",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "Liga Nacional", "gTier": 1, "teams": 12, "major": true },
-        { "name": "Primera División", "gTier": 2, "teams": 20, "major": false }
+        { "name": "Primera División", "gTier": 2, "teams": 20, "major": false },
+        { "name": "Segunda División", "gTier": 3, "teams": 40, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Copa de Guatemala", "nTier": true, "teams": 16, "major": true }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Liga Nacional Femenina", "gTier": 1, "teams": 10, "major": true }
       ]
     }
   ]
