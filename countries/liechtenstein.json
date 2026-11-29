@@ -1,0 +1,7 @@
+{
+  "country": "リヒテンシュタイン",
+  "flag": "🇱🇮",
+  "leagues": [{ "name": "LFV", "group": true, "children": [
+    { "name": "Liechtenstein clubs (Swiss system)", "nTier": true, "teams": 7, "major": true }
+  ] }]
+}
