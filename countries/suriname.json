@@ -1,0 +1,7 @@
+{
+  "country": "スリナム",
+  "flag": "🇸🇷",
+  "leagues": [{ "name": "SVB", "group": true, "children": [
+    { "name": "Eerste Divisie", "gTier": 1, "teams": 12, "major": true }
+  ] }]
+}
