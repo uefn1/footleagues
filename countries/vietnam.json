@@ -3,11 +3,30 @@
   "flag": "🇻🇳",
   "leagues": [
     {
-      "name": "VFF",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "V.League 1", "gTier": 1, "teams": 14, "major": true },
-        { "name": "V.League 2", "gTier": 2, "teams": 12, "major": false }
+        { "name": "V.League 2", "gTier": 2, "teams": 12, "major": false },
+        { "name": "Second Division", "gTier": 3, "teams": 16, "major": false },
+        { "name": "Third Division", "gTier": 4, "teams": 20, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Vietnamese Cup", "nTier": true, "teams": 24, "major": true },
+        { "name": "Vietnamese Super Cup", "nTier": true, "teams": 2, "major": false }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Vietnamese Women's National League", "gTier": 1, "teams": 8, "major": true }
       ]
     }
   ]
