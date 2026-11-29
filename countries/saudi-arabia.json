@@ -2,7 +2,8 @@
   "country": "サウジアラビア",
   "flag": "🇸🇦",
   "leagues": [
-    { "name": "Saudi Pro League", "tier": 1, "teams": 18 },
-    { "name": "First Division League", "tier": 2, "teams": 18 }
+    { "name": "Saudi Pro League", "tier": 1, "teams": 18, "major": true },
+    { "name": "First Division League", "tier": 2, "teams": 18, "major": false },
+    { "name": "Second Division League", "tier": 3, "teams": 32, "major": false }
   ]
 }
