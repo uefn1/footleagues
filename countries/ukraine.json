@@ -2,8 +2,14 @@
   "country": "ウクライナ",
   "flag": "🇺🇦",
   "leagues": [
-    { "name": "Ukrainian Premier League", "tier": 1, "teams": 16, "major": true },
-    { "name": "Persha Liga", "tier": 2, "teams": 16, "major": false },
-    { "name": "Druha Liga", "tier": 3, "teams": 20, "major": false }
+    {
+      "name": "Ukrainian pyramid",
+      "group": true,
+      "children": [
+        { "name": "Ukrainian Premier League", "gTier": 1, "teams": 16, "major": true },
+        { "name": "Persha Liga", "gTier": 2, "teams": 16, "major": false },
+        { "name": "Druha Liga", "gTier": 3, "teams": 20, "major": false }
+      ]
+    }
   ]
 }
