@@ -1,0 +1,8 @@
+{
+  "country": "ロシア",
+  "flag": "🇷🇺",
+  "leagues": [
+    { "name": "Russian Premier League", "tier": 1, "teams": 16 },
+    { "name": "First League", "tier": 2, "teams": 18 }
+  ]
+}
