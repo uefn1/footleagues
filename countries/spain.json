@@ -6,17 +6,37 @@
       "name": "LaLiga",
       "group": true,
       "children": [
-        { "name": "LaLiga", "gTier": 1, "teams": 20, "major": true },
+        { "name": "LaLiga EA Sports", "gTier": 1, "teams": 20, "major": true },
         { "name": "LaLiga Hypermotion", "gTier": 2, "teams": 22, "major": false }
       ]
     },
     {
-      "name": "RFEF",
+      "name": "RFEF（3〜5部）",
       "group": true,
       "children": [
         { "name": "Primera Federación", "gTier": 1, "teams": 40, "major": false },
         { "name": "Segunda Federación", "gTier": 2, "teams": 90, "major": false },
         { "name": "Tercera Federación", "gTier": 3, "teams": 324, "major": false }
+      ]
+    },
+    {
+      "name": "地域 Preferente（6部）",
+      "group": true,
+      "children": [
+        { "name": "Preferente de Madrid", "nTier": true, "teams": 36, "major": false },
+        { "name": "Preferente de Cataluña", "nTier": true, "teams": 40, "major": false },
+        { "name": "Preferente de Andalucía", "nTier": true, "teams": 48, "major": false },
+        { "name": "Preferente de Valencia", "nTier": true, "teams": 36, "major": false },
+        { "name": "その他自治州 Preferente", "nTier": true, "teams": 400, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Copa del Rey", "nTier": true, "teams": 126, "major": true },
+        { "name": "Supercopa de España", "nTier": true, "teams": 4, "major": true },
+        { "name": "Copa Federación", "nTier": true, "teams": 32, "major": false }
       ]
     }
   ]
