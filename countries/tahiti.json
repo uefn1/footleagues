@@ -1,0 +1,7 @@
+{
+  "country": "タヒチ",
+  "flag": "🇵🇫",
+  "leagues": [{ "name": "FTF", "group": true, "children": [
+    { "name": "Ligue 1 Vini", "gTier": 1, "teams": 10, "major": true }
+  ] }]
+}
