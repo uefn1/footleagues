@@ -2,7 +2,10 @@
   "country": "オーストリア",
   "flag": "🇦🇹",
   "leagues": [
-    { "name": "Bundesliga", "tier": 1, "teams": 12 },
-    { "name": "2. Liga", "tier": 2, "teams": 16 }
+    { "name": "Bundesliga", "tier": 1, "teams": 12, "major": true },
+    { "name": "2. Liga", "tier": 2, "teams": 16, "major": false },
+    { "name": "Regionalliga Ost", "tier": 3, "teams": 16, "major": false },
+    { "name": "Regionalliga Mitte", "tier": 3, "teams": 16, "major": false },
+    { "name": "Regionalliga West", "tier": 3, "teams": 16, "major": false }
   ]
 }
