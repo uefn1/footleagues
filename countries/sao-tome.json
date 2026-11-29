@@ -1,0 +1,7 @@
+{
+  "country": "サントメ・プリンシペ",
+  "flag": "🇸🇹",
+  "leagues": [{ "name": "FPF", "group": true, "children": [
+    { "name": "Campeonato Nacional", "gTier": 1, "teams": 12, "major": true }
+  ] }]
+}
