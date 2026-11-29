@@ -54,5 +54,23 @@
         { "name": "DFL-Supercup", "nTier": true, "teams": 2, "major": false }
       ]
     }
+  ],
+  "womenLeagues": [
+    {
+      "name": "Frauen-Bundesliga",
+      "group": true,
+      "children": [
+        { "name": "Frauen-Bundesliga", "gTier": 1, "teams": 12, "major": true },
+        { "name": "2. Frauen-Bundesliga", "gTier": 2, "teams": 14, "major": false },
+        { "name": "Regionalliga Frauen", "gTier": 3, "teams": 50, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "DFB-Pokal Frauen", "nTier": true, "teams": 48, "major": true }
+      ]
+    }
   ]
 }
