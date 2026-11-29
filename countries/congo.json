@@ -1,0 +1,7 @@
+{
+  "country": "コンゴ共和国",
+  "flag": "🇨🇬",
+  "leagues": [{ "name": "FECOFOOT", "group": true, "children": [
+    { "name": "Ligue 1", "gTier": 1, "teams": 14, "major": true }
+  ] }]
+}
