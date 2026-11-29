@@ -1,0 +1,7 @@
+{
+  "country": "タジキスタン",
+  "flag": "🇹🇯",
+  "leagues": [{ "name": "FFT", "group": true, "children": [
+    { "name": "Vysshaya Liga", "gTier": 1, "teams": 10, "major": true }
+  ] }]
+}
