@@ -1,0 +1,7 @@
+{
+  "country": "ソマリア",
+  "flag": "🇸🇴",
+  "leagues": [{ "name": "SFF", "group": true, "children": [
+    { "name": "Somali First Division", "gTier": 1, "teams": 12, "major": true }
+  ] }]
+}
