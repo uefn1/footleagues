@@ -1,7 +1,21 @@
 {
   "country": "ミャンマー",
   "flag": "🇲🇲",
-  "leagues": [{ "name": "MFF", "group": true, "children": [
-    { "name": "Myanmar National League", "gTier": 1, "teams": 12, "major": true }
-  ] }]
+  "leagues": [
+    {
+      "name": "全国リーグ",
+      "group": true,
+      "children": [
+        { "name": "Myanmar National League", "gTier": 1, "teams": 12, "major": true },
+        { "name": "MNL-2", "gTier": 2, "teams": 12, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "General Aung San Shield", "nTier": true, "teams": 16, "major": true }
+      ]
+    }
+  ]
 }
