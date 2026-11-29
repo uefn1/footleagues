@@ -1,0 +1,14 @@
+{
+  "country": "マレーシア",
+  "flag": "🇲🇾",
+  "leagues": [
+    {
+      "name": "FAM",
+      "group": true,
+      "children": [
+        { "name": "Malaysia Super League", "gTier": 1, "teams": 13, "major": true },
+        { "name": "Malaysia A1 Semi-Pro", "gTier": 2, "teams": 16, "major": false }
+      ]
+    }
+  ]
+}
