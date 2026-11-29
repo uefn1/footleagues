@@ -3,7 +3,7 @@
   "flag": "🇮🇹",
   "leagues": [
     {
-      "name": "Lega Serie A / B",
+      "name": "Serie A / B",
       "group": true,
       "children": [
         { "name": "Serie A", "gTier": 1, "teams": 20, "major": true },
@@ -11,11 +11,34 @@
       ]
     },
     {
-      "name": "Lega Pro / D",
+      "name": "Serie C / D",
       "group": true,
       "children": [
         { "name": "Serie C", "gTier": 1, "teams": 60, "major": false },
         { "name": "Serie D", "gTier": 2, "teams": 162, "major": false }
+      ]
+    },
+    {
+      "name": "Eccellenza（5部）",
+      "group": true,
+      "children": [
+        { "name": "Eccellenza（各州）", "nTier": true, "teams": 480, "major": false }
+      ]
+    },
+    {
+      "name": "Promozione（6部）",
+      "group": true,
+      "children": [
+        { "name": "Promozione（各州）", "nTier": true, "teams": 800, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Coppa Italia", "nTier": true, "teams": 44, "major": true },
+        { "name": "Supercoppa Italiana", "nTier": true, "teams": 2, "major": true },
+        { "name": "Coppa Italia Serie C", "nTier": true, "teams": 60, "major": false }
       ]
     }
   ]
