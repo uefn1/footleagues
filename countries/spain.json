@@ -1,0 +1,9 @@
+{
+  "country": "スペイン",
+  "flag": "🇪🇸",
+  "leagues": [
+    { "name": "LaLiga", "tier": 1, "teams": 20 },
+    { "name": "LaLiga Hypermotion", "tier": 2, "teams": 22 },
+    { "name": "Primera Federación", "tier": 3, "teams": 40 }
+  ]
+}
