@@ -2,9 +2,21 @@
   "country": "イタリア",
   "flag": "🇮🇹",
   "leagues": [
-    { "name": "Serie A", "tier": 1, "teams": 20, "major": true },
-    { "name": "Serie B", "tier": 2, "teams": 20, "major": false },
-    { "name": "Serie C", "tier": 3, "teams": 60, "major": false },
-    { "name": "Serie D", "tier": 4, "teams": 162, "major": false }
+    {
+      "name": "Lega Serie A / B",
+      "group": true,
+      "children": [
+        { "name": "Serie A", "tier": 1, "teams": 20, "major": true },
+        { "name": "Serie B", "tier": 2, "teams": 20, "major": false }
+      ]
+    },
+    {
+      "name": "Lega Pro / D",
+      "group": true,
+      "children": [
+        { "name": "Serie C", "tier": 3, "teams": 60, "major": false },
+        { "name": "Serie D", "tier": 4, "teams": 162, "major": false }
+      ]
+    }
   ]
 }
