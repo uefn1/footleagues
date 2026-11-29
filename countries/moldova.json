@@ -1,0 +1,8 @@
+{
+  "country": "モルドバ",
+  "flag": "🇲🇩",
+  "leagues": [{ "name": "FMF", "group": true, "children": [
+    { "name": "Super Liga", "gTier": 1, "teams": 8, "major": true },
+    { "name": "Liga 1", "gTier": 2, "teams": 12, "major": false }
+  ] }]
+}
