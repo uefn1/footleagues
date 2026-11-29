@@ -1,0 +1,7 @@
+{
+  "country": "マリ",
+  "flag": "🇲🇱",
+  "leagues": [{ "name": "FEMAFOOT", "group": true, "children": [
+    { "name": "Première Division", "gTier": 1, "teams": 16, "major": true }
+  ] }]
+}
