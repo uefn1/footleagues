@@ -1,0 +1,7 @@
+{
+  "country": "モーリタニア",
+  "flag": "🇲🇷",
+  "leagues": [{ "name": "FFRIM", "group": true, "children": [
+    { "name": "Super D1", "gTier": 1, "teams": 14, "major": true }
+  ] }]
+}
