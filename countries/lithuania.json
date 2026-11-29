@@ -1,8 +1,22 @@
 {
   "country": "リトアニア",
   "flag": "🇱🇹",
-  "leagues": [{ "name": "LFF", "group": true, "children": [
-    { "name": "A Lyga", "gTier": 1, "teams": 10, "major": true },
-    { "name": "I Lyga", "gTier": 2, "teams": 16, "major": false }
-  ] }]
+  "leagues": [
+    {
+      "name": "全国リーグ",
+      "group": true,
+      "children": [
+        { "name": "A Lyga", "gTier": 1, "teams": 10, "major": true },
+        { "name": "I Lyga", "gTier": 2, "teams": 16, "major": false },
+        { "name": "II Lyga", "gTier": 3, "teams": 20, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Lithuanian Cup", "nTier": true, "teams": 32, "major": true }
+      ]
+    }
+  ]
 }
