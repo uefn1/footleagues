@@ -1,0 +1,7 @@
+{
+  "country": "ブルキナファソ",
+  "flag": "🇧🇫",
+  "leagues": [{ "name": "FBF", "group": true, "children": [
+    { "name": "Premier League", "gTier": 1, "teams": 16, "major": true }
+  ] }]
+}
