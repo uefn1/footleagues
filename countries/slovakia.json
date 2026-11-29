@@ -1,0 +1,14 @@
+{
+  "country": "スロバキア",
+  "flag": "🇸🇰",
+  "leagues": [
+    {
+      "name": "SFZ",
+      "group": true,
+      "children": [
+        { "name": "Niké Liga", "gTier": 1, "teams": 12, "major": true },
+        { "name": "2. liga", "gTier": 2, "teams": 16, "major": false }
+      ]
+    }
+  ]
+}
