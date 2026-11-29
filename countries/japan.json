@@ -60,16 +60,35 @@
       ]
     },
     {
-      "name": "ユース・年齢制限",
+      "name": "年齢制限 U-18",
       "group": true,
       "children": [
-        { "name": "高円宮杯 JFA U-18サッカープレミアリーグ", "gTier": 1, "teams": 24, "major": true },
-        { "name": "高円宮杯 JFA U-18サッカープリンスリーグ", "gTier": 2, "teams": 100, "major": false },
-        { "name": "Jユースカップ（U-18）", "nTier": true, "teams": 40, "major": false },
-        { "name": "高円宮杯 JFA U-15サッカーリーグ", "nTier": true, "teams": 200, "major": false },
+        { "name": "高円宮杯 JFA U-18サッカープレミアリーグ EAST", "gTier": 1, "teams": 12, "major": true },
+        { "name": "高円宮杯 JFA U-18サッカープレミアリーグ WEST", "gTier": 1, "teams": 12, "major": true },
+        { "name": "高円宮杯 JFA U-18サッカープリンスリーグ（各地域）", "gTier": 2, "teams": 100, "major": false },
+        { "name": "Jユースカップ", "nTier": true, "teams": 40, "major": false },
+        { "name": "日本クラブユースサッカー選手権（U-18）", "nTier": true, "teams": 48, "major": false }
+      ]
+    },
+    {
+      "name": "年齢制限 U-15 / U-13",
+      "group": true,
+      "children": [
+        { "name": "高円宮杯 JFA U-15サッカーリーグ（各地域）", "gTier": 1, "teams": 200, "major": true },
+        { "name": "日本クラブユースサッカー選手権（U-15）", "nTier": true, "teams": 48, "major": false },
+        { "name": "JFA 全日本U-15サッカー選手権大会", "nTier": true, "teams": 48, "major": false },
+        { "name": "JFA 全日本U-13サッカー選手権大会", "nTier": true, "teams": 48, "major": false },
+        { "name": "JFA 全日本U-12サッカー選手権大会", "nTier": true, "teams": 48, "major": false }
+      ]
+    },
+    {
+      "name": "年齢制限 高校・中学",
+      "group": true,
+      "children": [
         { "name": "全国高校サッカー選手権大会", "nTier": true, "teams": 48, "major": true },
         { "name": "インターハイ（全国高校総体）", "nTier": true, "teams": 48, "major": false },
-        { "name": "クラブユース選手権（U-18 / U-15）", "nTier": true, "teams": 64, "major": false }
+        { "name": "全国高等学校総合体育大会サッカー競技大会", "nTier": true, "teams": 48, "major": false },
+        { "name": "全国中学校サッカー大会", "nTier": true, "teams": 32, "major": false }
       ]
     },
     {
@@ -100,6 +119,15 @@
       "children": [
         { "name": "地域女子リーグ", "nTier": true, "teams": 40, "major": false },
         { "name": "大学女子サッカー", "nTier": true, "teams": 24, "major": false }
+      ]
+    },
+    {
+      "name": "年齢制限 女子ユース",
+      "group": true,
+      "children": [
+        { "name": "全日本女子ユース（U-18）サッカー選手権", "nTier": true, "teams": 32, "major": true },
+        { "name": "全日本女子ユース（U-15）サッカー選手権", "nTier": true, "teams": 32, "major": false },
+        { "name": "全国高校女子サッカー選手権大会", "nTier": true, "teams": 48, "major": true }
       ]
     },
     {
