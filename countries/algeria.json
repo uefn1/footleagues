@@ -3,11 +3,29 @@
   "flag": "🇩🇿",
   "leagues": [
     {
-      "name": "FAF",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "Ligue 1", "gTier": 1, "teams": 16, "major": true },
-        { "name": "Ligue 2", "gTier": 2, "teams": 32, "major": false }
+        { "name": "Ligue 2", "gTier": 2, "teams": 32, "major": false },
+        { "name": "National", "gTier": 3, "teams": 48, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Algerian Cup", "nTier": true, "teams": 64, "major": true },
+        { "name": "Algerian Super Cup", "nTier": true, "teams": 2, "major": false }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Algerian Women's Championship", "gTier": 1, "teams": 14, "major": true }
       ]
     }
   ]
