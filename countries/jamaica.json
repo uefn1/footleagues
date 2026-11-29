@@ -1,0 +1,13 @@
+{
+  "country": "ジャマイカ",
+  "flag": "🇯🇲",
+  "leagues": [
+    {
+      "name": "JFF",
+      "group": true,
+      "children": [
+        { "name": "Jamaica Premier League", "gTier": 1, "teams": 14, "major": true }
+      ]
+    }
+  ]
+}
