@@ -1,0 +1,8 @@
+{
+  "country": "パレスチナ",
+  "flag": "🇵🇸",
+  "leagues": [{ "name": "PFA", "group": true, "children": [
+    { "name": "West Bank Premier League", "nTier": true, "teams": 12, "major": true },
+    { "name": "Gaza Strip Premier League", "nTier": true, "teams": 12, "major": true }
+  ] }]
+}
