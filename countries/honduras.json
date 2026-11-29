@@ -3,11 +3,28 @@
   "flag": "🇭🇳",
   "leagues": [
     {
-      "name": "FENAFUTH",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "Liga Nacional", "gTier": 1, "teams": 10, "major": true },
         { "name": "Liga de Ascenso", "gTier": 2, "teams": 32, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Copa Presidente", "nTier": true, "teams": 16, "major": true },
+        { "name": "Supercopa de Honduras", "nTier": true, "teams": 2, "major": false }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Liga Nacional Femenina", "gTier": 1, "teams": 10, "major": true }
       ]
     }
   ]
