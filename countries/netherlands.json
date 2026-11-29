@@ -39,6 +39,23 @@
       ]
     },
     {
+      "name": "年齢制限 U21 / U18",
+      "group": true,
+      "children": [
+        { "name": "Beloften Eredivisie / U21", "gTier": 1, "teams": 18, "major": true },
+        { "name": "Onder 18 Divisie 1", "gTier": 1, "teams": 16, "major": true },
+        { "name": "Onder 17 Divisie 1", "gTier": 1, "teams": 16, "major": false }
+      ]
+    },
+    {
+      "name": "年齢制限 U15 以下",
+      "group": true,
+      "children": [
+        { "name": "Onder 15 / Onder 14", "nTier": true, "teams": 40, "major": false },
+        { "name": "Onder 13 / Onder 12", "nTier": true, "teams": 60, "major": false }
+      ]
+    },
+    {
       "name": "カップ戦",
       "group": true,
       "children": [
