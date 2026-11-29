@@ -1,0 +1,7 @@
+{
+  "country": "バハマ",
+  "flag": "🇧🇸",
+  "leagues": [{ "name": "BFA", "group": true, "children": [
+    { "name": "BFA Senior League", "gTier": 1, "teams": 8, "major": true }
+  ] }]
+}
