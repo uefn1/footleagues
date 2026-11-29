@@ -18,6 +18,15 @@
       ]
     },
     {
+      "name": "年齢制限 Sub-20 / Sub-17",
+      "group": true,
+      "children": [
+        { "name": "Torneo Sub-20 DIMAYOR", "gTier": 1, "teams": 20, "major": true },
+        { "name": "Torneo Sub-17 DIMAYOR", "gTier": 1, "teams": 20, "major": true },
+        { "name": "Torneo Sub-15 / Sub-13", "nTier": true, "teams": 40, "major": false }
+      ]
+    },
+    {
       "name": "カップ戦",
       "group": true,
       "children": [
