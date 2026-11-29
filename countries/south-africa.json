@@ -3,11 +3,30 @@
   "flag": "🇿🇦",
   "leagues": [
     {
-      "name": "PSL",
+      "name": "プロ",
       "group": true,
       "children": [
         { "name": "Premiership", "gTier": 1, "teams": 16, "major": true },
-        { "name": "National First Division", "gTier": 2, "teams": 16, "major": false }
+        { "name": "National First Division", "gTier": 2, "teams": 16, "major": false },
+        { "name": "ABC Motsepe League", "gTier": 3, "teams": 144, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Nedbank Cup", "nTier": true, "teams": 32, "major": true },
+        { "name": "MTN 8", "nTier": true, "teams": 8, "major": false },
+        { "name": "Carling Knockout", "nTier": true, "teams": 16, "major": false }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "SAFA Women's League", "gTier": 1, "teams": 16, "major": true }
       ]
     }
   ]
