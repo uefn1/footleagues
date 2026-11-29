@@ -1,0 +1,14 @@
+{
+  "country": "ホンジュラス",
+  "flag": "🇭🇳",
+  "leagues": [
+    {
+      "name": "FENAFUTH",
+      "group": true,
+      "children": [
+        { "name": "Liga Nacional", "gTier": 1, "teams": 10, "major": true },
+        { "name": "Liga de Ascenso", "gTier": 2, "teams": 32, "major": false }
+      ]
+    }
+  ]
+}
