@@ -1,0 +1,7 @@
+{
+  "country": "オーストラリア",
+  "flag": "🇦🇺",
+  "leagues": [
+    { "name": "A-League Men", "tier": 1, "teams": 13 }
+  ]
+}
