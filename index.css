@@ -1,6 +1,6 @@
 :root {
   --bg:#0f1420; --card:#1a2233; --accent:#4fc3f7; --text:#e8ecf4; --muted:#94a3b8;
-  --major:#22c55e; --major-bg:#163226; --lower:#64748b;
+  --major:#22c55e; --major-bg:#163226; --lower:#64748b; --group:#3b82f6;
 }
 * { box-sizing:border-box; margin:0; padding:0; }
 body { font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif; background:var(--bg); color:var(--text); min-height:100vh; }
@@ -35,23 +35,36 @@ main { max-width:900px; margin:0 auto 3rem; padding:0 1rem; }
 .country-head h2 { font-size:1.1rem; flex:1; }
 .country-head .count { color:var(--muted); font-size:.85rem; }
 .country-head .chev { transition:transform .2s; color:var(--muted); }
-.country.open .chev { transform:rotate(90deg); }
+.country.open .country-head > .chev { transform:rotate(90deg); }
 .leagues {
   display:none; border:1px solid #2b3a55; border-top:none;
-  border-radius:0 0 12px 12px; padding:.5rem .7rem .7rem;
+  border-radius:0 0 12px 12px; padding:.55rem .65rem .7rem;
 }
 .country.open .leagues { display:block; }
-.section-label {
-  display:flex; align-items:center; gap:.5rem; margin:.55rem 0 .35rem;
-  font-size:.78rem; font-weight:600; letter-spacing:.04em; text-transform:uppercase;
+
+/* 階層1: 親グループ（Jリーグ など）プルダウン */
+.league-group {
+  margin-bottom:.55rem; border:1px solid #2b3a55; border-radius:10px; overflow:hidden;
 }
-.section-label.major { color:var(--major); }
-.section-label.lower { color:var(--muted); }
-.section-label .dot {
-  width:.55rem; height:.55rem; border-radius:50%;
+.league-group:last-child { margin-bottom:0; }
+.group-summary {
+  list-style:none; cursor:pointer; padding:.75rem .9rem;
+  background:linear-gradient(135deg,#1a2740,#152033);
+  display:flex; align-items:center; gap:.55rem; user-select:none;
+  border-left:3px solid var(--group);
 }
-.section-label.major .dot { background:var(--major); }
-.section-label.lower .dot { background:var(--lower); }
+.group-summary::-webkit-details-marker { display:none; }
+.group-name { font-weight:700; font-size:1rem; color:var(--text); }
+.group-meta { color:var(--muted); font-size:.82rem; }
+.group-summary .chev {
+  margin-left:auto; transition:transform .2s; color:var(--muted); font-size:.75rem;
+}
+.league-group[open] > .group-summary .chev { transform:rotate(90deg); }
+.group-body {
+  padding:.4rem .5rem .55rem; background:var(--card);
+  border-top:1px solid #22304a;
+}
+
 .league {
   padding:.65rem .6rem; border-bottom:1px solid #22304a; border-radius:8px;
 }
@@ -76,25 +89,7 @@ main { max-width:900px; margin:0 auto 3rem; padding:0 1rem; }
 .league-teams { color:var(--muted); font-size:.85rem; margin-left:auto; }
 .chip { background:#22304a; border-radius:999px; padding:.15rem .55rem; font-size:.78rem; }
 .teams { margin-top:.4rem; display:flex; flex-wrap:wrap; gap:.3rem; }
-/* 下位リーグのプルダウン */
-.tier-dropdown {
-  margin-top:.5rem; border:1px solid #2b3a55; border-radius:10px; overflow:hidden;
-}
-.tier-dropdown summary {
-  list-style:none; cursor:pointer; padding:.7rem .85rem;
-  background:#152033; display:flex; align-items:center; gap:.5rem;
-  color:var(--muted); font-size:.9rem; user-select:none;
-}
-.tier-dropdown summary::-webkit-details-marker { display:none; }
-.tier-dropdown summary .chev {
-  margin-left:auto; transition:transform .2s; font-size:.75rem;
-}
-.tier-dropdown[open] summary .chev { transform:rotate(90deg); }
-.tier-dropdown .tier-body { padding:.35rem .5rem .55rem; background:var(--card); }
-.tier-group { margin-bottom:.4rem; }
-.tier-group-label {
-  font-size:.75rem; color:var(--muted); padding:.25rem .5rem .15rem; font-weight:600;
-}
+
 .empty { text-align:center; color:var(--muted); padding:2rem; }
 .err { color:#f87171; text-align:center; padding:2rem; }
 @media (max-width:560px) {
