@@ -1,0 +1,7 @@
+{
+  "country": "英領ヴァージン諸島",
+  "flag": "🇻🇬",
+  "leagues": [{ "name": "BVIFA", "group": true, "children": [
+    { "name": "BVIFA National Football League", "gTier": 1, "teams": 8, "major": true }
+  ] }]
+}
