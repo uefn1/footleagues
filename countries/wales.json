@@ -3,12 +3,29 @@
   "flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
   "leagues": [
     {
-      "name": "FAW",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "Cymru Premier", "gTier": 1, "teams": 12, "major": true },
         { "name": "Cymru North", "nTier": true, "teams": 16, "major": false },
         { "name": "Cymru South", "nTier": true, "teams": 16, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Welsh Cup", "nTier": true, "teams": 100, "major": true },
+        { "name": "Welsh League Cup", "nTier": true, "teams": 28, "major": false }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Adran Premier", "gTier": 1, "teams": 8, "major": true }
       ]
     }
   ]
