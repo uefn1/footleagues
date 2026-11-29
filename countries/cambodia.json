@@ -1,0 +1,7 @@
+{
+  "country": "カンボジア",
+  "flag": "🇰🇭",
+  "leagues": [{ "name": "FFC", "group": true, "children": [
+    { "name": "Cambodian Premier League", "gTier": 1, "teams": 11, "major": true }
+  ] }]
+}
