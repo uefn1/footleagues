@@ -19,12 +19,43 @@
       ]
     },
     {
-      "name": "National League System",
+      "name": "National League（5〜6部）",
       "group": true,
       "children": [
         { "name": "National League", "gTier": 1, "teams": 24, "major": false },
         { "name": "National League North", "gTier": 2, "teams": 24, "major": false },
         { "name": "National League South", "gTier": 2, "teams": 24, "major": false }
+      ]
+    },
+    {
+      "name": "Step 3（7部）",
+      "group": true,
+      "children": [
+        { "name": "Northern Premier League Premier", "nTier": true, "teams": 22, "major": false },
+        { "name": "Southern League Premier Central", "nTier": true, "teams": 22, "major": false },
+        { "name": "Southern League Premier South", "nTier": true, "teams": 22, "major": false },
+        { "name": "Isthmian League Premier", "nTier": true, "teams": 22, "major": false }
+      ]
+    },
+    {
+      "name": "Step 4（8部）",
+      "group": true,
+      "children": [
+        { "name": "Northern Premier League Division One", "nTier": true, "teams": 42, "major": false },
+        { "name": "Southern League Division One", "nTier": true, "teams": 42, "major": false },
+        { "name": "Isthmian League Division One", "nTier": true, "teams": 42, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "FA Cup", "nTier": true, "teams": 732, "major": true },
+        { "name": "EFL Cup", "nTier": true, "teams": 92, "major": true },
+        { "name": "EFL Trophy", "nTier": true, "teams": 64, "major": false },
+        { "name": "FA Trophy", "nTier": true, "teams": 320, "major": false },
+        { "name": "FA Vase", "nTier": true, "teams": 600, "major": false },
+        { "name": "Community Shield", "nTier": true, "teams": 2, "major": false }
       ]
     }
   ]
