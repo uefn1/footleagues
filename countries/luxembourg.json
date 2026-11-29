@@ -1,0 +1,8 @@
+{
+  "country": "ルクセンブルク",
+  "flag": "🇱🇺",
+  "leagues": [{ "name": "FLF", "group": true, "children": [
+    { "name": "National Division", "gTier": 1, "teams": 16, "major": true },
+    { "name": "Division of Honour", "gTier": 2, "teams": 16, "major": false }
+  ] }]
+}
