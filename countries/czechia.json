@@ -3,12 +3,29 @@
   "flag": "🇨🇿",
   "leagues": [
     {
-      "name": "FACR",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "Chance Liga", "gTier": 1, "teams": 16, "major": true },
         { "name": "FNL", "gTier": 2, "teams": 16, "major": false },
-        { "name": "ČFL / MSFL", "gTier": 3, "teams": 32, "major": false }
+        { "name": "ČFL / MSFL", "gTier": 3, "teams": 32, "major": false },
+        { "name": "Divize", "gTier": 4, "teams": 80, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Czech Cup", "nTier": true, "teams": 120, "major": true }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Czech Women's First Division", "gTier": 1, "teams": 10, "major": true }
       ]
     }
   ]
