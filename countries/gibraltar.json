@@ -1,0 +1,7 @@
+{
+  "country": "ジブラルタル",
+  "flag": "🇬🇮",
+  "leagues": [{ "name": "GFA", "group": true, "children": [
+    { "name": "Gibraltar Football League", "gTier": 1, "teams": 11, "major": true }
+  ] }]
+}
