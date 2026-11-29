@@ -28,17 +28,19 @@
       ]
     },
     {
-      "name": "女子",
-      "group": true,
-      "children": [
-        { "name": "WK League", "gTier": 1, "teams": 8, "major": true }
-      ]
-    },
-    {
       "name": "カップ戦",
       "group": true,
       "children": [
         { "name": "Korea Cup（FA Cup）", "nTier": true, "teams": 60, "major": true }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "WK League",
+      "group": true,
+      "children": [
+        { "name": "WK League", "gTier": 1, "teams": 8, "major": true }
       ]
     }
   ]
