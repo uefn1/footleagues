@@ -1,8 +1,23 @@
 {
   "country": "アルバニア",
   "flag": "🇦🇱",
-  "leagues": [{ "name": "FSHF", "group": true, "children": [
-    { "name": "Kategoria Superiore", "gTier": 1, "teams": 10, "major": true },
-    { "name": "Kategoria e Parë", "gTier": 2, "teams": 12, "major": false }
-  ] }]
+  "leagues": [
+    {
+      "name": "全国リーグ",
+      "group": true,
+      "children": [
+        { "name": "Kategoria Superiore", "gTier": 1, "teams": 10, "major": true },
+        { "name": "Kategoria e Parë", "gTier": 2, "teams": 12, "major": false },
+        { "name": "Kategoria e Dytë", "gTier": 3, "teams": 24, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Albanian Cup", "nTier": true, "teams": 32, "major": true },
+        { "name": "Albanian Supercup", "nTier": true, "teams": 2, "major": false }
+      ]
+    }
+  ]
 }
