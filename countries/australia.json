@@ -24,6 +24,16 @@
       ]
     },
     {
+      "name": "年齢制限 Youth",
+      "group": true,
+      "children": [
+        { "name": "A-League Youth / NPL Youth", "gTier": 1, "teams": 40, "major": true },
+        { "name": "NPL U-20 / U-18（各州）", "gTier": 1, "teams": 80, "major": false },
+        { "name": "NPL U-16 / U-14（各州）", "nTier": true, "teams": 100, "major": false },
+        { "name": "FFA National Youth Championships", "nTier": true, "teams": 32, "major": false }
+      ]
+    },
+    {
       "name": "カップ戦",
       "group": true,
       "children": [
