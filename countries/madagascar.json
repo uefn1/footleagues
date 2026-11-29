@@ -1,0 +1,7 @@
+{
+  "country": "マダガスカル",
+  "flag": "🇲🇬",
+  "leagues": [{ "name": "FMF", "group": true, "children": [
+    { "name": "Pro League", "gTier": 1, "teams": 12, "major": true }
+  ] }]
+}
