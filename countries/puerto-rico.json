@@ -1,0 +1,7 @@
+{
+  "country": "プエルトリコ",
+  "flag": "🇵🇷",
+  "leagues": [{ "name": "FPF", "group": true, "children": [
+    { "name": "Liga Puerto Rico", "gTier": 1, "teams": 8, "major": true }
+  ] }]
+}
