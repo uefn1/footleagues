@@ -1,0 +1,7 @@
+{
+  "country": "セーシェル",
+  "flag": "🇸🇨",
+  "leagues": [{ "name": "SFF", "group": true, "children": [
+    { "name": "Premier League", "gTier": 1, "teams": 10, "major": true }
+  ] }]
+}
