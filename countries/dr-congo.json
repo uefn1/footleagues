@@ -1,0 +1,7 @@
+{
+  "country": "コンゴ民主共和国",
+  "flag": "🇨🇩",
+  "leagues": [{ "name": "FECOFA", "group": true, "children": [
+    { "name": "Linafoot", "gTier": 1, "teams": 20, "major": true }
+  ] }]
+}
