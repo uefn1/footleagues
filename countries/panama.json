@@ -1,0 +1,14 @@
+{
+  "country": "パナマ",
+  "flag": "🇵🇦",
+  "leagues": [
+    {
+      "name": "FEPAFUT",
+      "group": true,
+      "children": [
+        { "name": "LPF", "gTier": 1, "teams": 12, "major": true },
+        { "name": "Liga Prom", "gTier": 2, "teams": 12, "major": false }
+      ]
+    }
+  ]
+}
