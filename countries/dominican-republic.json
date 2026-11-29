@@ -1,7 +1,30 @@
 {
   "country": "ドミニカ共和国",
   "flag": "🇩🇴",
-  "leagues": [{ "name": "FEDOFUTBOL", "group": true, "children": [
-    { "name": "Liga Dominicana de Fútbol", "gTier": 1, "teams": 10, "major": true }
-  ] }]
+  "leagues": [
+    {
+      "name": "全国リーグ",
+      "group": true,
+      "children": [
+        { "name": "Liga Dominicana de Fútbol", "gTier": 1, "teams": 10, "major": true },
+        { "name": "Liga Mayor", "gTier": 2, "teams": 12, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Copa Dominicana", "nTier": true, "teams": 12, "major": true }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Liga Femenina", "gTier": 1, "teams": 8, "major": true }
+      ]
+    }
+  ]
 }
