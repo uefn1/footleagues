@@ -1,0 +1,15 @@
+{
+  "country": "ウェールズ",
+  "flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+  "leagues": [
+    {
+      "name": "FAW",
+      "group": true,
+      "children": [
+        { "name": "Cymru Premier", "gTier": 1, "teams": 12, "major": true },
+        { "name": "Cymru North", "nTier": true, "teams": 16, "major": false },
+        { "name": "Cymru South", "nTier": true, "teams": 16, "major": false }
+      ]
+    }
+  ]
+}
