@@ -1,0 +1,8 @@
+{
+  "country": "タンザニア",
+  "flag": "🇹🇿",
+  "leagues": [{ "name": "TFF", "group": true, "children": [
+    { "name": "Premier League", "gTier": 1, "teams": 16, "major": true },
+    { "name": "Championship", "gTier": 2, "teams": 16, "major": false }
+  ] }]
+}
