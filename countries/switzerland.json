@@ -2,8 +2,14 @@
   "country": "スイス",
   "flag": "🇨🇭",
   "leagues": [
-    { "name": "Super League", "tier": 1, "teams": 12, "major": true },
-    { "name": "Challenge League", "tier": 2, "teams": 10, "major": false },
-    { "name": "Promotion League", "tier": 3, "teams": 18, "major": false }
+    {
+      "name": "Swiss pyramid",
+      "group": true,
+      "children": [
+        { "name": "Super League", "gTier": 1, "teams": 12, "major": true },
+        { "name": "Challenge League", "gTier": 2, "teams": 10, "major": false },
+        { "name": "Promotion League", "gTier": 3, "teams": 18, "major": false }
+      ]
+    }
   ]
 }
