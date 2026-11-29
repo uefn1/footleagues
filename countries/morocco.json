@@ -3,11 +3,28 @@
   "flag": "🇲🇦",
   "leagues": [
     {
-      "name": "FRMF",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "Botola Pro", "gTier": 1, "teams": 16, "major": true },
-        { "name": "Botola 2", "gTier": 2, "teams": 16, "major": false }
+        { "name": "Botola 2", "gTier": 2, "teams": 16, "major": false },
+        { "name": "National Amateur", "gTier": 3, "teams": 48, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Throne Cup", "nTier": true, "teams": 64, "major": true }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Moroccan Women's Championship", "gTier": 1, "teams": 14, "major": true }
       ]
     }
   ]
