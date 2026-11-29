@@ -10,10 +10,40 @@
       ]
     },
     {
-      "name": "州リーグ",
+      "name": "National Premier Leagues",
       "group": true,
       "children": [
-        { "name": "National Premier Leagues", "nTier": true, "teams": 90, "major": false }
+        { "name": "NPL NSW", "nTier": true, "teams": 16, "major": false },
+        { "name": "NPL Victoria", "nTier": true, "teams": 14, "major": false },
+        { "name": "NPL Queensland", "nTier": true, "teams": 12, "major": false },
+        { "name": "NPL Western Australia", "nTier": true, "teams": 12, "major": false },
+        { "name": "NPL South Australia", "nTier": true, "teams": 12, "major": false },
+        { "name": "NPL Tasmania", "nTier": true, "teams": 8, "major": false },
+        { "name": "NPL Northern Territory", "nTier": true, "teams": 8, "major": false },
+        { "name": "NPL ACT", "nTier": true, "teams": 8, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Australia Cup", "nTier": true, "teams": 40, "major": true }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "A-League Women",
+      "group": true,
+      "children": [
+        { "name": "A-League Women", "gTier": 1, "teams": 12, "major": true }
+      ]
+    },
+    {
+      "name": "NPL Women",
+      "group": true,
+      "children": [
+        { "name": "NPL Women（各州）", "nTier": true, "teams": 80, "major": false }
       ]
     }
   ]
