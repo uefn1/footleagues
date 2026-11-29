@@ -1,0 +1,7 @@
+{
+  "country": "ブルネイ",
+  "flag": "🇧🇳",
+  "leagues": [{ "name": "NFABD", "group": true, "children": [
+    { "name": "Brunei Super League", "gTier": 1, "teams": 16, "major": true }
+  ] }]
+}
