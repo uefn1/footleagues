@@ -1,0 +1,16 @@
+{
+  "country": "ニュージーランド",
+  "flag": "🇳🇿",
+  "leagues": [
+    {
+      "name": "NZF",
+      "group": true,
+      "children": [
+        { "name": "National League", "gTier": 1, "teams": 10, "major": true },
+        { "name": "Northern League", "nTier": true, "teams": 12, "major": false },
+        { "name": "Central League", "nTier": true, "teams": 10, "major": false },
+        { "name": "Southern League", "nTier": true, "teams": 10, "major": false }
+      ]
+    }
+  ]
+}
