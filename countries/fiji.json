@@ -1,0 +1,7 @@
+{
+  "country": "フィジー",
+  "flag": "🇫🇯",
+  "leagues": [{ "name": "FFA", "group": true, "children": [
+    { "name": "Premier League", "gTier": 1, "teams": 10, "major": true }
+  ] }]
+}
