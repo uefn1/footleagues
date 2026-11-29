@@ -39,5 +39,24 @@
         { "name": "Copa Federación", "nTier": true, "teams": 32, "major": false }
       ]
     }
+  ],
+  "womenLeagues": [
+    {
+      "name": "Liga F",
+      "group": true,
+      "children": [
+        { "name": "Liga F", "gTier": 1, "teams": 16, "major": true },
+        { "name": "Primera Federación Femenina", "gTier": 2, "teams": 28, "major": false },
+        { "name": "Segunda Federación Femenina", "gTier": 3, "teams": 48, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Copa de la Reina", "nTier": true, "teams": 32, "major": true },
+        { "name": "Supercopa de España Femenina", "nTier": true, "teams": 4, "major": false }
+      ]
+    }
   ]
 }
