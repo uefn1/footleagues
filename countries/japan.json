@@ -6,31 +6,31 @@
       "name": "Jリーグ",
       "group": true,
       "children": [
-        { "name": "J1リーグ", "tier": 1, "teams": 20, "major": true },
-        { "name": "J2リーグ", "tier": 2, "teams": 20, "major": false },
-        { "name": "J3リーグ", "tier": 3, "teams": 20, "major": false }
+        { "name": "J1リーグ", "gTier": 1, "teams": 20, "major": true },
+        { "name": "J2リーグ", "gTier": 2, "teams": 20, "major": false },
+        { "name": "J3リーグ", "gTier": 3, "teams": 20, "major": false }
       ]
     },
     {
       "name": "JFL",
       "group": true,
       "children": [
-        { "name": "JFL（日本フットボールリーグ）", "tier": 4, "teams": 16, "major": false }
+        { "name": "JFL（日本フットボールリーグ）", "gTier": 1, "teams": 16, "major": false }
       ]
     },
     {
       "name": "地域リーグ",
       "group": true,
       "children": [
-        { "name": "地域リーグ（関東）", "tier": 5, "teams": 12, "major": false },
-        { "name": "地域リーグ（関西）", "tier": 5, "teams": 8, "major": false },
-        { "name": "地域リーグ（東海）", "tier": 5, "teams": 10, "major": false },
-        { "name": "地域リーグ（九州）", "tier": 5, "teams": 10, "major": false },
-        { "name": "地域リーグ（中国）", "tier": 5, "teams": 10, "major": false },
-        { "name": "地域リーグ（四国）", "tier": 5, "teams": 8, "major": false },
-        { "name": "地域リーグ（北信越）", "tier": 5, "teams": 8, "major": false },
-        { "name": "地域リーグ（東北）", "tier": 5, "teams": 10, "major": false },
-        { "name": "地域リーグ（北海道）", "tier": 5, "teams": 8, "major": false }
+        { "name": "地域リーグ（関東）", "nTier": true, "teams": 12, "major": false },
+        { "name": "地域リーグ（関西）", "nTier": true, "teams": 8, "major": false },
+        { "name": "地域リーグ（東海）", "nTier": true, "teams": 10, "major": false },
+        { "name": "地域リーグ（九州）", "nTier": true, "teams": 10, "major": false },
+        { "name": "地域リーグ（中国）", "nTier": true, "teams": 10, "major": false },
+        { "name": "地域リーグ（四国）", "nTier": true, "teams": 8, "major": false },
+        { "name": "地域リーグ（北信越）", "nTier": true, "teams": 8, "major": false },
+        { "name": "地域リーグ（東北）", "nTier": true, "teams": 10, "major": false },
+        { "name": "地域リーグ（北海道）", "nTier": true, "teams": 8, "major": false }
       ]
     }
   ]
