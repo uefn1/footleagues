@@ -1,0 +1,7 @@
+{
+  "country": "エスワティニ",
+  "flag": "🇸🇿",
+  "leagues": [{ "name": "EFA", "group": true, "children": [
+    { "name": "Premier League", "gTier": 1, "teams": 14, "major": true }
+  ] }]
+}
