@@ -1,0 +1,7 @@
+{
+  "country": "ガボン",
+  "flag": "🇬🇦",
+  "leagues": [{ "name": "FEGAFOOT", "group": true, "children": [
+    { "name": "Championnat D1", "gTier": 1, "teams": 14, "major": true }
+  ] }]
+}
