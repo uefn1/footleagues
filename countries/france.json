@@ -20,18 +20,27 @@
       ]
     },
     {
-      "name": "Régional（6部）",
+      "name": "Régional 1（6部・地域）",
       "group": true,
       "children": [
-        { "name": "Régional 1", "nTier": true, "teams": 200, "major": false },
-        { "name": "Régional 2", "nTier": true, "teams": 300, "major": false },
-        { "name": "Régional 3", "nTier": true, "teams": 400, "major": false }
+        { "name": "R1 Île-de-France", "nTier": true, "teams": 24, "major": false },
+        { "name": "R1 Auvergne-Rhône-Alpes", "nTier": true, "teams": 24, "major": false },
+        { "name": "R1 Occitanie", "nTier": true, "teams": 24, "major": false },
+        { "name": "R1 Nouvelle-Aquitaine", "nTier": true, "teams": 24, "major": false },
+        { "name": "R1 Provence-Alpes-Côte d'Azur", "nTier": true, "teams": 24, "major": false },
+        { "name": "R1 Hauts-de-France", "nTier": true, "teams": 24, "major": false },
+        { "name": "R1 Bretagne", "nTier": true, "teams": 24, "major": false },
+        { "name": "R1 Pays de la Loire", "nTier": true, "teams": 24, "major": false },
+        { "name": "R1 Grand Est", "nTier": true, "teams": 24, "major": false },
+        { "name": "その他地方 R1", "nTier": true, "teams": 80, "major": false }
       ]
     },
     {
-      "name": "Départemental（7部以下）",
+      "name": "Régional 2〜3 / Départemental",
       "group": true,
       "children": [
+        { "name": "Régional 2", "nTier": true, "teams": 300, "major": false },
+        { "name": "Régional 3", "nTier": true, "teams": 400, "major": false },
         { "name": "Départemental 1〜5", "nTier": true, "teams": 5000, "major": false }
       ]
     },
@@ -40,8 +49,7 @@
       "group": true,
       "children": [
         { "name": "Coupe de France", "nTier": true, "teams": 7000, "major": true },
-        { "name": "Trophée des Champions", "nTier": true, "teams": 2, "major": false },
-        { "name": "Coupe de la Ligue（廃止）", "nTier": true, "teams": 0, "major": false }
+        { "name": "Trophée des Champions", "nTier": true, "teams": 2, "major": false }
       ]
     }
   ],
