@@ -1,0 +1,14 @@
+{
+  "country": "セルビア",
+  "flag": "🇷🇸",
+  "leagues": [
+    {
+      "name": "FSS",
+      "group": true,
+      "children": [
+        { "name": "SuperLiga", "gTier": 1, "teams": 16, "major": true },
+        { "name": "Prva Liga", "gTier": 2, "teams": 16, "major": false }
+      ]
+    }
+  ]
+}
