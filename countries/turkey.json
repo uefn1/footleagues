@@ -3,13 +3,39 @@
   "flag": "🇹🇷",
   "leagues": [
     {
-      "name": "TFF",
+      "name": "全国プロ",
       "group": true,
       "children": [
         { "name": "Süper Lig", "gTier": 1, "teams": 19, "major": true },
         { "name": "TFF 1. Lig", "gTier": 2, "teams": 18, "major": false },
         { "name": "TFF 2. Lig", "gTier": 3, "teams": 36, "major": false },
         { "name": "TFF 3. Lig", "gTier": 4, "teams": 52, "major": false }
+      ]
+    },
+    {
+      "name": "アマチュア",
+      "group": true,
+      "children": [
+        { "name": "Turkish Regional Amateur League", "gTier": 1, "teams": 150, "major": false },
+        { "name": "Local Amateur Leagues", "nTier": true, "teams": 500, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Turkish Cup", "nTier": true, "teams": 156, "major": true },
+        { "name": "Turkish Super Cup", "nTier": true, "teams": 2, "major": false }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Turkish Women's Super League", "gTier": 1, "teams": 16, "major": true },
+        { "name": "Turkish Women's First League", "gTier": 2, "teams": 24, "major": false }
       ]
     }
   ]
