@@ -1,8 +1,22 @@
 {
   "country": "北マケドニア",
   "flag": "🇲🇰",
-  "leagues": [{ "name": "FFM", "group": true, "children": [
-    { "name": "1. MFL", "gTier": 1, "teams": 12, "major": true },
-    { "name": "2. MFL", "gTier": 2, "teams": 16, "major": false }
-  ] }]
+  "leagues": [
+    {
+      "name": "全国リーグ",
+      "group": true,
+      "children": [
+        { "name": "1. MFL", "gTier": 1, "teams": 12, "major": true },
+        { "name": "2. MFL", "gTier": 2, "teams": 16, "major": false },
+        { "name": "3. MFL", "gTier": 3, "teams": 48, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Macedonian Cup", "nTier": true, "teams": 32, "major": true }
+      ]
+    }
+  ]
 }
