@@ -1,0 +1,7 @@
+{
+  "country": "クック諸島",
+  "flag": "🇨🇰",
+  "leagues": [{ "name": "CIFA", "group": true, "children": [
+    { "name": "Cook Islands Round Cup", "gTier": 1, "teams": 7, "major": true }
+  ] }]
+}
