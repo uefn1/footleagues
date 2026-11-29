@@ -36,5 +36,15 @@
         { "name": "Johan Cruijff Schaal", "nTier": true, "teams": 2, "major": false }
       ]
     }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Vrouwen Eredivisie", "gTier": 1, "teams": 12, "major": true },
+        { "name": "Vrouwen Eerste Divisie", "gTier": 2, "teams": 12, "major": false }
+      ]
+    }
   ]
 }
