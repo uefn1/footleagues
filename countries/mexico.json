@@ -2,7 +2,8 @@
   "country": "メキシコ",
   "flag": "🇲🇽",
   "leagues": [
-    { "name": "Liga MX", "tier": 1, "teams": 18 },
-    { "name": "Liga de Expansión MX", "tier": 2, "teams": 15 }
+    { "name": "Liga MX", "tier": 1, "teams": 18, "major": true },
+    { "name": "Liga de Expansión MX", "tier": 2, "teams": 15, "major": false },
+    { "name": "Liga Premier", "tier": 3, "teams": 36, "major": false }
   ]
 }
