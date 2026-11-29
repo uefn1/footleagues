@@ -28,5 +28,14 @@
         { "name": "Leagues Cup", "nTier": true, "teams": 47, "major": true }
       ]
     }
+  ],
+  "womenLeagues": [
+    {
+      "name": "Liga MX Femenil",
+      "group": true,
+      "children": [
+        { "name": "Liga MX Femenil", "gTier": 1, "teams": 18, "major": true }
+      ]
+    }
   ]
 }
