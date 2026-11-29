@@ -3,11 +3,31 @@
   "flag": "🇮🇸",
   "leagues": [
     {
-      "name": "KSÍ",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "Besta deild karla", "gTier": 1, "teams": 12, "major": true },
-        { "name": "1. deild", "gTier": 2, "teams": 12, "major": false }
+        { "name": "1. deild", "gTier": 2, "teams": 12, "major": false },
+        { "name": "2. deild", "gTier": 3, "teams": 12, "major": false },
+        { "name": "3. deild", "gTier": 4, "teams": 12, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Icelandic Cup", "nTier": true, "teams": 64, "major": true },
+        { "name": "League Cup", "nTier": true, "teams": 24, "major": false }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Besta deild kvenna", "gTier": 1, "teams": 10, "major": true },
+        { "name": "1. deild kvenna", "gTier": 2, "teams": 10, "major": false }
       ]
     }
   ]
