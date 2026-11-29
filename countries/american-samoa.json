@@ -1,0 +1,7 @@
+{
+  "country": "アメリカ領サモア",
+  "flag": "🇦🇸",
+  "leagues": [{ "name": "FFAS", "group": true, "children": [
+    { "name": "FFAS Senior League", "gTier": 1, "teams": 8, "major": true }
+  ] }]
+}
