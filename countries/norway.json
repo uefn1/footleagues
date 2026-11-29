@@ -1,0 +1,8 @@
+{
+  "country": "ノルウェー",
+  "flag": "🇳🇴",
+  "leagues": [
+    { "name": "Eliteserien", "tier": 1, "teams": 16 },
+    { "name": "OBOS-ligaen", "tier": 2, "teams": 16 }
+  ]
+}
