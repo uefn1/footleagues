@@ -1,0 +1,14 @@
+{
+  "country": "グアテマラ",
+  "flag": "🇬🇹",
+  "leagues": [
+    {
+      "name": "FENAFUTG",
+      "group": true,
+      "children": [
+        { "name": "Liga Nacional", "gTier": 1, "teams": 12, "major": true },
+        { "name": "Primera División", "gTier": 2, "teams": 20, "major": false }
+      ]
+    }
+  ]
+}
