@@ -1,7 +1,20 @@
 {
   "country": "パプアニューギニア",
   "flag": "🇵🇬",
-  "leagues": [{ "name": "PNGFA", "group": true, "children": [
-    { "name": "National Soccer League", "gTier": 1, "teams": 8, "major": true }
-  ] }]
+  "leagues": [
+    {
+      "name": "全国リーグ",
+      "group": true,
+      "children": [
+        { "name": "National Soccer League", "gTier": 1, "teams": 8, "major": true }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "PNGFA Cup", "nTier": true, "teams": 12, "major": true }
+      ]
+    }
+  ]
 }
