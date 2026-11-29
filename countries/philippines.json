@@ -6,8 +6,7 @@
       "name": "全国リーグ",
       "group": true,
       "children": [
-        { "name": "Philippines Football League", "gTier": 1, "teams": 10, "major": true },
-        { "name": "PFF Women's League", "gTier": 1, "teams": 8, "major": false }
+        { "name": "Philippines Football League", "gTier": 1, "teams": 10, "major": true }
       ]
     },
     {
