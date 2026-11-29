@@ -1,0 +1,15 @@
+{
+  "country": "フィンランド",
+  "flag": "🇫🇮",
+  "leagues": [
+    {
+      "name": "SPL",
+      "group": true,
+      "children": [
+        { "name": "Veikkausliiga", "gTier": 1, "teams": 12, "major": true },
+        { "name": "Ykkösliiga", "gTier": 2, "teams": 10, "major": false },
+        { "name": "Ykkönen", "gTier": 3, "teams": 12, "major": false }
+      ]
+    }
+  ]
+}
