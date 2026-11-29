@@ -20,12 +20,22 @@
       ]
     },
     {
-      "name": "その他プロ・セミプロ",
+      "name": "NPSL / UPSL（地域）",
+      "group": true,
+      "children": [
+        { "name": "NPSL East", "nTier": true, "teams": 20, "major": false },
+        { "name": "NPSL Midwest", "nTier": true, "teams": 20, "major": false },
+        { "name": "NPSL South", "nTier": true, "teams": 20, "major": false },
+        { "name": "NPSL West", "nTier": true, "teams": 20, "major": false },
+        { "name": "UPSL Premier", "nTier": true, "teams": 100, "major": false },
+        { "name": "UPSL Division 1", "nTier": true, "teams": 200, "major": false }
+      ]
+    },
+    {
+      "name": "その他",
       "group": true,
       "children": [
         { "name": "NISA", "nTier": true, "teams": 9, "major": false },
-        { "name": "NPSL", "nTier": true, "teams": 90, "major": false },
-        { "name": "UPSL", "nTier": true, "teams": 300, "major": false },
         { "name": "MLS Next", "nTier": true, "teams": 100, "major": false }
       ]
     },
