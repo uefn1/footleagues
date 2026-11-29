@@ -3,11 +3,27 @@
   "flag": "🇵🇦",
   "leagues": [
     {
-      "name": "FEPAFUT",
+      "name": "全国リーグ",
       "group": true,
       "children": [
-        { "name": "LPF", "gTier": 1, "teams": 12, "major": true },
+        { "name": "LPF（Liga Panameña de Fútbol）", "gTier": 1, "teams": 12, "major": true },
         { "name": "Liga Prom", "gTier": 2, "teams": 12, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Copa Centenario", "nTier": true, "teams": 12, "major": true }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Liga de Fútbol Femenino", "gTier": 1, "teams": 10, "major": true }
       ]
     }
   ]
