@@ -1,0 +1,7 @@
+{
+  "country": "セントルシア",
+  "flag": "🇱🇨",
+  "leagues": [{ "name": "SLFA", "group": true, "children": [
+    { "name": "Gold Division", "gTier": 1, "teams": 10, "major": true }
+  ] }]
+}
