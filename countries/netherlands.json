@@ -20,10 +20,20 @@
       ]
     },
     {
-      "name": "Hoofdklasse 以下",
+      "name": "Hoofdklasse（地域）",
       "group": true,
       "children": [
-        { "name": "Hoofdklasse", "nTier": true, "teams": 96, "major": false },
+        { "name": "Hoofdklasse A（Zaterdag）", "nTier": true, "teams": 16, "major": false },
+        { "name": "Hoofdklasse B（Zaterdag）", "nTier": true, "teams": 16, "major": false },
+        { "name": "Hoofdklasse A（Zondag）", "nTier": true, "teams": 16, "major": false },
+        { "name": "Hoofdklasse B（Zondag）", "nTier": true, "teams": 16, "major": false },
+        { "name": "Hoofdklasse C（Zondag）", "nTier": true, "teams": 16, "major": false }
+      ]
+    },
+    {
+      "name": "Eerste Klasse 以下",
+      "group": true,
+      "children": [
         { "name": "Eerste Klasse", "nTier": true, "teams": 200, "major": false },
         { "name": "Tweede Klasse 以下", "nTier": true, "teams": 1000, "major": false }
       ]
