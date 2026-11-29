@@ -3,11 +3,36 @@
   "flag": "🇧🇴",
   "leagues": [
     {
-      "name": "FBF",
+      "name": "プロリーグ",
       "group": true,
       "children": [
-        { "name": "División Profesional", "gTier": 1, "teams": 16, "major": true },
-        { "name": "Copa Simón Bolívar", "gTier": 2, "teams": 34, "major": false }
+        { "name": "División Profesional", "gTier": 1, "teams": 16, "major": true }
+      ]
+    },
+    {
+      "name": "2部",
+      "group": true,
+      "children": [
+        { "name": "Copa Simón Bolívar（昇格プレーオフ）", "gTier": 1, "teams": 34, "major": false }
+      ]
+    },
+    {
+      "name": "地域リーグ",
+      "group": true,
+      "children": [
+        { "name": "Asociación de Fútbol de La Paz", "nTier": true, "teams": 12, "major": false },
+        { "name": "Asociación de Fútbol de Cochabamba", "nTier": true, "teams": 12, "major": false },
+        { "name": "Asociación de Fútbol de Santa Cruz", "nTier": true, "teams": 14, "major": false },
+        { "name": "Asociación de Fútbol de Oruro", "nTier": true, "teams": 10, "major": false },
+        { "name": "Asociación de Fútbol de Potosí", "nTier": true, "teams": 10, "major": false },
+        { "name": "Asociación de Fútbol de Tarija", "nTier": true, "teams": 10, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Copa Bolivia", "nTier": true, "teams": 32, "major": true }
       ]
     }
   ]
