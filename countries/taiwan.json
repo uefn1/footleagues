@@ -3,10 +3,27 @@
   "flag": "🇹🇼",
   "leagues": [
     {
-      "name": "CTFA",
+      "name": "全国リーグ",
       "group": true,
       "children": [
-        { "name": "Taiwan Football Premier League", "gTier": 1, "teams": 8, "major": true }
+        { "name": "Taiwan Football Premier League", "gTier": 1, "teams": 8, "major": true },
+        { "name": "Taiwan Football League Division 2", "gTier": 2, "teams": 8, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Chinese Taipei FA Cup", "nTier": true, "teams": 16, "major": true }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Taiwan Mulan Football League", "gTier": 1, "teams": 8, "major": true }
       ]
     }
   ]
