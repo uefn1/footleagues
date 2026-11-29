@@ -1,0 +1,8 @@
+{
+  "country": "モンテネグロ",
+  "flag": "🇲🇪",
+  "leagues": [{ "name": "FSCG", "group": true, "children": [
+    { "name": "1. CFL", "gTier": 1, "teams": 10, "major": true },
+    { "name": "2. CFL", "gTier": 2, "teams": 10, "major": false }
+  ] }]
+}
