@@ -1,0 +1,7 @@
+{
+  "country": "スーダン",
+  "flag": "🇸🇩",
+  "leagues": [{ "name": "SFA", "group": true, "children": [
+    { "name": "Premier League", "gTier": 1, "teams": 18, "major": true }
+  ] }]
+}
