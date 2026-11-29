@@ -2,8 +2,14 @@
   "country": "ノルウェー",
   "flag": "🇳🇴",
   "leagues": [
-    { "name": "Eliteserien", "tier": 1, "teams": 16, "major": true },
-    { "name": "OBOS-ligaen", "tier": 2, "teams": 16, "major": false },
-    { "name": "2. divisjon", "tier": 3, "teams": 28, "major": false }
+    {
+      "name": "Norsk pyramid",
+      "group": true,
+      "children": [
+        { "name": "Eliteserien", "gTier": 1, "teams": 16, "major": true },
+        { "name": "OBOS-ligaen", "gTier": 2, "teams": 16, "major": false },
+        { "name": "2. divisjon", "gTier": 3, "teams": 28, "major": false }
+      ]
+    }
   ]
 }
