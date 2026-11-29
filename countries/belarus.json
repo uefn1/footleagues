@@ -1,0 +1,8 @@
+{
+  "country": "ベラルーシ",
+  "flag": "🇧🇾",
+  "leagues": [{ "name": "BFF", "group": true, "children": [
+    { "name": "Vysshaya Liga", "gTier": 1, "teams": 16, "major": true },
+    { "name": "Pershaya Liga", "gTier": 2, "teams": 18, "major": false }
+  ] }]
+}
