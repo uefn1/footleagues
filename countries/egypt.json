@@ -3,11 +3,30 @@
   "flag": "🇪🇬",
   "leagues": [
     {
-      "name": "Egyptian pyramid",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "Egyptian Premier League", "gTier": 1, "teams": 18, "major": true },
-        { "name": "Egyptian Second Division A", "gTier": 2, "teams": 32, "major": false }
+        { "name": "Egyptian Second Division A", "gTier": 2, "teams": 32, "major": false },
+        { "name": "Egyptian Second Division B", "gTier": 3, "teams": 48, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Egypt Cup", "nTier": true, "teams": 32, "major": true },
+        { "name": "Egyptian Super Cup", "nTier": true, "teams": 2, "major": false },
+        { "name": "Egyptian League Cup", "nTier": true, "teams": 18, "major": false }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Egyptian Women's Premier League", "gTier": 1, "teams": 14, "major": true }
       ]
     }
   ]
