@@ -1,0 +1,14 @@
+{
+  "country": "ベトナム",
+  "flag": "🇻🇳",
+  "leagues": [
+    {
+      "name": "VFF",
+      "group": true,
+      "children": [
+        { "name": "V.League 1", "gTier": 1, "teams": 14, "major": true },
+        { "name": "V.League 2", "gTier": 2, "teams": 12, "major": false }
+      ]
+    }
+  ]
+}
