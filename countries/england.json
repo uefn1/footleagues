@@ -47,6 +47,32 @@
       ]
     },
     {
+      "name": "Step 5（9部・地域）",
+      "group": true,
+      "children": [
+        { "name": "Northern League", "nTier": true, "teams": 20, "major": false },
+        { "name": "North West Counties League", "nTier": true, "teams": 24, "major": false },
+        { "name": "Northern Counties East League", "nTier": true, "teams": 20, "major": false },
+        { "name": "Midland League", "nTier": true, "teams": 20, "major": false },
+        { "name": "United Counties League", "nTier": true, "teams": 20, "major": false },
+        { "name": "Hellenic League", "nTier": true, "teams": 20, "major": false },
+        { "name": "Combined Counties League", "nTier": true, "teams": 20, "major": false },
+        { "name": "Essex Senior League", "nTier": true, "teams": 20, "major": false },
+        { "name": "Southern Counties East League", "nTier": true, "teams": 20, "major": false },
+        { "name": "Wessex League", "nTier": true, "teams": 20, "major": false },
+        { "name": "Western League", "nTier": true, "teams": 20, "major": false },
+        { "name": "その他 Step 5 リーグ", "nTier": true, "teams": 80, "major": false }
+      ]
+    },
+    {
+      "name": "Step 6 以下（郡リーグ）",
+      "group": true,
+      "children": [
+        { "name": "Step 6 各地域リーグ", "nTier": true, "teams": 400, "major": false },
+        { "name": "County Leagues（Step 7以下）", "nTier": true, "teams": 2000, "major": false }
+      ]
+    },
+    {
       "name": "カップ戦",
       "group": true,
       "children": [
