@@ -32,11 +32,21 @@
       ]
     },
     {
+      "name": "ユース・年齢制限",
+      "group": true,
+      "children": [
+        { "name": "MLS NEXT（U-13〜U-19）", "gTier": 1, "teams": 150, "major": true },
+        { "name": "MLS NEXT Pro（ユース経路）", "nTier": true, "teams": 29, "major": false },
+        { "name": "USL Academy", "nTier": true, "teams": 80, "major": false },
+        { "name": "NCAA Division I Men's Soccer", "nTier": true, "teams": 200, "major": true },
+        { "name": "NCAA Division II / III", "nTier": true, "teams": 400, "major": false }
+      ]
+    },
+    {
       "name": "その他",
       "group": true,
       "children": [
-        { "name": "NISA", "nTier": true, "teams": 9, "major": false },
-        { "name": "MLS Next", "nTier": true, "teams": 100, "major": false }
+        { "name": "NISA", "nTier": true, "teams": 9, "major": false }
       ]
     },
     {
