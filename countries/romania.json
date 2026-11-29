@@ -1,0 +1,15 @@
+{
+  "country": "ルーマニア",
+  "flag": "🇷🇴",
+  "leagues": [
+    {
+      "name": "FRF",
+      "group": true,
+      "children": [
+        { "name": "SuperLiga", "gTier": 1, "teams": 16, "major": true },
+        { "name": "Liga II", "gTier": 2, "teams": 20, "major": false },
+        { "name": "Liga III", "gTier": 3, "teams": 100, "major": false }
+      ]
+    }
+  ]
+}
