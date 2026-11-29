@@ -1,0 +1,14 @@
+{
+  "country": "北アイルランド",
+  "flag": "🇬🇧",
+  "leagues": [
+    {
+      "name": "IFA",
+      "group": true,
+      "children": [
+        { "name": "NIFL Premiership", "gTier": 1, "teams": 12, "major": true },
+        { "name": "NIFL Championship", "gTier": 2, "teams": 12, "major": false }
+      ]
+    }
+  ]
+}
