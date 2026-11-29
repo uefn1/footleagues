@@ -2,12 +2,30 @@
   "country": "イングランド",
   "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
   "leagues": [
-    { "name": "Premier League", "tier": 1, "teams": 20, "major": true },
-    { "name": "EFL Championship", "tier": 2, "teams": 24, "major": false },
-    { "name": "EFL League One", "tier": 3, "teams": 24, "major": false },
-    { "name": "EFL League Two", "tier": 4, "teams": 24, "major": false },
-    { "name": "National League", "tier": 5, "teams": 24, "major": false },
-    { "name": "National League North", "tier": 6, "teams": 24, "major": false },
-    { "name": "National League South", "tier": 6, "teams": 24, "major": false }
+    {
+      "name": "Premier League",
+      "group": true,
+      "children": [
+        { "name": "Premier League", "tier": 1, "teams": 20, "major": true }
+      ]
+    },
+    {
+      "name": "EFL",
+      "group": true,
+      "children": [
+        { "name": "EFL Championship", "tier": 2, "teams": 24, "major": false },
+        { "name": "EFL League One", "tier": 3, "teams": 24, "major": false },
+        { "name": "EFL League Two", "tier": 4, "teams": 24, "major": false }
+      ]
+    },
+    {
+      "name": "National League System",
+      "group": true,
+      "children": [
+        { "name": "National League", "tier": 5, "teams": 24, "major": false },
+        { "name": "National League North", "tier": 6, "teams": 24, "major": false },
+        { "name": "National League South", "tier": 6, "teams": 24, "major": false }
+      ]
+    }
   ]
 }
