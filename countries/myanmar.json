@@ -1,0 +1,7 @@
+{
+  "country": "ミャンマー",
+  "flag": "🇲🇲",
+  "leagues": [{ "name": "MFF", "group": true, "children": [
+    { "name": "Myanmar National League", "gTier": 1, "teams": 12, "major": true }
+  ] }]
+}
