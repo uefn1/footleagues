@@ -3,6 +3,7 @@ const search = document.getElementById('search');
 const majorOnly = document.getElementById('majorOnly');
 const tierFilter = document.getElementById('tierFilter');
 let data = [];
+let gender = 'men'; // 'men' | 'women'
 
 async function fetchJson(url) {
   const res = await fetch(url);
@@ -12,12 +13,10 @@ async function fetchJson(url) {
 
 function isMajor(l) {
   if (typeof l.major === 'boolean') return l.major;
-  // グループ内 G Tier 1 を主要のデフォルトに
   if (l.gTier != null) return Number(l.gTier) === 1;
   return false;
 }
 
-/** 正規化: gTier があれば G、なければ N Tier */
 function normalizeLeaf(c, teamMap) {
   const hasG = c.gTier != null && c.gTier !== '' && !Number.isNaN(Number(c.gTier));
   const leaf = {
@@ -28,15 +27,12 @@ function normalizeLeaf(c, teamMap) {
     gTier: hasG ? Number(c.gTier) : null,
     nTier: !hasG
   };
-  // 旧 tier フィールドが残っていれば無視（互換のため読まない）
   leaf.major = isMajor({ ...c, gTier: leaf.gTier });
   return leaf;
 }
 
 function badgeInfo(l) {
-  if (l.nTier || l.gTier == null) {
-    return { text: 'N Tier', cls: 'nt' };
-  }
+  if (l.nTier || l.gTier == null) return { text: 'N Tier', cls: 'nt' };
   const n = Number(l.gTier);
   if (n === 1) return { text: 'G Tier 1', cls: 'g1' };
   if (n === 2) return { text: 'G Tier 2', cls: 'g2' };
@@ -64,10 +60,35 @@ function normalizeEntries(raw, teamMap) {
         children: item.children.map(c => normalizeLeaf(c, teamMap))
       };
     }
-    // 単体 → 原則 N Tier（グループ内順位なし）
-    // gTier が明示されていれば尊重
     return { group: false, ...normalizeLeaf(item, teamMap) };
   });
+}
+
+/** グループ名が女子系かどうか（旧データ互換） */
+function isWomenGroupName(name) {
+  if (!name) return false;
+  const n = String(name);
+  return /女子|women|woman|female|féminin|femenin|femminile|damen|vrouw/i.test(n);
+}
+
+function splitByGender(rawLeagues, womenRaw, teamMap) {
+  const menSrc = [];
+  const womenSrc = [...(womenRaw || [])];
+
+  for (const item of rawLeagues || []) {
+    if (item.group && isWomenGroupName(item.name)) {
+      womenSrc.push(item);
+    } else if (!item.group && isWomenGroupName(item.name)) {
+      womenSrc.push(item);
+    } else {
+      menSrc.push(item);
+    }
+  }
+
+  return {
+    men: normalizeEntries(menSrc, teamMap),
+    women: normalizeEntries(womenSrc, teamMap)
+  };
 }
 
 function flattenLeaves(entries) {
@@ -105,7 +126,9 @@ async function load() {
       const teamMap = {};
       for (const l of teamData.leagues || []) teamMap[l.name] = l.teams || [];
       country.code = c.code;
-      country.entries = normalizeEntries(country.leagues, teamMap);
+      const split = splitByGender(country.leagues, country.womenLeagues, teamMap);
+      country.entriesMen = split.men;
+      country.entriesWomen = split.women;
       return country;
     }));
     render();
@@ -161,17 +184,21 @@ function render() {
   const tf = tierFilter.value;
   const forceOpen = !!(q || onlyMajor || tf);
 
+  document.body.classList.toggle('gender-women', gender === 'women');
+  document.body.classList.toggle('gender-men', gender === 'men');
+
   app.innerHTML = '';
   for (const c of data) {
+    const entries = gender === 'women' ? c.entriesWomen : c.entriesMen;
     const countryHit = q && c.country.toLowerCase().includes(q);
     const filtered = [];
-    for (const e of c.entries) {
+    for (const e of entries) {
       const m = entryMatches(e, countryHit ? '' : q, onlyMajor, tf);
       if (m) filtered.push(m);
     }
     if (!filtered.length) continue;
 
-    const allLeaves = flattenLeaves(c.entries);
+    const allLeaves = flattenLeaves(entries);
     const majorCount = allLeaves.filter(l => l.major).length;
 
     const div = document.createElement('div');
@@ -195,9 +222,23 @@ function render() {
     app.appendChild(div);
   }
   if (!app.children.length) {
-    app.innerHTML = '<div class="empty">該当する国・リーグが見つかりません</div>';
+    app.innerHTML = gender === 'women'
+      ? '<div class="empty">女子リーグのデータがまだありません（各国に womenLeagues を追加してください）</div>'
+      : '<div class="empty">該当する国・リーグが見つかりません</div>';
   }
 }
+
+document.querySelectorAll('.tab').forEach(btn => {
+  btn.addEventListener('click', () => {
+    gender = btn.dataset.gender;
+    document.querySelectorAll('.tab').forEach(b => {
+      const on = b === btn;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    render();
+  });
+});
 
 search.addEventListener('input', render);
 majorOnly.addEventListener('change', render);
