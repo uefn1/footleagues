@@ -2,8 +2,10 @@
   "country": "アメリカ",
   "flag": "🇺🇸",
   "leagues": [
-    { "name": "Major League Soccer", "tier": 1, "teams": 30 },
-    { "name": "USL Championship", "tier": 2, "teams": 24 },
-    { "name": "USL League One", "tier": 3, "teams": 14 }
+    { "name": "Major League Soccer", "tier": 1, "teams": 30, "major": true },
+    { "name": "USL Championship", "tier": 2, "teams": 24, "major": false },
+    { "name": "USL League One", "tier": 3, "teams": 14, "major": false },
+    { "name": "MLS Next Pro", "tier": 3, "teams": 29, "major": false },
+    { "name": "NISA", "tier": 3, "teams": 9, "major": false }
   ]
 }
