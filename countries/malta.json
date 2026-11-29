@@ -1,0 +1,8 @@
+{
+  "country": "マルタ",
+  "flag": "🇲🇹",
+  "leagues": [{ "name": "MFA", "group": true, "children": [
+    { "name": "Premier League", "gTier": 1, "teams": 12, "major": true },
+    { "name": "Challenge League", "gTier": 2, "teams": 16, "major": false }
+  ] }]
+}
