@@ -1,0 +1,8 @@
+{
+  "country": "ウクライナ",
+  "flag": "🇺🇦",
+  "leagues": [
+    { "name": "Ukrainian Premier League", "tier": 1, "teams": 16 },
+    { "name": "Persha Liga", "tier": 2, "teams": 16 }
+  ]
+}
