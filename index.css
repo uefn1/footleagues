@@ -1,15 +1,35 @@
 :root {
   --bg:#0f1420; --card:#1a2233; --accent:#4fc3f7; --text:#e8ecf4; --muted:#94a3b8;
   --major:#22c55e; --major-bg:#163226; --lower:#64748b; --group:#3b82f6;
+  --women:#ec4899; --women-bg:#3b1a2e;
 }
 * { box-sizing:border-box; margin:0; padding:0; }
 body { font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif; background:var(--bg); color:var(--text); min-height:100vh; }
-header { padding:2rem 1rem; text-align:center; background:linear-gradient(135deg,#12203a,#0f1420); }
+header { padding:2rem 1rem 1rem; text-align:center; background:linear-gradient(135deg,#12203a,#0f1420); }
 header h1 { font-size:1.8rem; margin-bottom:.3rem; }
 header p { color:var(--muted); font-size:.95rem; }
+
+.tabs {
+  max-width:900px; margin:0 auto; padding:0 1rem;
+  display:flex; gap:.4rem; justify-content:center;
+}
+.tab {
+  flex:1; max-width:200px; padding:.7rem 1rem; border:1px solid #2b3a55;
+  border-radius:10px 10px 0 0; background:#121a28; color:var(--muted);
+  font-size:1rem; font-weight:600; cursor:pointer; transition:background .15s, color .15s, border-color .15s;
+}
+.tab:hover { color:var(--text); background:#182234; }
+.tab.active[data-gender="men"] {
+  background:var(--card); color:var(--accent); border-color:var(--accent); border-bottom-color:var(--card);
+}
+.tab.active[data-gender="women"] {
+  background:var(--card); color:#f9a8d4; border-color:var(--women); border-bottom-color:var(--card);
+}
+
 .toolbar {
-  max-width:900px; margin:1.2rem auto; padding:0 1rem;
+  max-width:900px; margin:0 auto 1.2rem; padding:1rem 1rem .2rem;
   display:flex; flex-wrap:wrap; gap:.7rem; align-items:center;
+  border-top:1px solid #2b3a55;
 }
 #search {
   flex:1; min-width:160px; padding:.7rem 1rem; border-radius:10px;
@@ -71,6 +91,10 @@ main { max-width:900px; margin:0 auto 3rem; padding:0 1rem; }
 .league.major-league {
   background:var(--major-bg); border:1px solid #1e4d36; margin-bottom:.35rem;
 }
+body.gender-women .league.major-league {
+  background:var(--women-bg); border-color:#9d174d;
+}
+body.gender-women .major-tag { background:var(--women); color:#fff; }
 .league-top { display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; }
 .tier-badge {
   font-size:.72rem; padding:.15rem .5rem; border-radius:999px; font-weight:600;
@@ -94,4 +118,5 @@ main { max-width:900px; margin:0 auto 3rem; padding:0 1rem; }
 @media (max-width:560px) {
   .toolbar { flex-direction:column; align-items:stretch; }
   #tierFilter, .filter-check { width:100%; }
+  .tab { max-width:none; }
 }
