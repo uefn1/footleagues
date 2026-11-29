@@ -1,0 +1,7 @@
+{
+  "country": "ベリーズ",
+  "flag": "🇧🇿",
+  "leagues": [{ "name": "FFB", "group": true, "children": [
+    { "name": "Premier League of Belize", "gTier": 1, "teams": 8, "major": true }
+  ] }]
+}
