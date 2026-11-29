@@ -1,0 +1,15 @@
+{
+  "country": "インドネシア",
+  "flag": "🇮🇩",
+  "leagues": [
+    {
+      "name": "PSSI",
+      "group": true,
+      "children": [
+        { "name": "Liga 1", "gTier": 1, "teams": 18, "major": true },
+        { "name": "Liga 2", "gTier": 2, "teams": 26, "major": false },
+        { "name": "Liga 3", "gTier": 3, "teams": 80, "major": false }
+      ]
+    }
+  ]
+}
