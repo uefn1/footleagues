@@ -1,59 +1,85 @@
 # footleagues
 
-国別サッカーリーグ一覧。主要リーグとその他（下位）リーグを分けて表示します。
+国別サッカーリーグ一覧。**上下関係のあるリーグは親グループのプルダウン**でまとめます。
 
-## UI
-
-- **主要リーグ** … 緑バッジ「主要」＋強調カードで常時表示
-- **下位リーグ** … 国ごとに `<details>` プルダウンで開閉（明確な tier がある場合は Tier 2 / 3 / 4… とグループ化）
-- ツールバー
-  - 検索（国名・リーグ名）
-  - 「主要リーグのみ」チェック
-  - ティア絞り込みセレクト（全 / Tier1 / 2 / 3 / 4以下）
-
-## 構成
+## 表示の考え方
 
 ```
-footleagues/
-├── index.html
-├── index.js
-├── index.css
-└── countries/
-    ├── index.json
-    ├── japan.json
-    └── …
+🇯🇵 日本
+  ▸ Jリーグ          ← 階層1（親・プルダウン）
+      J1リーグ       ← 階層2（子）
+      J2リーグ
+      J3リーグ
+  ▸ JFL
+  ▸ 地域リーグ
 ```
 
-## 国別 JSON 形式
+- 親（`group: true`）→ クリックで開閉するプルダウン
+- 子（`children`）→ Tier・主要バッジ付きの各リーグ
+- グループなしの単体リーグもそのまま表示可能（後方互換）
+
+## ツールバー
+
+- 検索（国名・リーグ名）
+- 「主要リーグのみ」
+- ティア絞り込み（全 / Tier1 / 2 / 3 / 4以下）
+
+## JSON 形式
 
 ```json
 {
   "country": "日本",
   "flag": "🇯🇵",
   "leagues": [
-    { "name": "J1リーグ", "tier": 1, "teams": 20, "major": true },
-    { "name": "J2リーグ", "tier": 2, "teams": 20, "major": false },
-    { "name": "JFL", "tier": 4, "teams": 16, "major": false }
+    {
+      "name": "Jリーグ",
+      "group": true,
+      "children": [
+        { "name": "J1リーグ", "tier": 1, "teams": 20, "major": true },
+        { "name": "J2リーグ", "tier": 2, "teams": 20, "major": false },
+        { "name": "J3リーグ", "tier": 3, "teams": 20, "major": false }
+      ]
+    },
+    {
+      "name": "地域リーグ",
+      "group": true,
+      "children": [
+        { "name": "地域リーグ（関東）", "tier": 5, "teams": 12, "major": false }
+      ]
+    }
   ]
 }
 ```
 
-- `major: true` … 主要リーグ（省略時は `tier === 1` を主要扱い）
-- `tier` … ピラミッド上の階層（1が最上位）
-- 任意で `countries/{code}-teams.json` を置くとチーム名チップを表示
-
-## 下位リーグの拡充例
-
-| 国 | 主な下位例 |
+| フィールド | 意味 |
 |---|---|
-| 日本 | J2 / J3 / JFL / 地域リーグ |
-| イングランド | Championship〜National League South |
-| ドイツ | 2./3. Liga / Regionalliga 各地域 |
-| スペイン | Hypermotion / Primera〜Tercera Federación |
-| イタリア | Serie B / C / D |
+| `group: true` | 親（階層1）。`children` 必須 |
+| `children` | 子リーグ配列（階層2） |
+| `tier` | ピラミッド上の順位（1が最上位） |
+| `major` | 主要リーグ（省略時は `tier === 1`） |
+
+単体のまま書く場合:
+
+```json
+{ "name": "A-League Men", "tier": 1, "teams": 13, "major": true }
+```
+
+## グループ化済みの例
+
+| 国 | 親グループ例 |
+|---|---|
+| 日本 | Jリーグ / JFL / 地域リーグ |
+| イングランド | Premier League / EFL / National League System |
+| ドイツ | Bundesliga / 3. Liga / Regionalliga |
+| スペイン | LaLiga / RFEF |
+| イタリア | Lega Serie A·B / Lega Pro·D |
+| フランス | Ligue 1·2 / National |
+| ブラジル | Brasileirão |
+| 韓国 | K League / K3·K4 |
+| スコットランド | SPFL |
 
 ## 使い方
 
-1. `countries/{code}.json` を追加
-2. `countries/index.json` にエントリ追加
-3. GitHub Pages 等の HTTP サーバーで開く（`file://` は CORS で失敗しやすい）
+1. `countries/{code}.json` を追加・編集
+2. `countries/index.json` に国を登録
+3. GitHub Pages 等の HTTP サーバーで開く
