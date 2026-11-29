@@ -3,11 +3,28 @@
   "flag": "🇬🇭",
   "leagues": [
     {
-      "name": "GFA",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "Ghana Premier League", "gTier": 1, "teams": 18, "major": true },
-        { "name": "Division One League", "gTier": 2, "teams": 48, "major": false }
+        { "name": "Division One League", "gTier": 2, "teams": 48, "major": false },
+        { "name": "Division Two League", "gTier": 3, "teams": 80, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Ghana FA Cup", "nTier": true, "teams": 64, "major": true }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Ghana Women's Premier League", "gTier": 1, "teams": 20, "major": true }
       ]
     }
   ]
