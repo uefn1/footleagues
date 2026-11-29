@@ -1,0 +1,7 @@
+{
+  "country": "ギニア",
+  "flag": "🇬🇳",
+  "leagues": [{ "name": "FGF", "group": true, "children": [
+    { "name": "Ligue 1 Pro", "gTier": 1, "teams": 14, "major": true }
+  ] }]
+}
