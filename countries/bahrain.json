@@ -1,8 +1,22 @@
 {
   "country": "バーレーン",
   "flag": "🇧🇭",
-  "leagues": [{ "name": "BFA", "group": true, "children": [
-    { "name": "Premier League", "gTier": 1, "teams": 12, "major": true },
-    { "name": "Second Division", "gTier": 2, "teams": 12, "major": false }
-  ] }]
+  "leagues": [
+    {
+      "name": "全国リーグ",
+      "group": true,
+      "children": [
+        { "name": "Premier League", "gTier": 1, "teams": 12, "major": true },
+        { "name": "Second Division", "gTier": 2, "teams": 12, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "King's Cup", "nTier": true, "teams": 16, "major": true },
+        { "name": "Bahraini Super Cup", "nTier": true, "teams": 2, "major": false }
+      ]
+    }
+  ]
 }
