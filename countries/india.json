@@ -3,12 +3,40 @@
   "flag": "🇮🇳",
   "leagues": [
     {
-      "name": "Indian pyramid",
+      "name": "全国プロ",
       "group": true,
       "children": [
         { "name": "Indian Super League", "gTier": 1, "teams": 13, "major": true },
         { "name": "I-League", "gTier": 2, "teams": 13, "major": false },
-        { "name": "I-League 2", "gTier": 3, "teams": 8, "major": false }
+        { "name": "I-League 2", "gTier": 3, "teams": 8, "major": false },
+        { "name": "I-League 3", "gTier": 4, "teams": 20, "major": false }
+      ]
+    },
+    {
+      "name": "州リーグ",
+      "group": true,
+      "children": [
+        { "name": "Calcutta Football League", "nTier": true, "teams": 26, "major": false },
+        { "name": "Mumbai Football League", "nTier": true, "teams": 16, "major": false },
+        { "name": "Goa Professional League", "nTier": true, "teams": 12, "major": false },
+        { "name": "その他州リーグ", "nTier": true, "teams": 200, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Durand Cup", "nTier": true, "teams": 24, "major": true },
+        { "name": "Super Cup", "nTier": true, "teams": 16, "major": true }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Indian Women's League", "gTier": 1, "teams": 8, "major": true }
       ]
     }
   ]
