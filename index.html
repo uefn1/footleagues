@@ -9,17 +9,18 @@
 <body>
 <header>
   <h1>⚽ Football Leagues</h1>
-  <p>国別サッカーリーグ一覧（主要リーグと下位リーグを区別）</p>
+  <p>国別サッカーリーグ一覧（G tier / N Tier）</p>
 </header>
 <div class="toolbar">
   <input id="search" type="search" placeholder="国名・リーグ名で検索…">
   <label class="filter-check"><input type="checkbox" id="majorOnly"> 主要リーグのみ</label>
-  <select id="tierFilter" title="ティアで絞り込み">
-    <option value="">全ティア</option>
-    <option value="1">Tier 1（主要）</option>
-    <option value="2">Tier 2</option>
-    <option value="3">Tier 3</option>
-    <option value="4+">Tier 4以下</option>
+  <select id="tierFilter" title="G tier / N Tier で絞り込み">
+    <option value="">すべて</option>
+    <option value="g1">G Tier 1</option>
+    <option value="g2">G Tier 2</option>
+    <option value="g3">G Tier 3</option>
+    <option value="g4+">G Tier 4+</option>
+    <option value="n">N Tier</option>
   </select>
 </div>
 <main id="app"><div class="empty">読み込み中…</div></main>
