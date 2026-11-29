@@ -1,8 +1,22 @@
 {
   "country": "ヨルダン",
   "flag": "🇯🇴",
-  "leagues": [{ "name": "JFA", "group": true, "children": [
-    { "name": "Pro League", "gTier": 1, "teams": 12, "major": true },
-    { "name": "Division 1", "gTier": 2, "teams": 14, "major": false }
-  ] }]
+  "leagues": [
+    {
+      "name": "全国リーグ",
+      "group": true,
+      "children": [
+        { "name": "Pro League", "gTier": 1, "teams": 12, "major": true },
+        { "name": "Division 1", "gTier": 2, "teams": 14, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Jordan FA Cup", "nTier": true, "teams": 16, "major": true },
+        { "name": "Super Cup", "nTier": true, "teams": 2, "major": false }
+      ]
+    }
+  ]
 }
