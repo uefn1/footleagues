@@ -1,0 +1,7 @@
+{
+  "country": "北朝鮮",
+  "flag": "🇰🇵",
+  "leagues": [{ "name": "DPRK FA", "group": true, "children": [
+    { "name": "DPR Korea League", "gTier": 1, "teams": 12, "major": true }
+  ] }]
+}
