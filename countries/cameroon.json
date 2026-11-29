@@ -1,0 +1,14 @@
+{
+  "country": "カメルーン",
+  "flag": "🇨🇲",
+  "leagues": [
+    {
+      "name": "FECAFOOT",
+      "group": true,
+      "children": [
+        { "name": "Elite One", "gTier": 1, "teams": 16, "major": true },
+        { "name": "Elite Two", "gTier": 2, "teams": 16, "major": false }
+      ]
+    }
+  ]
+}
