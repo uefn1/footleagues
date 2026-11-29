@@ -1,0 +1,14 @@
+{
+  "country": "エクアドル",
+  "flag": "🇪🇨",
+  "leagues": [
+    {
+      "name": "FEF",
+      "group": true,
+      "children": [
+        { "name": "Serie A", "gTier": 1, "teams": 16, "major": true },
+        { "name": "Serie B", "gTier": 2, "teams": 10, "major": false }
+      ]
+    }
+  ]
+}
