@@ -1,0 +1,7 @@
+{
+  "country": "ニジェール",
+  "flag": "🇳🇪",
+  "leagues": [{ "name": "FENIFOOT", "group": true, "children": [
+    { "name": "Super Ligue", "gTier": 1, "teams": 14, "major": true }
+  ] }]
+}
