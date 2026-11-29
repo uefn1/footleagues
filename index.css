@@ -42,7 +42,6 @@ main { max-width:900px; margin:0 auto 3rem; padding:0 1rem; }
 }
 .country.open .leagues { display:block; }
 
-/* 階層1: 親グループ（Jリーグ など）プルダウン */
 .league-group {
   margin-bottom:.55rem; border:1px solid #2b3a55; border-radius:10px; overflow:hidden;
 }
@@ -74,13 +73,13 @@ main { max-width:900px; margin:0 auto 3rem; padding:0 1rem; }
 }
 .league-top { display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; }
 .tier-badge {
-  background:#24365a; color:var(--accent); font-size:.72rem;
-  padding:.15rem .5rem; border-radius:999px; font-weight:600;
+  font-size:.72rem; padding:.15rem .5rem; border-radius:999px; font-weight:600;
 }
-.tier-badge.t1 { background:#14532d; color:#86efac; }
-.tier-badge.t2 { background:#1e3a5f; color:#93c5fd; }
-.tier-badge.t3 { background:#3b2f1a; color:#fcd34d; }
-.tier-badge.t4 { background:#3f1d2e; color:#f9a8d4; }
+.tier-badge.g1 { background:#14532d; color:#86efac; }
+.tier-badge.g2 { background:#1e3a5f; color:#93c5fd; }
+.tier-badge.g3 { background:#3b2f1a; color:#fcd34d; }
+.tier-badge.g4 { background:#3f1d2e; color:#f9a8d4; }
+.tier-badge.nt { background:#334155; color:#cbd5e1; }
 .major-tag {
   background:var(--major); color:#052e16; font-size:.68rem; font-weight:700;
   padding:.12rem .45rem; border-radius:999px;
