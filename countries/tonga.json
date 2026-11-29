@@ -1,0 +1,7 @@
+{
+  "country": "トンガ",
+  "flag": "🇹🇴",
+  "leagues": [{ "name": "TFA", "group": true, "children": [
+    { "name": "Major League", "gTier": 1, "teams": 8, "major": true }
+  ] }]
+}
