@@ -47,13 +47,23 @@
       ]
     },
     {
-      "name": "ユース・年齢制限",
+      "name": "年齢制限 A-Junioren（U-19）",
       "group": true,
       "children": [
-        { "name": "A-Junioren Bundesliga（U-19）", "gTier": 1, "teams": 42, "major": true },
-        { "name": "B-Junioren Bundesliga（U-17）", "gTier": 1, "teams": 42, "major": true },
+        { "name": "A-Junioren Bundesliga Nord/Nordost", "gTier": 1, "teams": 14, "major": true },
+        { "name": "A-Junioren Bundesliga West", "gTier": 1, "teams": 14, "major": true },
+        { "name": "A-Junioren Bundesliga Süd/Südwest", "gTier": 1, "teams": 14, "major": true },
         { "name": "Regionalliga A-Junioren", "gTier": 2, "teams": 80, "major": false },
         { "name": "DFB-Junioren-Vereinspokal", "nTier": true, "teams": 32, "major": false }
+      ]
+    },
+    {
+      "name": "年齢制限 B/C-Junioren",
+      "group": true,
+      "children": [
+        { "name": "B-Junioren Bundesliga（U-17）", "gTier": 1, "teams": 42, "major": true },
+        { "name": "C-Junioren Regionalliga（U-15）", "gTier": 1, "teams": 60, "major": false },
+        { "name": "D/E-Junioren（U-13 / U-11）", "nTier": true, "teams": 200, "major": false }
       ]
     },
     {
