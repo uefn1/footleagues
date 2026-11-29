@@ -12,44 +12,61 @@ async function fetchJson(url) {
 
 function isMajor(l) {
   if (typeof l.major === 'boolean') return l.major;
-  return Number(l.tier) === 1;
+  // グループ内 G Tier 1 を主要のデフォルトに
+  if (l.gTier != null) return Number(l.gTier) === 1;
+  return false;
 }
 
-function tierClass(t) {
-  const n = Number(t);
-  if (n === 1) return 't1';
-  if (n === 2) return 't2';
-  if (n === 3) return 't3';
-  return 't4';
+/** 正規化: gTier があれば G、なければ N Tier */
+function normalizeLeaf(c, teamMap) {
+  const hasG = c.gTier != null && c.gTier !== '' && !Number.isNaN(Number(c.gTier));
+  const leaf = {
+    name: c.name,
+    teams: c.teams,
+    major: false,
+    teamList: teamMap[c.name] || [],
+    gTier: hasG ? Number(c.gTier) : null,
+    nTier: !hasG
+  };
+  // 旧 tier フィールドが残っていれば無視（互換のため読まない）
+  leaf.major = isMajor({ ...c, gTier: leaf.gTier });
+  return leaf;
+}
+
+function badgeInfo(l) {
+  if (l.nTier || l.gTier == null) {
+    return { text: 'N Tier', cls: 'nt' };
+  }
+  const n = Number(l.gTier);
+  if (n === 1) return { text: 'G Tier 1', cls: 'g1' };
+  if (n === 2) return { text: 'G Tier 2', cls: 'g2' };
+  if (n === 3) return { text: 'G Tier 3', cls: 'g3' };
+  return { text: 'G Tier ' + n, cls: 'g4' };
 }
 
 function matchTierFilter(l, tf) {
   if (!tf) return true;
-  const t = Number(l.tier) || 99;
-  if (tf === '4+') return t >= 4;
-  return t === Number(tf);
+  if (tf === 'n') return !!l.nTier || l.gTier == null;
+  if (tf === 'g4+') return !l.nTier && l.gTier != null && Number(l.gTier) >= 4;
+  if (tf.startsWith('g')) {
+    const n = Number(tf.slice(1));
+    return !l.nTier && l.gTier != null && Number(l.gTier) === n;
+  }
+  return true;
 }
 
-/** leagues 配列を正規化: group は children を持ち、単体は leaf */
 function normalizeEntries(raw, teamMap) {
   return (raw || []).map(item => {
     if (item.group && Array.isArray(item.children)) {
       return {
         group: true,
         name: item.name,
-        children: item.children.map(c => ({
-          ...c,
-          major: isMajor(c),
-          teamList: teamMap[c.name] || []
-        }))
+        children: item.children.map(c => normalizeLeaf(c, teamMap))
       };
     }
-    return {
-      group: false,
-      ...item,
-      major: isMajor(item),
-      teamList: teamMap[item.name] || []
-    };
+    // 単体 → 原則 N Tier（グループ内順位なし）
+    // gTier が明示されていれば尊重
+    return { group: false, ...normalizeLeaf(item, teamMap) };
   });
 }
 
@@ -100,10 +117,11 @@ async function load() {
 function leagueEl(l) {
   const el = document.createElement('div');
   el.className = 'league' + (l.major ? ' major-league' : '');
+  const b = badgeInfo(l);
   const chips = (l.teamList || []).map(t => '<span class="chip">' + t + '</span>').join('');
   el.innerHTML =
     '<div class="league-top">' +
-      '<span class="tier-badge ' + tierClass(l.tier) + '">Tier ' + l.tier + '</span>' +
+      '<span class="tier-badge ' + b.cls + '">' + b.text + '</span>' +
       (l.major ? '<span class="major-tag">主要</span>' : '') +
       '<span class="league-name">' + l.name + '</span>' +
       '<span class="league-teams">' + (l.teams != null ? l.teams + ' チーム' : '') + '</span>' +
@@ -112,26 +130,26 @@ function leagueEl(l) {
   return el;
 }
 
-/** 親子グループ → プルダウン */
 function groupEl(g, forceOpen) {
   const details = document.createElement('details');
   details.className = 'league-group';
   if (forceOpen) details.open = true;
 
   const majorN = g.children.filter(c => c.major).length;
-  const summaryBits =
-    '<span class="group-name">' + g.name + '</span>' +
-    '<span class="group-meta">' + g.children.length + ' リーグ' +
-      (majorN ? ' · 主要 ' + majorN : '') + '</span>' +
-    '<span class="chev">▶</span>';
-
-  details.innerHTML = '<summary class="group-summary">' + summaryBits + '</summary><div class="group-body"></div>';
+  details.innerHTML =
+    '<summary class="group-summary">' +
+      '<span class="group-name">' + g.name + '</span>' +
+      '<span class="group-meta">' + g.children.length + ' リーグ' +
+        (majorN ? ' · 主要 ' + majorN : '') + '</span>' +
+      '<span class="chev">▶</span>' +
+    '</summary><div class="group-body"></div>';
   const body = details.querySelector('.group-body');
 
-  // 階層内: 主要を先に、その後 tier 順
   const sorted = [...g.children].sort((a, b) => {
     if (a.major !== b.major) return a.major ? -1 : 1;
-    return (Number(a.tier) || 99) - (Number(b.tier) || 99);
+    const ga = a.gTier == null ? 999 : Number(a.gTier);
+    const gb = b.gTier == null ? 999 : Number(b.gTier);
+    return ga - gb || a.name.localeCompare(b.name);
   });
   sorted.forEach(l => body.appendChild(leagueEl(l)));
   return details;
@@ -148,14 +166,8 @@ function render() {
     const countryHit = q && c.country.toLowerCase().includes(q);
     const filtered = [];
     for (const e of c.entries) {
-      if (countryHit) {
-        // 国名一致時はフィルタ条件のみ適用（検索語はスキップ）
-        const m = entryMatches(e, '', onlyMajor, tf);
-        if (m) filtered.push(m);
-      } else {
-        const m = entryMatches(e, q, onlyMajor, tf);
-        if (m) filtered.push(m);
-      }
+      const m = entryMatches(e, countryHit ? '' : q, onlyMajor, tf);
+      if (m) filtered.push(m);
     }
     if (!filtered.length) continue;
 
@@ -174,19 +186,9 @@ function render() {
       '<div class="leagues"></div>';
 
     const box = div.querySelector('.leagues');
-
     for (const e of filtered) {
-      if (e.group) {
-        box.appendChild(groupEl(e, forceOpen));
-      } else {
-        // 単体リーグ（グループなし）
-        if (e.major) {
-          box.appendChild(leagueEl(e));
-        } else {
-          // 単独の下位は小さなラッパーで揃える
-          box.appendChild(leagueEl(e));
-        }
-      }
+      if (e.group) box.appendChild(groupEl(e, forceOpen));
+      else box.appendChild(leagueEl(e));
     }
 
     div.querySelector('.country-head').addEventListener('click', () => div.classList.toggle('open'));
