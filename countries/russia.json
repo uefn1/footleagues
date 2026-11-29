@@ -2,8 +2,14 @@
   "country": "ロシア",
   "flag": "🇷🇺",
   "leagues": [
-    { "name": "Russian Premier League", "tier": 1, "teams": 16, "major": true },
-    { "name": "First League", "tier": 2, "teams": 18, "major": false },
-    { "name": "Second League", "tier": 3, "teams": 66, "major": false }
+    {
+      "name": "Russian pyramid",
+      "group": true,
+      "children": [
+        { "name": "Russian Premier League", "gTier": 1, "teams": 16, "major": true },
+        { "name": "First League", "gTier": 2, "teams": 18, "major": false },
+        { "name": "Second League", "gTier": 3, "teams": 66, "major": false }
+      ]
+    }
   ]
 }
