@@ -1,0 +1,7 @@
+{
+  "country": "ナミビア",
+  "flag": "🇳🇦",
+  "leagues": [{ "name": "NFA", "group": true, "children": [
+    { "name": "Premier League", "gTier": 1, "teams": 16, "major": true }
+  ] }]
+}
