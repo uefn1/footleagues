@@ -3,11 +3,28 @@
   "flag": "🇵🇾",
   "leagues": [
     {
-      "name": "APF",
+      "name": "プロリーグ",
       "group": true,
       "children": [
-        { "name": "División de Honor", "gTier": 1, "teams": 12, "major": true },
+        { "name": "División de Honor（Apertura/Clausura）", "gTier": 1, "teams": 12, "major": true },
         { "name": "División Intermedia", "gTier": 2, "teams": 16, "major": false }
+      ]
+    },
+    {
+      "name": "3部・4部",
+      "group": true,
+      "children": [
+        { "name": "Primera B Nacional", "nTier": true, "teams": 16, "major": false },
+        { "name": "Primera B Metropolitana", "nTier": true, "teams": 14, "major": false },
+        { "name": "Primera C", "gTier": 1, "teams": 14, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Copa Paraguay", "nTier": true, "teams": 64, "major": true },
+        { "name": "Supercopa Paraguay", "nTier": true, "teams": 2, "major": false }
       ]
     }
   ]
