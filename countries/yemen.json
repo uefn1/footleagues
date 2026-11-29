@@ -1,0 +1,7 @@
+{
+  "country": "イエメン",
+  "flag": "🇾🇪",
+  "leagues": [{ "name": "YFA", "group": true, "children": [
+    { "name": "Yemeni League", "gTier": 1, "teams": 14, "major": true }
+  ] }]
+}
