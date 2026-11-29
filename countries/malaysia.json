@@ -3,11 +3,30 @@
   "flag": "🇲🇾",
   "leagues": [
     {
-      "name": "FAM",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "Malaysia Super League", "gTier": 1, "teams": 13, "major": true },
-        { "name": "Malaysia A1 Semi-Pro", "gTier": 2, "teams": 16, "major": false }
+        { "name": "Malaysia A1 Semi-Pro League", "gTier": 2, "teams": 16, "major": false },
+        { "name": "Malaysia A2 Amateur League", "gTier": 3, "teams": 20, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Malaysia FA Cup", "nTier": true, "teams": 32, "major": true },
+        { "name": "Malaysia Cup", "nTier": true, "teams": 16, "major": true },
+        { "name": "MFL Challenge Cup", "nTier": true, "teams": 8, "major": false }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "National Women's League", "gTier": 1, "teams": 8, "major": true }
       ]
     }
   ]
