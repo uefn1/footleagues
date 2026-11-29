@@ -1,0 +1,15 @@
+{
+  "country": "ハンガリー",
+  "flag": "🇭🇺",
+  "leagues": [
+    {
+      "name": "MLSZ",
+      "group": true,
+      "children": [
+        { "name": "NB I", "gTier": 1, "teams": 12, "major": true },
+        { "name": "NB II", "gTier": 2, "teams": 16, "major": false },
+        { "name": "NB III", "gTier": 3, "teams": 64, "major": false }
+      ]
+    }
+  ]
+}
