@@ -40,11 +40,12 @@
   ],
   "womenLeagues": [
     {
-      "name": "NWSL",
+      "name": "NWSL / USL",
       "group": true,
       "children": [
         { "name": "National Women's Soccer League", "gTier": 1, "teams": 14, "major": true },
-        { "name": "USL Super League", "gTier": 2, "teams": 8, "major": false }
+        { "name": "USL Super League", "gTier": 2, "teams": 8, "major": false },
+        { "name": "USL W League", "gTier": 3, "teams": 80, "major": false }
       ]
     },
     {
