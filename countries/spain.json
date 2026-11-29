@@ -36,13 +36,23 @@
       ]
     },
     {
-      "name": "ユース・年齢制限",
+      "name": "年齢制限 Juvenil（U-19）",
       "group": true,
       "children": [
-        { "name": "División de Honor Juvenil（U-19）", "gTier": 1, "teams": 112, "major": true },
+        { "name": "División de Honor Juvenil（7グループ）", "gTier": 1, "teams": 112, "major": true },
         { "name": "Liga Nacional Juvenil", "gTier": 2, "teams": 300, "major": false },
-        { "name": "Copa de Campeones Juvenil", "nTier": true, "teams": 7, "major": false },
+        { "name": "Copa de Campeones Juvenil", "nTier": true, "teams": 7, "major": true },
         { "name": "Copa del Rey Juvenil", "nTier": true, "teams": 32, "major": true }
+      ]
+    },
+    {
+      "name": "年齢制限 Cadete / Infantil",
+      "group": true,
+      "children": [
+        { "name": "Liga Nacional Cadete（U-16）", "gTier": 1, "teams": 100, "major": false },
+        { "name": "Preferente Cadete（各州）", "nTier": true, "teams": 200, "major": false },
+        { "name": "Liga Infantil（U-14）", "nTier": true, "teams": 300, "major": false },
+        { "name": "Alevín / Benjamín（U-12以下）", "nTier": true, "teams": 500, "major": false }
       ]
     },
     {
