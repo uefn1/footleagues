@@ -2,6 +2,7 @@
   "country": "オーストラリア",
   "flag": "🇦🇺",
   "leagues": [
-    { "name": "A-League Men", "tier": 1, "teams": 13 }
+    { "name": "A-League Men", "tier": 1, "teams": 13, "major": true },
+    { "name": "National Premier Leagues", "tier": 2, "teams": 90, "major": false }
   ]
 }
