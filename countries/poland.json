@@ -2,8 +2,14 @@
   "country": "ポーランド",
   "flag": "🇵🇱",
   "leagues": [
-    { "name": "Ekstraklasa", "tier": 1, "teams": 18, "major": true },
-    { "name": "I liga", "tier": 2, "teams": 18, "major": false },
-    { "name": "II liga", "tier": 3, "teams": 18, "major": false }
+    {
+      "name": "Polish pyramid",
+      "group": true,
+      "children": [
+        { "name": "Ekstraklasa", "gTier": 1, "teams": 18, "major": true },
+        { "name": "I liga", "gTier": 2, "teams": 18, "major": false },
+        { "name": "II liga", "gTier": 3, "teams": 18, "major": false }
+      ]
+    }
   ]
 }
