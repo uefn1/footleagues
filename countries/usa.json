@@ -2,10 +2,28 @@
   "country": "アメリカ",
   "flag": "🇺🇸",
   "leagues": [
-    { "name": "Major League Soccer", "tier": 1, "teams": 30, "major": true },
-    { "name": "USL Championship", "tier": 2, "teams": 24, "major": false },
-    { "name": "USL League One", "tier": 3, "teams": 14, "major": false },
-    { "name": "MLS Next Pro", "tier": 3, "teams": 29, "major": false },
-    { "name": "NISA", "tier": 3, "teams": 9, "major": false }
+    {
+      "name": "MLS",
+      "group": true,
+      "children": [
+        { "name": "Major League Soccer", "tier": 1, "teams": 30, "major": true },
+        { "name": "MLS Next Pro", "tier": 3, "teams": 29, "major": false }
+      ]
+    },
+    {
+      "name": "USL",
+      "group": true,
+      "children": [
+        { "name": "USL Championship", "tier": 2, "teams": 24, "major": false },
+        { "name": "USL League One", "tier": 3, "teams": 14, "major": false }
+      ]
+    },
+    {
+      "name": "その他",
+      "group": true,
+      "children": [
+        { "name": "NISA", "tier": 3, "teams": 9, "major": false }
+      ]
+    }
   ]
 }
