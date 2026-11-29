@@ -1,0 +1,14 @@
+{
+  "country": "コートジボワール",
+  "flag": "🇨🇮",
+  "leagues": [
+    {
+      "name": "FIF",
+      "group": true,
+      "children": [
+        { "name": "Ligue 1", "gTier": 1, "teams": 16, "major": true },
+        { "name": "Ligue 2", "gTier": 2, "teams": 24, "major": false }
+      ]
+    }
+  ]
+}
