@@ -2,7 +2,8 @@
   "country": "ベルギー",
   "flag": "🇧🇪",
   "leagues": [
-    { "name": "Pro League", "tier": 1, "teams": 16 },
-    { "name": "Challenger Pro League", "tier": 2, "teams": 16 }
+    { "name": "Pro League", "tier": 1, "teams": 16, "major": true },
+    { "name": "Challenger Pro League", "tier": 2, "teams": 16, "major": false },
+    { "name": "Nationale 1", "tier": 3, "teams": 16, "major": false }
   ]
 }
