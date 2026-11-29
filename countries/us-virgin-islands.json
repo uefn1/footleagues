@@ -1,0 +1,7 @@
+{
+  "country": "米領ヴァージン諸島",
+  "flag": "🇻🇮",
+  "leagues": [{ "name": "USVIFA", "group": true, "children": [
+    { "name": "USVI Soccer League", "gTier": 1, "teams": 8, "major": true }
+  ] }]
+}
