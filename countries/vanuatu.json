@@ -1,0 +1,7 @@
+{
+  "country": "バヌアツ",
+  "flag": "🇻🇺",
+  "leagues": [{ "name": "VFF", "group": true, "children": [
+    { "name": "Port Vila Premier League", "gTier": 1, "teams": 8, "major": true }
+  ] }]
+}
