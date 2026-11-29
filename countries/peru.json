@@ -3,11 +3,26 @@
   "flag": "🇵🇪",
   "leagues": [
     {
-      "name": "FPF",
+      "name": "プロリーグ",
       "group": true,
       "children": [
-        { "name": "Liga 1", "gTier": 1, "teams": 18, "major": true },
-        { "name": "Liga 2", "gTier": 2, "teams": 18, "major": false }
+        { "name": "Liga 1（Apertura/Clausura）", "gTier": 1, "teams": 18, "major": true },
+        { "name": "Liga 2", "gTier": 2, "teams": 18, "major": false },
+        { "name": "Liga 3", "gTier": 3, "teams": 36, "major": false }
+      ]
+    },
+    {
+      "name": "アマチュア・地域",
+      "group": true,
+      "children": [
+        { "name": "Copa Perú", "nTier": true, "teams": 50, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Copa Bicentenario", "nTier": true, "teams": 36, "major": true }
       ]
     }
   ]
