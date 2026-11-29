@@ -1,0 +1,10 @@
+{
+  "country": "イングランド",
+  "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+  "leagues": [
+    { "name": "Premier League", "tier": 1, "teams": 20 },
+    { "name": "EFL Championship", "tier": 2, "teams": 24 },
+    { "name": "EFL League One", "tier": 3, "teams": 24 },
+    { "name": "EFL League Two", "tier": 4, "teams": 24 }
+  ]
+}
