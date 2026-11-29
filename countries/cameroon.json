@@ -3,11 +3,28 @@
   "flag": "🇨🇲",
   "leagues": [
     {
-      "name": "FECAFOOT",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "Elite One", "gTier": 1, "teams": 16, "major": true },
-        { "name": "Elite Two", "gTier": 2, "teams": 16, "major": false }
+        { "name": "Elite Two", "gTier": 2, "teams": 16, "major": false },
+        { "name": "Regional Leagues", "gTier": 3, "teams": 80, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Cameroon Cup", "nTier": true, "teams": 32, "major": true }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Cameroon Women's Championship", "gTier": 1, "teams": 12, "major": true }
       ]
     }
   ]
