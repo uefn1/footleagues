@@ -1,0 +1,7 @@
+{
+  "country": "アンギラ",
+  "flag": "🇦🇮",
+  "leagues": [{ "name": "AFA", "group": true, "children": [
+    { "name": "AFA League", "gTier": 1, "teams": 6, "major": true }
+  ] }]
+}
