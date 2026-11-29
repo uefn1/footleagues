@@ -3,12 +3,31 @@
   "flag": "🇸🇦",
   "leagues": [
     {
-      "name": "Saudi pyramid",
+      "name": "プロリーグ",
       "group": true,
       "children": [
         { "name": "Saudi Pro League", "gTier": 1, "teams": 18, "major": true },
         { "name": "First Division League", "gTier": 2, "teams": 18, "major": false },
-        { "name": "Second Division League", "gTier": 3, "teams": 32, "major": false }
+        { "name": "Second Division League", "gTier": 3, "teams": 32, "major": false },
+        { "name": "Third Division League", "gTier": 4, "teams": 40, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "King's Cup", "nTier": true, "teams": 32, "major": true },
+        { "name": "Saudi Super Cup", "nTier": true, "teams": 4, "major": true }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Saudi Women's Premier League", "gTier": 1, "teams": 8, "major": true },
+        { "name": "Saudi Women's First Division", "gTier": 2, "teams": 16, "major": false }
       ]
     }
   ]
