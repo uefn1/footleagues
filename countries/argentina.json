@@ -2,7 +2,9 @@
   "country": "アルゼンチン",
   "flag": "🇦🇷",
   "leagues": [
-    { "name": "Liga Profesional", "tier": 1, "teams": 28 },
-    { "name": "Primera Nacional", "tier": 2, "teams": 38 }
+    { "name": "Liga Profesional", "tier": 1, "teams": 28, "major": true },
+    { "name": "Primera Nacional", "tier": 2, "teams": 38, "major": false },
+    { "name": "Primera B Metropolitana", "tier": 3, "teams": 17, "major": false },
+    { "name": "Torneo Federal A", "tier": 3, "teams": 38, "major": false }
   ]
 }
