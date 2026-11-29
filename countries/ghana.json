@@ -1,0 +1,14 @@
+{
+  "country": "ガーナ",
+  "flag": "🇬🇭",
+  "leagues": [
+    {
+      "name": "GFA",
+      "group": true,
+      "children": [
+        { "name": "Ghana Premier League", "gTier": 1, "teams": 18, "major": true },
+        { "name": "Division One League", "gTier": 2, "teams": 48, "major": false }
+      ]
+    }
+  ]
+}
