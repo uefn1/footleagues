@@ -32,7 +32,10 @@
 | **CONCACAF** | 米・加・墨・中米・カリブ |
 | **OFC** | NZ・フィジー・PNG など |
 
-主要国では **地域リーグ**（日本の都道府県、ドイツ Oberliga、英 Step 5、ブラジル州選手権、スペイン Preferente など）も収録しています。
+主要国では次も収録しています。
+
+- **地域リーグ** … 日本の都道府県、ドイツ Oberliga、英 Step 5、ブラジル州選手権、スペイン Preferente など
+- **ユース・年齢制限** … U-15〜U-21、高校・大学、アカデミー系（「ユース・年齢制限」グループ）
 
 ## ディレクトリ
 
@@ -61,15 +64,15 @@ footleagues/
       "group": true,
       "children": [
         { "name": "J1リーグ", "gTier": 1, "teams": 20, "major": true },
-        { "name": "J2リーグ", "gTier": 2, "teams": 20, "major": false },
-        { "name": "J3リーグ", "gTier": 3, "teams": 20, "major": false }
+        { "name": "J2リーグ", "gTier": 2, "teams": 20, "major": false }
       ]
     },
     {
-      "name": "地域リーグ（5部）",
+      "name": "ユース・年齢制限",
       "group": true,
       "children": [
-        { "name": "関東サッカーリーグ", "nTier": true, "teams": 12, "major": false }
+        { "name": "高円宮杯 JFA U-18サッカープレミアリーグ", "gTier": 1, "teams": 24, "major": true },
+        { "name": "全国高校サッカー選手権大会", "nTier": true, "teams": 48, "major": true }
       ]
     }
   ],
@@ -78,8 +81,7 @@ footleagues/
       "name": "WE / なでしこ",
       "group": true,
       "children": [
-        { "name": "WEリーグ", "gTier": 1, "teams": 12, "major": true },
-        { "name": "なでしこリーグ1部", "gTier": 2, "teams": 12, "major": false }
+        { "name": "WEリーグ", "gTier": 1, "teams": 12, "major": true }
       ]
     }
   ]
@@ -120,4 +122,5 @@ python -m http.server 8080
 
 - チーム数・リーグ名は概算・通称を含むことがあります
 - 小規模協会は1部中心の簡略データです
-- 女子データは主要国中心です（`womenLeagues` 未設定の国は女子タブに表示されません）
+- 女子・ユースは主要国中心です
+- `womenLeagues` 未設定の国は女子タブに表示されません
