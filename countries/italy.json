@@ -44,14 +44,23 @@
       ]
     },
     {
-      "name": "ユース・年齢制限",
+      "name": "年齢制限 Primavera（U-20）",
       "group": true,
       "children": [
-        { "name": "Campionato Primavera 1（U-20）", "gTier": 1, "teams": 20, "major": true },
+        { "name": "Campionato Primavera 1", "gTier": 1, "teams": 20, "major": true },
         { "name": "Campionato Primavera 2", "gTier": 2, "teams": 32, "major": false },
-        { "name": "Campionato Under-17", "nTier": true, "teams": 60, "major": false },
-        { "name": "Campionato Under-15", "nTier": true, "teams": 60, "major": false },
-        { "name": "Coppa Italia Primavera", "nTier": true, "teams": 40, "major": false }
+        { "name": "Coppa Italia Primavera", "nTier": true, "teams": 40, "major": true },
+        { "name": "Supercoppa Primavera", "nTier": true, "teams": 2, "major": false }
+      ]
+    },
+    {
+      "name": "年齢制限 Under-17 / 15 / 14",
+      "group": true,
+      "children": [
+        { "name": "Campionato Nazionale Under-17", "gTier": 1, "teams": 60, "major": true },
+        { "name": "Campionato Nazionale Under-16", "nTier": true, "teams": 60, "major": false },
+        { "name": "Campionato Nazionale Under-15", "gTier": 1, "teams": 60, "major": false },
+        { "name": "Campionato Under-14 / Esordienti", "nTier": true, "teams": 100, "major": false }
       ]
     },
     {
