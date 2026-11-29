@@ -3,12 +3,29 @@
   "flag": "🇲🇽",
   "leagues": [
     {
-      "name": "Liga MX 系",
+      "name": "プロ",
       "group": true,
       "children": [
         { "name": "Liga MX", "gTier": 1, "teams": 18, "major": true },
         { "name": "Liga de Expansión MX", "gTier": 2, "teams": 15, "major": false },
         { "name": "Liga Premier", "gTier": 3, "teams": 36, "major": false }
+      ]
+    },
+    {
+      "name": "アマチュア・セミプロ",
+      "group": true,
+      "children": [
+        { "name": "Liga TDP", "gTier": 1, "teams": 200, "major": false },
+        { "name": "Ligas Estatales", "nTier": true, "teams": 500, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Copa MX（休止中）", "nTier": true, "teams": 0, "major": false },
+        { "name": "Campeón de Campeones", "nTier": true, "teams": 2, "major": true },
+        { "name": "Leagues Cup", "nTier": true, "teams": 47, "major": true }
       ]
     }
   ]
