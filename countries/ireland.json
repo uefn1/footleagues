@@ -1,0 +1,14 @@
+{
+  "country": "アイルランド",
+  "flag": "🇮🇪",
+  "leagues": [
+    {
+      "name": "League of Ireland",
+      "group": true,
+      "children": [
+        { "name": "Premier Division", "gTier": 1, "teams": 10, "major": true },
+        { "name": "First Division", "gTier": 2, "teams": 10, "major": false }
+      ]
+    }
+  ]
+}
