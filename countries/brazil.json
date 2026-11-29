@@ -29,6 +29,25 @@
       ]
     },
     {
+      "name": "州選手権（その他）",
+      "group": true,
+      "children": [
+        { "name": "Paraense（パラー州）", "nTier": true, "teams": 12, "major": false },
+        { "name": "Amazonense（アマゾナス州）", "nTier": true, "teams": 10, "major": false },
+        { "name": "Maranhense（マラニャン州）", "nTier": true, "teams": 10, "major": false },
+        { "name": "Piauiense（ピアウイ州）", "nTier": true, "teams": 8, "major": false },
+        { "name": "Potiguar（リオグランデ・ド・ノルテ州）", "nTier": true, "teams": 8, "major": false },
+        { "name": "Paraibano（パライバ州）", "nTier": true, "teams": 10, "major": false },
+        { "name": "Alagoano（アラゴアス州）", "nTier": true, "teams": 8, "major": false },
+        { "name": "Sergipano（セルジッペ州）", "nTier": true, "teams": 10, "major": false },
+        { "name": "Capixaba（エスピリトサント州）", "nTier": true, "teams": 10, "major": false },
+        { "name": "Matogrossense（マトグロッソ州）", "nTier": true, "teams": 10, "major": false },
+        { "name": "Sul-Mato-Grossense（マトグロッソ・ド・スル州）", "nTier": true, "teams": 10, "major": false },
+        { "name": "Brasiliense（ブラジリア連邦区）", "nTier": true, "teams": 10, "major": false },
+        { "name": "その他州選手権", "nTier": true, "teams": 80, "major": false }
+      ]
+    },
+    {
       "name": "カップ戦",
       "group": true,
       "children": [
