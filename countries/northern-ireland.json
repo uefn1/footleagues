@@ -3,11 +3,29 @@
   "flag": "🇬🇧",
   "leagues": [
     {
-      "name": "IFA",
+      "name": "NIFL",
       "group": true,
       "children": [
         { "name": "NIFL Premiership", "gTier": 1, "teams": 12, "major": true },
-        { "name": "NIFL Championship", "gTier": 2, "teams": 12, "major": false }
+        { "name": "NIFL Championship", "gTier": 2, "teams": 12, "major": false },
+        { "name": "NIFL Premier Intermediate", "gTier": 3, "teams": 14, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Irish Cup", "nTier": true, "teams": 32, "major": true },
+        { "name": "League Cup", "nTier": true, "teams": 36, "major": false }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Women's Premiership", "gTier": 1, "teams": 8, "major": true }
       ]
     }
   ]
