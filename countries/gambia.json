@@ -1,0 +1,7 @@
+{
+  "country": "ガンビア",
+  "flag": "🇬🇲",
+  "leagues": [{ "name": "GFF", "group": true, "children": [
+    { "name": "GFA League First Division", "gTier": 1, "teams": 14, "major": true }
+  ] }]
+}
