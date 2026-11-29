@@ -3,17 +3,38 @@
   "flag": "🇨🇦",
   "leagues": [
     {
-      "name": "CPL",
+      "name": "プロ",
       "group": true,
       "children": [
-        { "name": "Canadian Premier League", "gTier": 1, "teams": 8, "major": true }
+        { "name": "Canadian Premier League", "gTier": 1, "teams": 8, "major": true },
+        { "name": "MLS（カナダ所属クラブ）", "nTier": true, "teams": 3, "major": true }
       ]
     },
     {
-      "name": "その他",
+      "name": "セミプロ",
       "group": true,
       "children": [
-        { "name": "League1 Canada", "nTier": true, "teams": 30, "major": false }
+        { "name": "League1 Ontario", "nTier": true, "teams": 25, "major": false },
+        { "name": "League1 British Columbia", "nTier": true, "teams": 8, "major": false },
+        { "name": "League1 Alberta", "nTier": true, "teams": 8, "major": false },
+        { "name": "Ligue1 Québec", "nTier": true, "teams": 12, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Canadian Championship", "nTier": true, "teams": 14, "major": true }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Northern Super League", "gTier": 1, "teams": 6, "major": true },
+        { "name": "League1 Women（各州）", "nTier": true, "teams": 40, "major": false }
       ]
     }
   ]
