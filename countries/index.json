@@ -42,7 +42,7 @@
   { "code": "england", "ja": "イングランド", "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿" },
   { "code": "scotland", "ja": "スコットランド", "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿" },
   { "code": "wales", "ja": "ウェールズ", "flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿" },
-  { "code": "northern-ireland", "ja": "北アイルランド", "flag": "북아일" },
+  { "code": "northern-ireland", "ja": "北アイルランド", "flag": "🇬🇧" },
   { "code": "ireland", "ja": "アイルランド", "flag": "🇮🇪" },
   { "code": "spain", "ja": "スペイン", "flag": "🇪🇸" },
   { "code": "italy", "ja": "イタリア", "flag": "🇮🇹" },
