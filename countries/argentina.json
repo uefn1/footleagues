@@ -34,6 +34,19 @@
       ]
     },
     {
+      "name": "地域リーグ（州協会）",
+      "group": true,
+      "children": [
+        { "name": "Liga Rosarina", "nTier": true, "teams": 20, "major": false },
+        { "name": "Liga Cordobesa", "nTier": true, "teams": 20, "major": false },
+        { "name": "Liga Mendocina", "nTier": true, "teams": 16, "major": false },
+        { "name": "Liga Tucumana", "nTier": true, "teams": 16, "major": false },
+        { "name": "Liga Salteña", "nTier": true, "teams": 14, "major": false },
+        { "name": "Liga Santafesina", "nTier": true, "teams": 16, "major": false },
+        { "name": "その他州・地域リーグ", "nTier": true, "teams": 300, "major": false }
+      ]
+    },
+    {
       "name": "カップ戦",
       "group": true,
       "children": [
