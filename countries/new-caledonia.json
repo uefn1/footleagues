@@ -1,0 +1,7 @@
+{
+  "country": "ニューカレドニア",
+  "flag": "🇳🇨",
+  "leagues": [{ "name": "FCF", "group": true, "children": [
+    { "name": "Super Ligue", "gTier": 1, "teams": 12, "major": true }
+  ] }]
+}
