@@ -39,12 +39,21 @@
       ]
     },
     {
-      "name": "ユース・年齢制限",
+      "name": "年齢制限 U-18 / U-15",
       "group": true,
       "children": [
-        { "name": "K League U18 / Youth", "gTier": 1, "teams": 20, "major": true },
-        { "name": "全国高校サッカー選手権（韓国）", "nTier": true, "teams": 48, "major": false },
-        { "name": "大学サッカー連盟リーグ", "nTier": true, "teams": 60, "major": false }
+        { "name": "K League Junior U-18", "gTier": 1, "teams": 20, "major": true },
+        { "name": "K League Junior U-15", "gTier": 1, "teams": 20, "major": true },
+        { "name": "全国高校サッカー選手権", "nTier": true, "teams": 48, "major": true },
+        { "name": "全国中学サッカー選手権", "nTier": true, "teams": 32, "major": false }
+      ]
+    },
+    {
+      "name": "年齢制限 大学",
+      "group": true,
+      "children": [
+        { "name": "大学サッカー連盟 Uリーグ", "nTier": true, "teams": 60, "major": false },
+        { "name": "全国大学サッカー選手権", "nTier": true, "teams": 32, "major": false }
       ]
     },
     {
