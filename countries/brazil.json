@@ -3,13 +3,38 @@
   "flag": "🇧🇷",
   "leagues": [
     {
-      "name": "Brasileirão",
+      "name": "Brasileirão（全国）",
       "group": true,
       "children": [
-        { "name": "Brasileirão Série A", "gTier": 1, "teams": 20, "major": true },
-        { "name": "Brasileirão Série B", "gTier": 2, "teams": 20, "major": false },
-        { "name": "Brasileirão Série C", "gTier": 3, "teams": 20, "major": false },
-        { "name": "Brasileirão Série D", "gTier": 4, "teams": 64, "major": false }
+        { "name": "Série A", "gTier": 1, "teams": 20, "major": true },
+        { "name": "Série B", "gTier": 2, "teams": 20, "major": false },
+        { "name": "Série C", "gTier": 3, "teams": 20, "major": false },
+        { "name": "Série D", "gTier": 4, "teams": 64, "major": false }
+      ]
+    },
+    {
+      "name": "州選手権（主要）",
+      "group": true,
+      "children": [
+        { "name": "Paulistão（サンパウロ州）", "nTier": true, "teams": 16, "major": true },
+        { "name": "Carioca（リオデジャネイロ州）", "nTier": true, "teams": 12, "major": true },
+        { "name": "Mineiro（ミナスジェライス州）", "nTier": true, "teams": 12, "major": false },
+        { "name": "Gaúcho（リオグランデ・ド・スル州）", "nTier": true, "teams": 12, "major": false },
+        { "name": "Paranaense（パラナ州）", "nTier": true, "teams": 12, "major": false },
+        { "name": "Baiano（バイーア州）", "nTier": true, "teams": 10, "major": false },
+        { "name": "Pernambucano（ペルナンブーコ州）", "nTier": true, "teams": 10, "major": false },
+        { "name": "Cearense（セアラー州）", "nTier": true, "teams": 10, "major": false },
+        { "name": "Goiano（ゴイアス州）", "nTier": true, "teams": 12, "major": false },
+        { "name": "Catarinense（サンタカタリーナ州）", "nTier": true, "teams": 12, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Copa do Brasil", "nTier": true, "teams": 92, "major": true },
+        { "name": "Copa do Nordeste", "nTier": true, "teams": 16, "major": false },
+        { "name": "Copa Verde", "nTier": true, "teams": 24, "major": false }
       ]
     }
   ]
