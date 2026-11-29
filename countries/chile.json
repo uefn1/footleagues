@@ -2,7 +2,8 @@
   "country": "チリ",
   "flag": "🇨🇱",
   "leagues": [
-    { "name": "Primera División", "tier": 1, "teams": 16 },
-    { "name": "Primera B", "tier": 2, "teams": 16 }
+    { "name": "Primera División", "tier": 1, "teams": 16, "major": true },
+    { "name": "Primera B", "tier": 2, "teams": 16, "major": false },
+    { "name": "Segunda División", "tier": 3, "teams": 14, "major": false }
   ]
 }
