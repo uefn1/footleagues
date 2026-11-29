@@ -21,6 +21,16 @@
       ]
     },
     {
+      "name": "年齢制限 U19 / U17",
+      "group": true,
+      "children": [
+        { "name": "U19 Süper Lig", "gTier": 1, "teams": 20, "major": true },
+        { "name": "U17 Elit Lig", "gTier": 1, "teams": 20, "major": true },
+        { "name": "U16 / U15 Elit", "nTier": true, "teams": 40, "major": false },
+        { "name": "U14 / U13 Gelişim", "nTier": true, "teams": 40, "major": false }
+      ]
+    },
+    {
       "name": "カップ戦",
       "group": true,
       "children": [
