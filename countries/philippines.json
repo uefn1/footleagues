@@ -1,0 +1,13 @@
+{
+  "country": "フィリピン",
+  "flag": "🇵🇭",
+  "leagues": [
+    {
+      "name": "PFF",
+      "group": true,
+      "children": [
+        { "name": "Philippines Football League", "gTier": 1, "teams": 10, "major": true }
+      ]
+    }
+  ]
+}
