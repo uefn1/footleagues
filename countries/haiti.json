@@ -1,0 +1,7 @@
+{
+  "country": "ハイチ",
+  "flag": "🇭🇹",
+  "leagues": [{ "name": "FHF", "group": true, "children": [
+    { "name": "Ligue Haïtienne", "gTier": 1, "teams": 18, "major": true }
+  ] }]
+}
