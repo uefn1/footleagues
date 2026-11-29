@@ -2,8 +2,14 @@
   "country": "デンマーク",
   "flag": "🇩🇰",
   "leagues": [
-    { "name": "Superliga", "tier": 1, "teams": 12, "major": true },
-    { "name": "1. Division", "tier": 2, "teams": 12, "major": false },
-    { "name": "2. Division", "tier": 3, "teams": 24, "major": false }
+    {
+      "name": "Danish pyramid",
+      "group": true,
+      "children": [
+        { "name": "Superliga", "gTier": 1, "teams": 12, "major": true },
+        { "name": "1. Division", "gTier": 2, "teams": 12, "major": false },
+        { "name": "2. Division", "gTier": 3, "teams": 24, "major": false }
+      ]
+    }
   ]
 }
