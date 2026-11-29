@@ -6,26 +6,26 @@
       "name": "Bundesliga",
       "group": true,
       "children": [
-        { "name": "Bundesliga", "tier": 1, "teams": 18, "major": true },
-        { "name": "2. Bundesliga", "tier": 2, "teams": 18, "major": false }
+        { "name": "Bundesliga", "gTier": 1, "teams": 18, "major": true },
+        { "name": "2. Bundesliga", "gTier": 2, "teams": 18, "major": false }
       ]
     },
     {
       "name": "3. Liga",
       "group": true,
       "children": [
-        { "name": "3. Liga", "tier": 3, "teams": 20, "major": false }
+        { "name": "3. Liga", "gTier": 1, "teams": 20, "major": false }
       ]
     },
     {
       "name": "Regionalliga",
       "group": true,
       "children": [
-        { "name": "Regionalliga Nord", "tier": 4, "teams": 18, "major": false },
-        { "name": "Regionalliga Nordost", "tier": 4, "teams": 18, "major": false },
-        { "name": "Regionalliga West", "tier": 4, "teams": 18, "major": false },
-        { "name": "Regionalliga Südwest", "tier": 4, "teams": 18, "major": false },
-        { "name": "Regionalliga Bayern", "tier": 4, "teams": 18, "major": false }
+        { "name": "Regionalliga Nord", "nTier": true, "teams": 18, "major": false },
+        { "name": "Regionalliga Nordost", "nTier": true, "teams": 18, "major": false },
+        { "name": "Regionalliga West", "nTier": true, "teams": 18, "major": false },
+        { "name": "Regionalliga Südwest", "nTier": true, "teams": 18, "major": false },
+        { "name": "Regionalliga Bayern", "nTier": true, "teams": 18, "major": false }
       ]
     }
   ]
