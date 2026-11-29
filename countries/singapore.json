@@ -1,0 +1,13 @@
+{
+  "country": "シンガポール",
+  "flag": "🇸🇬",
+  "leagues": [
+    {
+      "name": "FAS",
+      "group": true,
+      "children": [
+        { "name": "Singapore Premier League", "gTier": 1, "teams": 9, "major": true }
+      ]
+    }
+  ]
+}
