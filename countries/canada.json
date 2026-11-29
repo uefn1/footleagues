@@ -2,6 +2,7 @@
   "country": "カナダ",
   "flag": "🇨🇦",
   "leagues": [
-    { "name": "Canadian Premier League", "tier": 1, "teams": 8 }
+    { "name": "Canadian Premier League", "tier": 1, "teams": 8, "major": true },
+    { "name": "League1 Canada", "tier": 3, "teams": 30, "major": false }
   ]
 }
