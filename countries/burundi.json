@@ -1,0 +1,7 @@
+{
+  "country": "ブルンジ",
+  "flag": "🇧🇮",
+  "leagues": [{ "name": "FFB", "group": true, "children": [
+    { "name": "Ligue A", "gTier": 1, "teams": 16, "major": true }
+  ] }]
+}
