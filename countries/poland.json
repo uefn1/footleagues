@@ -2,7 +2,8 @@
   "country": "ポーランド",
   "flag": "🇵🇱",
   "leagues": [
-    { "name": "Ekstraklasa", "tier": 1, "teams": 18 },
-    { "name": "I liga", "tier": 2, "teams": 18 }
+    { "name": "Ekstraklasa", "tier": 1, "teams": 18, "major": true },
+    { "name": "I liga", "tier": 2, "teams": 18, "major": false },
+    { "name": "II liga", "tier": 3, "teams": 18, "major": false }
   ]
 }
