@@ -1,0 +1,8 @@
+{
+  "country": "アルバニア",
+  "flag": "🇦🇱",
+  "leagues": [{ "name": "FSHF", "group": true, "children": [
+    { "name": "Kategoria Superiore", "gTier": 1, "teams": 10, "major": true },
+    { "name": "Kategoria e Parë", "gTier": 2, "teams": 12, "major": false }
+  ] }]
+}
