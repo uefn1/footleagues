@@ -1,0 +1,7 @@
+{
+  "country": "アンゴラ",
+  "flag": "🇦🇴",
+  "leagues": [{ "name": "FAF", "group": true, "children": [
+    { "name": "Girabola", "gTier": 1, "teams": 16, "major": true }
+  ] }]
+}
