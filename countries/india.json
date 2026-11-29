@@ -2,7 +2,8 @@
   "country": "インド",
   "flag": "🇮🇳",
   "leagues": [
-    { "name": "Indian Super League", "tier": 1, "teams": 13 },
-    { "name": "I-League", "tier": 2, "teams": 13 }
+    { "name": "Indian Super League", "tier": 1, "teams": 13, "major": true },
+    { "name": "I-League", "tier": 2, "teams": 13, "major": false },
+    { "name": "I-League 2", "tier": 3, "teams": 8, "major": false }
   ]
 }
