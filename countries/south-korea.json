@@ -11,11 +11,34 @@
       ]
     },
     {
-      "name": "K3 / K4",
+      "name": "セミプロ",
       "group": true,
       "children": [
         { "name": "K3 League", "gTier": 1, "teams": 16, "major": false },
         { "name": "K4 League", "gTier": 2, "teams": 16, "major": false }
+      ]
+    },
+    {
+      "name": "アマチュア",
+      "group": true,
+      "children": [
+        { "name": "K5 League", "gTier": 1, "teams": 60, "major": false },
+        { "name": "K6 League", "gTier": 2, "teams": 100, "major": false },
+        { "name": "K7 League", "gTier": 3, "teams": 200, "major": false }
+      ]
+    },
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "WK League", "gTier": 1, "teams": 8, "major": true }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Korea Cup（FA Cup）", "nTier": true, "teams": 60, "major": true }
       ]
     }
   ]
