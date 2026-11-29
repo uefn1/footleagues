@@ -3,7 +3,7 @@
   "flag": "🇦🇹",
   "leagues": [
     {
-      "name": "ÖFB",
+      "name": "プロ",
       "group": true,
       "children": [
         { "name": "Bundesliga", "gTier": 1, "teams": 12, "major": true },
@@ -17,6 +17,22 @@
         { "name": "Regionalliga Ost", "nTier": true, "teams": 16, "major": false },
         { "name": "Regionalliga Mitte", "nTier": true, "teams": 16, "major": false },
         { "name": "Regionalliga West", "nTier": true, "teams": 16, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "ÖFB-Cup", "nTier": true, "teams": 64, "major": true }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "ÖFB Frauen-Bundesliga", "gTier": 1, "teams": 10, "major": true }
       ]
     }
   ]
