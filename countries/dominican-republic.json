@@ -1,0 +1,7 @@
+{
+  "country": "ドミニカ共和国",
+  "flag": "🇩🇴",
+  "leagues": [{ "name": "FEDOFUTBOL", "group": true, "children": [
+    { "name": "Liga Dominicana de Fútbol", "gTier": 1, "teams": 10, "major": true }
+  ] }]
+}
