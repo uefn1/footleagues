@@ -1,0 +1,10 @@
+{
+  "country": "スコットランド",
+  "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+  "leagues": [
+    { "name": "Scottish Premiership", "tier": 1, "teams": 12 },
+    { "name": "Scottish Championship", "tier": 2, "teams": 10 },
+    { "name": "Scottish League One", "tier": 3, "teams": 10 },
+    { "name": "Scottish League Two", "tier": 4, "teams": 10 }
+  ]
+}
