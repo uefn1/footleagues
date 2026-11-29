@@ -1,0 +1,8 @@
+{
+  "country": "アンドラ",
+  "flag": "🇦🇩",
+  "leagues": [{ "name": "FAF", "group": true, "children": [
+    { "name": "Primera Divisió", "gTier": 1, "teams": 10, "major": true },
+    { "name": "Segona Divisió", "gTier": 2, "teams": 6, "major": false }
+  ] }]
+}
