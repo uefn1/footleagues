@@ -1,0 +1,7 @@
+{
+  "country": "パプアニューギニア",
+  "flag": "🇵🇬",
+  "leagues": [{ "name": "PNGFA", "group": true, "children": [
+    { "name": "National Soccer League", "gTier": 1, "teams": 8, "major": true }
+  ] }]
+}
