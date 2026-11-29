@@ -3,11 +3,19 @@
   "flag": "🇮🇶",
   "leagues": [
     {
-      "name": "IFA",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "Iraq Stars League", "gTier": 1, "teams": 20, "major": true },
         { "name": "Iraqi Premier Division", "gTier": 2, "teams": 20, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Iraq FA Cup", "nTier": true, "teams": 32, "major": true },
+        { "name": "Iraqi Super Cup", "nTier": true, "teams": 2, "major": false }
       ]
     }
   ]
