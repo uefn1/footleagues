@@ -1,0 +1,8 @@
+{
+  "country": "シリア",
+  "flag": "🇸🇾",
+  "leagues": [{ "name": "SFA", "group": true, "children": [
+    { "name": "Premier League", "gTier": 1, "teams": 12, "major": true },
+    { "name": "1st Division", "gTier": 2, "teams": 14, "major": false }
+  ] }]
+}
