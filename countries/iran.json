@@ -3,11 +3,30 @@
   "flag": "🇮🇷",
   "leagues": [
     {
-      "name": "FFIRI",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "Persian Gulf Pro League", "gTier": 1, "teams": 16, "major": true },
-        { "name": "Azadegan League", "gTier": 2, "teams": 18, "major": false }
+        { "name": "Azadegan League", "gTier": 2, "teams": 18, "major": false },
+        { "name": "League 2", "gTier": 3, "teams": 28, "major": false },
+        { "name": "League 3", "gTier": 4, "teams": 40, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Hazfi Cup", "nTier": true, "teams": 64, "major": true },
+        { "name": "Iranian Super Cup", "nTier": true, "teams": 2, "major": false }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Kowsar Women Football League", "gTier": 1, "teams": 12, "major": true }
       ]
     }
   ]
