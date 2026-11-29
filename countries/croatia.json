@@ -1,0 +1,15 @@
+{
+  "country": "クロアチア",
+  "flag": "🇭🇷",
+  "leagues": [
+    {
+      "name": "HNS",
+      "group": true,
+      "children": [
+        { "name": "HNL", "gTier": 1, "teams": 10, "major": true },
+        { "name": "Prva NL", "gTier": 2, "teams": 12, "major": false },
+        { "name": "Druga NL", "gTier": 3, "teams": 16, "major": false }
+      ]
+    }
+  ]
+}
