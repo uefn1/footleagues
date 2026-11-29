@@ -2,20 +2,52 @@
 
 世界の国・地域別サッカーリーグ一覧。**FIFA加盟協会をほぼ網羅（約211）**。
 
-- **G Tier** (`gTier`) … 親グループ内の順位
-- **N Tier** (`nTier`) … グループ内に序列なし
-- 親グループはプルダウン表示
+データはすべて `countries/*.json` から読み込み、`index.html` / `index.js` / `index.css` で表示します。
 
-## 収録
+## 機能
 
-| 連盟 | 例 |
-|---|---|
-| UEFA | 英・西・伊・独・仏ほか欧州全協会 |
-| AFC | 日・韓・中・中東・東南アジア・グアム など |
-| CAF | アフリカ54協会 |
-| CONMEBOL | 南米10カ国 |
-| CONCACAF | 北中米・カリブ全協会 |
-| OFC | 豪・NZ・太平洋島嶼 |
+- **男子 / 女子タブ** … 女子は `womenLeagues` を別タブで表示
+- **G Tier / N Tier** … グループ内の序列をバッジ表示
+- **親グループのプルダウン** … `group: true` + `children` で階層表示
+- **主要リーグ** … `major: true` で強調
+- **検索・フィルタ** … 国名・リーグ名検索、主要のみ、G/N Tier 絞り込み
+
+## ティア定義
+
+| 種別 | フィールド | 意味 |
+|------|------------|------|
+| **G Tier** | `gTier` (数値) | 親グループ内の階層（1=最上位） |
+| **N Tier** | `nTier: true` | グループ内に明確な上下がない |
+
+※ 旧フィールド `tier` は廃止済みです。
+
+## 収録範囲
+
+| 連盟 | 内容 |
+|------|------|
+| **UEFA** | 欧州全協会。五大リーグは下位・地域・カップまで詳細 |
+| **AFC** | 日・韓・中・中東・東南アジア・中央アジア・オセアニア一部 |
+| **CAF** | アフリカ主要〜中堅国（下位・カップ含む） |
+| **CONMEBOL** | 南米10カ国（州選手権・地域リーグ含む） |
+| **CONCACAF** | 米・加・墨・中米・カリブ |
+| **OFC** | NZ・フィジー・PNG など |
+
+主要国では **地域リーグ**（日本の都道府県、ドイツ Oberliga、英 Step 5、ブラジル州選手権、スペイン Preferente など）も収録しています。
+
+## ディレクトリ
+
+```
+footleagues/
+├── index.html          # UI（男子/女子タブ・検索）
+├── index.js            # JSON 読込・描画
+├── index.css           # スタイル
+├── countries/
+│   ├── index.json      # 国一覧（code / 国名・旗）
+│   ├── japan.json      # 各国データ
+│   ├── brazil.json
+│   └── …
+└── README.md
+```
 
 ## JSON 形式
 
@@ -29,13 +61,63 @@
       "group": true,
       "children": [
         { "name": "J1リーグ", "gTier": 1, "teams": 20, "major": true },
-        { "name": "J2リーグ", "gTier": 2, "teams": 20, "major": false }
+        { "name": "J2リーグ", "gTier": 2, "teams": 20, "major": false },
+        { "name": "J3リーグ", "gTier": 3, "teams": 20, "major": false }
+      ]
+    },
+    {
+      "name": "地域リーグ（5部）",
+      "group": true,
+      "children": [
+        { "name": "関東サッカーリーグ", "nTier": true, "teams": 12, "major": false }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "WE / なでしこ",
+      "group": true,
+      "children": [
+        { "name": "WEリーグ", "gTier": 1, "teams": 12, "major": true },
+        { "name": "なでしこリーグ1部", "gTier": 2, "teams": 12, "major": false }
       ]
     }
   ]
 }
 ```
 
-1. `countries/{code}.json` を追加
-2. `countries/index.json` に登録
-3. HTTP サーバーで `index.html` を開く
+### フィールド
+
+| キー | 説明 |
+|------|------|
+| `country` / `flag` | 表示名と国旗 |
+| `leagues` | 男子リーグ（グループ or 単体） |
+| `womenLeagues` | 女子リーグ（任意。無い国は女子タブに出ない） |
+| `group` + `children` | 親グループと子リーグ |
+| `gTier` | グループ内ティア（数値） |
+| `nTier` | 序列なし（`true`） |
+| `major` | 主要リーグフラグ |
+| `teams` | おおよそのクラブ数 |
+
+チーム名一覧は任意で `countries/{code}-teams.json` を置けます（無くても表示可能）。
+
+## 国の追加手順
+
+1. `countries/{code}.json` を作成（上記スキーマ）
+2. `countries/index.json` に `{ "code": "…", "ja": "…", "flag": "…" }` を追加
+3. ローカル HTTP サーバーで `index.html` を開く
+
+```bash
+# 例
+npx serve .
+# または
+python -m http.server 8080
+```
+
+> ファイルを直接開く（`file://`）と CORS で JSON が読めません。必ず HTTP 経由で開いてください。
+
+## 注意
+
+- チーム数・リーグ名は概算・通称を含むことがあります
+- 小規模協会は1部中心の簡略データです
+- 女子データは主要国中心です（`womenLeagues` 未設定の国は女子タブに表示されません）
