@@ -2,7 +2,9 @@
   "country": "韓国",
   "flag": "🇰🇷",
   "leagues": [
-    { "name": "K League 1", "tier": 1, "teams": 12 },
-    { "name": "K League 2", "tier": 2, "teams": 14 }
+    { "name": "K League 1", "tier": 1, "teams": 12, "major": true },
+    { "name": "K League 2", "tier": 2, "teams": 14, "major": false },
+    { "name": "K3 League", "tier": 3, "teams": 16, "major": false },
+    { "name": "K4 League", "tier": 4, "teams": 16, "major": false }
   ]
 }
