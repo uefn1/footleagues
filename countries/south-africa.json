@@ -2,7 +2,7 @@
   "country": "南アフリカ",
   "flag": "🇿🇦",
   "leagues": [
-    { "name": "Premiership", "tier": 1, "teams": 16 },
-    { "name": "National First Division", "tier": 2, "teams": 16 }
+    { "name": "Premiership", "tier": 1, "teams": 16, "major": true },
+    { "name": "National First Division", "tier": 2, "teams": 16, "major": false }
   ]
 }
