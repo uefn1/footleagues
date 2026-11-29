@@ -11,6 +11,33 @@
         { "name": "Scottish League One", "gTier": 3, "teams": 10, "major": false },
         { "name": "Scottish League Two", "gTier": 4, "teams": 10, "major": false }
       ]
+    },
+    {
+      "name": "5部相当",
+      "group": true,
+      "children": [
+        { "name": "Highland Football League", "nTier": true, "teams": 18, "major": false },
+        { "name": "Lowland Football League", "nTier": true, "teams": 18, "major": false }
+      ]
+    },
+    {
+      "name": "Junior / Amateur",
+      "group": true,
+      "children": [
+        { "name": "East of Scotland League", "nTier": true, "teams": 60, "major": false },
+        { "name": "West of Scotland League", "nTier": true, "teams": 80, "major": false },
+        { "name": "South of Scotland League", "nTier": true, "teams": 14, "major": false },
+        { "name": "North Caledonian League", "nTier": true, "teams": 12, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Scottish Cup", "nTier": true, "teams": 130, "major": true },
+        { "name": "Scottish League Cup", "nTier": true, "teams": 45, "major": true },
+        { "name": "Scottish Challenge Cup", "nTier": true, "teams": 52, "major": false }
+      ]
     }
   ]
 }
