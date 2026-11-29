@@ -3,12 +3,28 @@
   "flag": "🇬🇷",
   "leagues": [
     {
-      "name": "Greek pyramid",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "Super League Greece", "gTier": 1, "teams": 14, "major": true },
         { "name": "Super League 2", "gTier": 2, "teams": 20, "major": false },
         { "name": "Gamma Ethniki", "gTier": 3, "teams": 72, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Greek Cup", "nTier": true, "teams": 32, "major": true }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Greek A Division Women", "gTier": 1, "teams": 14, "major": true }
       ]
     }
   ]
