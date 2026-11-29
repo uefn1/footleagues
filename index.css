@@ -11,19 +11,29 @@ header p { color:var(--muted); font-size:.95rem; }
 
 .tabs {
   max-width:900px; margin:0 auto; padding:0 1rem;
-  display:flex; gap:.4rem; justify-content:center;
+  display:flex; gap:.5rem; justify-content:center;
+  position:sticky; top:0; z-index:20;
+  background:linear-gradient(180deg, #0f1420 70%, transparent);
+  padding-top:.5rem; padding-bottom:.25rem;
 }
 .tab {
-  flex:1; max-width:200px; padding:.7rem 1rem; border:1px solid #2b3a55;
+  flex:1; max-width:220px; padding:.75rem 1rem; border:1px solid #2b3a55;
   border-radius:10px 10px 0 0; background:#121a28; color:var(--muted);
-  font-size:1rem; font-weight:600; cursor:pointer; transition:background .15s, color .15s, border-color .15s;
+  font-size:1rem; font-weight:600; cursor:pointer;
+  transition:background .15s, color .15s, border-color .15s, box-shadow .15s;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  user-select: none;
 }
 .tab:hover { color:var(--text); background:#182234; }
+.tab:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
 .tab.active[data-gender="men"] {
-  background:var(--card); color:var(--accent); border-color:var(--accent); border-bottom-color:var(--card);
+  background:var(--card); color:var(--accent); border-color:var(--accent);
+  border-bottom-color:var(--card); box-shadow:0 0 0 1px var(--accent) inset;
 }
 .tab.active[data-gender="women"] {
-  background:var(--card); color:#f9a8d4; border-color:var(--women); border-bottom-color:var(--card);
+  background:var(--card); color:#f9a8d4; border-color:var(--women);
+  border-bottom-color:var(--card); box-shadow:0 0 0 1px var(--women) inset;
 }
 
 .toolbar {
@@ -113,8 +123,9 @@ body.gender-women .major-tag { background:var(--women); color:#fff; }
 .chip { background:#22304a; border-radius:999px; padding:.15rem .55rem; font-size:.78rem; }
 .teams { margin-top:.4rem; display:flex; flex-wrap:wrap; gap:.3rem; }
 
-.empty { text-align:center; color:var(--muted); padding:2rem; }
-.err { color:#f87171; text-align:center; padding:2rem; }
+.empty { text-align:center; color:var(--muted); padding:2rem; line-height:1.6; }
+.empty .hint { margin-top:.6rem; font-size:.9rem; opacity:.85; }
+.err { color:#f87171; text-align:center; padding:2rem; line-height:1.5; }
 @media (max-width:560px) {
   .toolbar { flex-direction:column; align-items:stretch; }
   #tierFilter, .filter-check { width:100%; }
