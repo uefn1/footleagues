@@ -1,0 +1,7 @@
+{
+  "country": "モザンビーク",
+  "flag": "🇲🇿",
+  "leagues": [{ "name": "FMF", "group": true, "children": [
+    { "name": "Moçambola", "gTier": 1, "teams": 12, "major": true }
+  ] }]
+}
