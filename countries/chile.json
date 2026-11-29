@@ -1,0 +1,8 @@
+{
+  "country": "チリ",
+  "flag": "🇨🇱",
+  "leagues": [
+    { "name": "Primera División", "tier": 1, "teams": 16 },
+    { "name": "Primera B", "tier": 2, "teams": 16 }
+  ]
+}
