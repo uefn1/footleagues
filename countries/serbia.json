@@ -3,11 +3,28 @@
   "flag": "🇷🇸",
   "leagues": [
     {
-      "name": "FSS",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "SuperLiga", "gTier": 1, "teams": 16, "major": true },
-        { "name": "Prva Liga", "gTier": 2, "teams": 16, "major": false }
+        { "name": "Prva Liga", "gTier": 2, "teams": 16, "major": false },
+        { "name": "Srpska Liga", "gTier": 3, "teams": 64, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Serbian Cup", "nTier": true, "teams": 32, "major": true }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Superliga Žene", "gTier": 1, "teams": 8, "major": true }
       ]
     }
   ]
