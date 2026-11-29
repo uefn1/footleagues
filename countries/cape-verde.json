@@ -1,0 +1,7 @@
+{
+  "country": "カーボベルデ",
+  "flag": "🇨🇻",
+  "leagues": [{ "name": "FCF", "group": true, "children": [
+    { "name": "Campeonato Nacional", "gTier": 1, "teams": 12, "major": true }
+  ] }]
+}
