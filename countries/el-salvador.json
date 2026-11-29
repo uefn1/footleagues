@@ -1,0 +1,8 @@
+{
+  "country": "エルサルバドル",
+  "flag": "🇸🇻",
+  "leagues": [{ "name": "FESFUT", "group": true, "children": [
+    { "name": "Primera División", "gTier": 1, "teams": 12, "major": true },
+    { "name": "Segunda División", "gTier": 2, "teams": 20, "major": false }
+  ] }]
+}
