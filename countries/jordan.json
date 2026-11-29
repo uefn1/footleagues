@@ -1,0 +1,8 @@
+{
+  "country": "ヨルダン",
+  "flag": "🇯🇴",
+  "leagues": [{ "name": "JFA", "group": true, "children": [
+    { "name": "Pro League", "gTier": 1, "teams": 12, "major": true },
+    { "name": "Division 1", "gTier": 2, "teams": 14, "major": false }
+  ] }]
+}
