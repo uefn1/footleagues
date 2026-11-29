@@ -3,11 +3,29 @@
   "flag": "🇹🇳",
   "leagues": [
     {
-      "name": "FTF",
+      "name": "全国リーグ",
       "group": true,
       "children": [
-        { "name": "Ligue 1", "gTier": 1, "teams": 16, "major": true },
-        { "name": "Ligue 2", "gTier": 2, "teams": 28, "major": false }
+        { "name": "Ligue 1 Professionnelle", "gTier": 1, "teams": 16, "major": true },
+        { "name": "Ligue 2", "gTier": 2, "teams": 28, "major": false },
+        { "name": "Ligue 3", "gTier": 3, "teams": 48, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Tunisian Cup", "nTier": true, "teams": 32, "major": true },
+        { "name": "Tunisian Super Cup", "nTier": true, "teams": 2, "major": false }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Tunisian Women's Championship", "gTier": 1, "teams": 12, "major": true }
       ]
     }
   ]
