@@ -19,12 +19,23 @@
       ]
     },
     {
-      "name": "アマチュア",
+      "name": "K5 League（地域）",
       "group": true,
       "children": [
-        { "name": "K5 League", "gTier": 1, "teams": 60, "major": false },
-        { "name": "K6 League", "gTier": 2, "teams": 100, "major": false },
-        { "name": "K7 League", "gTier": 3, "teams": 200, "major": false }
+        { "name": "K5 League 首都圏", "nTier": true, "teams": 12, "major": false },
+        { "name": "K5 League 忠清", "nTier": true, "teams": 10, "major": false },
+        { "name": "K5 League 湖南", "nTier": true, "teams": 10, "major": false },
+        { "name": "K5 League 嶺南", "nTier": true, "teams": 12, "major": false },
+        { "name": "K5 League 江原", "nTier": true, "teams": 8, "major": false },
+        { "name": "K5 League 済州", "nTier": true, "teams": 6, "major": false }
+      ]
+    },
+    {
+      "name": "K6 / K7",
+      "group": true,
+      "children": [
+        { "name": "K6 League（各地域）", "nTier": true, "teams": 100, "major": false },
+        { "name": "K7 League（各地域）", "nTier": true, "teams": 200, "major": false }
       ]
     },
     {
