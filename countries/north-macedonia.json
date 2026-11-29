@@ -1,0 +1,8 @@
+{
+  "country": "北マケドニア",
+  "flag": "🇲🇰",
+  "leagues": [{ "name": "FFM", "group": true, "children": [
+    { "name": "1. MFL", "gTier": 1, "teams": 12, "major": true },
+    { "name": "2. MFL", "gTier": 2, "teams": 16, "major": false }
+  ] }]
+}
