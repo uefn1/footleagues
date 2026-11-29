@@ -6,9 +6,35 @@
       "name": "中国プロ",
       "group": true,
       "children": [
-        { "name": "中超聯賽 (CSL)", "gTier": 1, "teams": 16, "major": true },
-        { "name": "中甲聯賽", "gTier": 2, "teams": 16, "major": false },
-        { "name": "中乙聯賽", "gTier": 3, "teams": 20, "major": false }
+        { "name": "中国超级联赛 (CSL)", "gTier": 1, "teams": 16, "major": true },
+        { "name": "中国甲级联赛", "gTier": 2, "teams": 16, "major": false },
+        { "name": "中国乙级联赛", "gTier": 3, "teams": 20, "major": false }
+      ]
+    },
+    {
+      "name": "アマチュア",
+      "group": true,
+      "children": [
+        { "name": "中国足球协会会员协会冠军联赛", "gTier": 1, "teams": 56, "major": false },
+        { "name": "省市业余联赛", "nTier": true, "teams": 200, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "中国足协杯", "nTier": true, "teams": 64, "major": true },
+        { "name": "中国超级杯", "nTier": true, "teams": 2, "major": false }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子プロ",
+      "group": true,
+      "children": [
+        { "name": "中国女子超级联赛", "gTier": 1, "teams": 12, "major": true },
+        { "name": "中国女子甲级联赛", "gTier": 2, "teams": 10, "major": false }
       ]
     }
   ]
