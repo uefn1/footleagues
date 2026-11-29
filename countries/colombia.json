@@ -2,7 +2,13 @@
   "country": "コロンビア",
   "flag": "🇨🇴",
   "leagues": [
-    { "name": "Categoría Primera A", "tier": 1, "teams": 20, "major": true },
-    { "name": "Categoría Primera B", "tier": 2, "teams": 16, "major": false }
+    {
+      "name": "DIMAYOR",
+      "group": true,
+      "children": [
+        { "name": "Categoría Primera A", "gTier": 1, "teams": 20, "major": true },
+        { "name": "Categoría Primera B", "gTier": 2, "teams": 16, "major": false }
+      ]
+    }
   ]
 }
