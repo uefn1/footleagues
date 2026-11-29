@@ -3,13 +3,32 @@
   "flag": "🇵🇹",
   "leagues": [
     {
-      "name": "Liga Portugal",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "Primeira Liga", "gTier": 1, "teams": 18, "major": true },
         { "name": "Liga Portugal 2", "gTier": 2, "teams": 18, "major": false },
         { "name": "Liga 3", "gTier": 3, "teams": 20, "major": false },
         { "name": "Campeonato de Portugal", "gTier": 4, "teams": 56, "major": false }
+      ]
+    },
+    {
+      "name": "地区リーグ（5部以下）",
+      "group": true,
+      "children": [
+        { "name": "AF Lisboa", "nTier": true, "teams": 80, "major": false },
+        { "name": "AF Porto", "nTier": true, "teams": 70, "major": false },
+        { "name": "AF Braga", "nTier": true, "teams": 50, "major": false },
+        { "name": "その他地区協会リーグ", "nTier": true, "teams": 500, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Taça de Portugal", "nTier": true, "teams": 150, "major": true },
+        { "name": "Taça da Liga", "nTier": true, "teams": 34, "major": true },
+        { "name": "Supertaça Cândido de Oliveira", "nTier": true, "teams": 2, "major": false }
       ]
     }
   ]
