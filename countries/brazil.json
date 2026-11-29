@@ -6,10 +6,10 @@
       "name": "Brasileirão",
       "group": true,
       "children": [
-        { "name": "Brasileirão Série A", "tier": 1, "teams": 20, "major": true },
-        { "name": "Brasileirão Série B", "tier": 2, "teams": 20, "major": false },
-        { "name": "Brasileirão Série C", "tier": 3, "teams": 20, "major": false },
-        { "name": "Brasileirão Série D", "tier": 4, "teams": 64, "major": false }
+        { "name": "Brasileirão Série A", "gTier": 1, "teams": 20, "major": true },
+        { "name": "Brasileirão Série B", "gTier": 2, "teams": 20, "major": false },
+        { "name": "Brasileirão Série C", "gTier": 3, "teams": 20, "major": false },
+        { "name": "Brasileirão Série D", "gTier": 4, "teams": 64, "major": false }
       ]
     }
   ]
