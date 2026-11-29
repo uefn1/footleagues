@@ -1,0 +1,8 @@
+{
+  "country": "コソボ",
+  "flag": "🇽🇰",
+  "leagues": [{ "name": "FFK", "group": true, "children": [
+    { "name": "Superliga e Kosovës", "gTier": 1, "teams": 10, "major": true },
+    { "name": "Liga e Parë", "gTier": 2, "teams": 16, "major": false }
+  ] }]
+}
