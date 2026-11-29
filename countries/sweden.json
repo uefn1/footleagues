@@ -1,0 +1,8 @@
+{
+  "country": "スウェーデン",
+  "flag": "🇸🇪",
+  "leagues": [
+    { "name": "Allsvenskan", "tier": 1, "teams": 16 },
+    { "name": "Superettan", "tier": 2, "teams": 16 }
+  ]
+}
