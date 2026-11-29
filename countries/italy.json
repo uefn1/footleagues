@@ -44,6 +44,17 @@
       ]
     },
     {
+      "name": "ユース・年齢制限",
+      "group": true,
+      "children": [
+        { "name": "Campionato Primavera 1（U-20）", "gTier": 1, "teams": 20, "major": true },
+        { "name": "Campionato Primavera 2", "gTier": 2, "teams": 32, "major": false },
+        { "name": "Campionato Under-17", "nTier": true, "teams": 60, "major": false },
+        { "name": "Campionato Under-15", "nTier": true, "teams": 60, "major": false },
+        { "name": "Coppa Italia Primavera", "nTier": true, "teams": 40, "major": false }
+      ]
+    },
+    {
       "name": "カップ戦",
       "group": true,
       "children": [
