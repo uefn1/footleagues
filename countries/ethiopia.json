@@ -1,7 +1,30 @@
 {
   "country": "エチオピア",
   "flag": "🇪🇹",
-  "leagues": [{ "name": "EFF", "group": true, "children": [
-    { "name": "Premier League", "gTier": 1, "teams": 16, "major": true }
-  ] }]
+  "leagues": [
+    {
+      "name": "全国リーグ",
+      "group": true,
+      "children": [
+        { "name": "Premier League", "gTier": 1, "teams": 16, "major": true },
+        { "name": "Higher League", "gTier": 2, "teams": 20, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Ethiopian Cup", "nTier": true, "teams": 32, "major": true }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Ethiopian Women's Premier League", "gTier": 1, "teams": 12, "major": true }
+      ]
+    }
+  ]
 }
