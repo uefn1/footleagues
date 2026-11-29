@@ -1,0 +1,7 @@
+{
+  "country": "ガイアナ",
+  "flag": "🇬🇾",
+  "leagues": [{ "name": "GFF", "group": true, "children": [
+    { "name": "Elite League", "gTier": 1, "teams": 10, "major": true }
+  ] }]
+}
