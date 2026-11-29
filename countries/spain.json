@@ -26,8 +26,13 @@
         { "name": "Preferente de Madrid", "nTier": true, "teams": 36, "major": false },
         { "name": "Preferente de Cataluña", "nTier": true, "teams": 40, "major": false },
         { "name": "Preferente de Andalucía", "nTier": true, "teams": 48, "major": false },
-        { "name": "Preferente de Valencia", "nTier": true, "teams": 36, "major": false },
-        { "name": "その他自治州 Preferente", "nTier": true, "teams": 400, "major": false }
+        { "name": "Preferente de Valencia / CF", "nTier": true, "teams": 36, "major": false },
+        { "name": "Preferente de Galicia", "nTier": true, "teams": 36, "major": false },
+        { "name": "Preferente de País Vasco", "nTier": true, "teams": 36, "major": false },
+        { "name": "Preferente de Castilla y León", "nTier": true, "teams": 36, "major": false },
+        { "name": "Preferente de Canarias", "nTier": true, "teams": 32, "major": false },
+        { "name": "Preferente de Murcia", "nTier": true, "teams": 18, "major": false },
+        { "name": "その他自治州 Preferente", "nTier": true, "teams": 250, "major": false }
       ]
     },
     {
