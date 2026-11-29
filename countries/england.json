@@ -6,25 +6,25 @@
       "name": "Premier League",
       "group": true,
       "children": [
-        { "name": "Premier League", "tier": 1, "teams": 20, "major": true }
+        { "name": "Premier League", "gTier": 1, "teams": 20, "major": true }
       ]
     },
     {
       "name": "EFL",
       "group": true,
       "children": [
-        { "name": "EFL Championship", "tier": 2, "teams": 24, "major": false },
-        { "name": "EFL League One", "tier": 3, "teams": 24, "major": false },
-        { "name": "EFL League Two", "tier": 4, "teams": 24, "major": false }
+        { "name": "EFL Championship", "gTier": 1, "teams": 24, "major": false },
+        { "name": "EFL League One", "gTier": 2, "teams": 24, "major": false },
+        { "name": "EFL League Two", "gTier": 3, "teams": 24, "major": false }
       ]
     },
     {
       "name": "National League System",
       "group": true,
       "children": [
-        { "name": "National League", "tier": 5, "teams": 24, "major": false },
-        { "name": "National League North", "tier": 6, "teams": 24, "major": false },
-        { "name": "National League South", "tier": 6, "teams": 24, "major": false }
+        { "name": "National League", "gTier": 1, "teams": 24, "major": false },
+        { "name": "National League North", "gTier": 2, "teams": 24, "major": false },
+        { "name": "National League South", "gTier": 2, "teams": 24, "major": false }
       ]
     }
   ]
