@@ -1,0 +1,7 @@
+{
+  "country": "モントセラト",
+  "flag": "🇲🇸",
+  "leagues": [{ "name": "MFA", "group": true, "children": [
+    { "name": "Montserrat Championship", "gTier": 1, "teams": 6, "major": true }
+  ] }]
+}
