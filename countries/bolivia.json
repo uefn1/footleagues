@@ -1,0 +1,14 @@
+{
+  "country": "ボリビア",
+  "flag": "🇧🇴",
+  "leagues": [
+    {
+      "name": "FBF",
+      "group": true,
+      "children": [
+        { "name": "División Profesional", "gTier": 1, "teams": 16, "major": true },
+        { "name": "Copa Simón Bolívar", "gTier": 2, "teams": 34, "major": false }
+      ]
+    }
+  ]
+}
