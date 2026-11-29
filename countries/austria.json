@@ -1,0 +1,8 @@
+{
+  "country": "オーストリア",
+  "flag": "🇦🇹",
+  "leagues": [
+    { "name": "Bundesliga", "tier": 1, "teams": 12 },
+    { "name": "2. Liga", "tier": 2, "teams": 16 }
+  ]
+}
