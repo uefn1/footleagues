@@ -3,7 +3,7 @@
   "flag": "🇸🇪",
   "leagues": [
     {
-      "name": "Allsvenskan 系",
+      "name": "全国プロ",
       "group": true,
       "children": [
         { "name": "Allsvenskan", "gTier": 1, "teams": 16, "major": true },
@@ -11,11 +11,29 @@
       ]
     },
     {
-      "name": "Ettan",
+      "name": "3部・4部",
       "group": true,
       "children": [
         { "name": "Ettan Norra", "nTier": true, "teams": 16, "major": false },
-        { "name": "Ettan Södra", "nTier": true, "teams": 16, "major": false }
+        { "name": "Ettan Södra", "nTier": true, "teams": 16, "major": false },
+        { "name": "Division 2", "nTier": true, "teams": 84, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Svenska Cupen", "nTier": true, "teams": 96, "major": true }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Damallsvenskan", "gTier": 1, "teams": 14, "major": true },
+        { "name": "Elitettan", "gTier": 2, "teams": 14, "major": false }
       ]
     }
   ]
