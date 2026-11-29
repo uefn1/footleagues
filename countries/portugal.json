@@ -1,0 +1,8 @@
+{
+  "country": "ポルトガル",
+  "flag": "🇵🇹",
+  "leagues": [
+    { "name": "Primeira Liga", "tier": 1, "teams": 18 },
+    { "name": "Liga Portugal 2", "tier": 2, "teams": 18 }
+  ]
+}
