@@ -1,0 +1,7 @@
+{
+  "country": "マカオ",
+  "flag": "🇲🇴",
+  "leagues": [{ "name": "AFM", "group": true, "children": [
+    { "name": "Liga de Elite", "gTier": 1, "teams": 10, "major": true }
+  ] }]
+}
