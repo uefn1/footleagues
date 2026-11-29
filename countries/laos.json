@@ -1,0 +1,7 @@
+{
+  "country": "ラオス",
+  "flag": "🇱🇦",
+  "leagues": [{ "name": "LFF", "group": true, "children": [
+    { "name": "Lao League 1", "gTier": 1, "teams": 8, "major": true }
+  ] }]
+}
