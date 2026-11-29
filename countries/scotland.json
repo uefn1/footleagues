@@ -6,10 +6,10 @@
       "name": "SPFL",
       "group": true,
       "children": [
-        { "name": "Scottish Premiership", "tier": 1, "teams": 12, "major": true },
-        { "name": "Scottish Championship", "tier": 2, "teams": 10, "major": false },
-        { "name": "Scottish League One", "tier": 3, "teams": 10, "major": false },
-        { "name": "Scottish League Two", "tier": 4, "teams": 10, "major": false }
+        { "name": "Scottish Premiership", "gTier": 1, "teams": 12, "major": true },
+        { "name": "Scottish Championship", "gTier": 2, "teams": 10, "major": false },
+        { "name": "Scottish League One", "gTier": 3, "teams": 10, "major": false },
+        { "name": "Scottish League Two", "gTier": 4, "teams": 10, "major": false }
       ]
     }
   ]
