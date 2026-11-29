@@ -2,7 +2,7 @@
   "country": "エジプト",
   "flag": "🇪🇬",
   "leagues": [
-    { "name": "Egyptian Premier League", "tier": 1, "teams": 18 },
-    { "name": "Egyptian Second Division", "tier": 2, "teams": 32 }
+    { "name": "Egyptian Premier League", "tier": 1, "teams": 18, "major": true },
+    { "name": "Egyptian Second Division A", "tier": 2, "teams": 32, "major": false }
   ]
 }
