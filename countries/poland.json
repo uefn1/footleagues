@@ -3,12 +3,30 @@
   "flag": "🇵🇱",
   "leagues": [
     {
-      "name": "Polish pyramid",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "Ekstraklasa", "gTier": 1, "teams": 18, "major": true },
         { "name": "I liga", "gTier": 2, "teams": 18, "major": false },
-        { "name": "II liga", "gTier": 3, "teams": 18, "major": false }
+        { "name": "II liga", "gTier": 3, "teams": 18, "major": false },
+        { "name": "III liga", "gTier": 4, "teams": 72, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Polish Cup", "nTier": true, "teams": 68, "major": true },
+        { "name": "Polish Super Cup", "nTier": true, "teams": 2, "major": false }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Ekstraliga Kobiet", "gTier": 1, "teams": 12, "major": true }
       ]
     }
   ]
