@@ -1,7 +1,30 @@
 {
   "country": "ザンビア",
   "flag": "🇿🇲",
-  "leagues": [{ "name": "FAZ", "group": true, "children": [
-    { "name": "Super League", "gTier": 1, "teams": 18, "major": true }
-  ] }]
+  "leagues": [
+    {
+      "name": "全国リーグ",
+      "group": true,
+      "children": [
+        { "name": "Super League", "gTier": 1, "teams": 18, "major": true },
+        { "name": "National Division One", "gTier": 2, "teams": 20, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "ABSA Cup", "nTier": true, "teams": 16, "major": true }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "FAZ Women's Super Division", "gTier": 1, "teams": 12, "major": true }
+      ]
+    }
+  ]
 }
