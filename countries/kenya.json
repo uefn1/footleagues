@@ -1,8 +1,32 @@
 {
   "country": "ケニア",
   "flag": "🇰🇪",
-  "leagues": [{ "name": "FKF", "group": true, "children": [
-    { "name": "Premier League", "gTier": 1, "teams": 18, "major": true },
-    { "name": "National Super League", "gTier": 2, "teams": 20, "major": false }
-  ] }]
+  "leagues": [
+    {
+      "name": "全国リーグ",
+      "group": true,
+      "children": [
+        { "name": "Kenyan Premier League", "gTier": 1, "teams": 18, "major": true },
+        { "name": "National Super League", "gTier": 2, "teams": 20, "major": false },
+        { "name": "Division One", "gTier": 3, "teams": 40, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "FKF Cup", "nTier": true, "teams": 32, "major": true },
+        { "name": "Super Cup", "nTier": true, "teams": 2, "major": false }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Kenya Women's Premier League", "gTier": 1, "teams": 14, "major": true }
+      ]
+    }
+  ]
 }
