@@ -1,0 +1,14 @@
+{
+  "country": "スロベニア",
+  "flag": "🇸🇮",
+  "leagues": [
+    {
+      "name": "NZS",
+      "group": true,
+      "children": [
+        { "name": "PrvaLiga", "gTier": 1, "teams": 10, "major": true },
+        { "name": "2. SNL", "gTier": 2, "teams": 16, "major": false }
+      ]
+    }
+  ]
+}
