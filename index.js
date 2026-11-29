@@ -2,12 +2,15 @@ const app = document.getElementById('app');
 const search = document.getElementById('search');
 const majorOnly = document.getElementById('majorOnly');
 const tierFilter = document.getElementById('tierFilter');
+const tabsEl = document.querySelector('.tabs');
+
 let data = [];
 let gender = 'men'; // 'men' | 'women'
+let loading = true;
 
 async function fetchJson(url) {
   const res = await fetch(url);
-  if (!res.ok) throw new Error(url);
+  if (!res.ok) throw new Error(url + ' ' + res.status);
   return res.json();
 }
 
@@ -23,7 +26,7 @@ function normalizeLeaf(c, teamMap) {
     name: c.name,
     teams: c.teams,
     major: false,
-    teamList: teamMap[c.name] || [],
+    teamList: (teamMap && teamMap[c.name]) || [],
     gTier: hasG ? Number(c.gTier) : null,
     nTier: !hasG
   };
@@ -53,36 +56,30 @@ function matchTierFilter(l, tf) {
 
 function normalizeEntries(raw, teamMap) {
   return (raw || []).map(item => {
-    if (item.group && Array.isArray(item.children)) {
+    if (item && item.group && Array.isArray(item.children)) {
       return {
         group: true,
         name: item.name,
         children: item.children.map(c => normalizeLeaf(c, teamMap))
       };
     }
-    return { group: false, ...normalizeLeaf(item, teamMap) };
+    return { group: false, ...normalizeLeaf(item || { name: '?' }, teamMap) };
   });
 }
 
-/** グループ名が女子系かどうか（旧データ互換） */
 function isWomenGroupName(name) {
   if (!name) return false;
-  const n = String(name);
-  return /女子|women|woman|female|féminin|femenin|femminile|damen|vrouw/i.test(n);
+  return /女子|women|woman|female|féminin|femenin|femminile|damen|vrouw|femenina|féminine/i.test(String(name));
 }
 
 function splitByGender(rawLeagues, womenRaw, teamMap) {
   const menSrc = [];
-  const womenSrc = [...(womenRaw || [])];
+  const womenSrc = Array.isArray(womenRaw) ? womenRaw.slice() : [];
 
   for (const item of rawLeagues || []) {
-    if (item.group && isWomenGroupName(item.name)) {
-      womenSrc.push(item);
-    } else if (!item.group && isWomenGroupName(item.name)) {
-      womenSrc.push(item);
-    } else {
-      menSrc.push(item);
-    }
+    if (!item) continue;
+    if (isWomenGroupName(item.name)) womenSrc.push(item);
+    else menSrc.push(item);
   }
 
   return {
@@ -93,8 +90,8 @@ function splitByGender(rawLeagues, womenRaw, teamMap) {
 
 function flattenLeaves(entries) {
   const out = [];
-  for (const e of entries) {
-    if (e.group) out.push(...e.children);
+  for (const e of entries || []) {
+    if (e.group) out.push(...(e.children || []));
     else out.push(e);
   }
   return out;
@@ -102,7 +99,7 @@ function flattenLeaves(entries) {
 
 function entryMatches(e, q, onlyMajor, tf) {
   if (e.group) {
-    const kids = e.children.filter(l => leafMatches(l, q, onlyMajor, tf));
+    const kids = (e.children || []).filter(l => leafMatches(l, q, onlyMajor, tf));
     return kids.length ? { ...e, children: kids } : null;
   }
   return leafMatches(e, q, onlyMajor, tf) ? e : null;
@@ -112,28 +109,61 @@ function leafMatches(l, q, onlyMajor, tf) {
   if (onlyMajor && !l.major) return false;
   if (!matchTierFilter(l, tf)) return false;
   if (!q) return true;
-  return l.name.toLowerCase().includes(q) ||
-    (l.teamList || []).some(t => t.toLowerCase().includes(q));
+  const name = (l.name || '').toLowerCase();
+  return name.includes(q) ||
+    (l.teamList || []).some(t => String(t).toLowerCase().includes(q));
+}
+
+function setGender(next) {
+  if (next !== 'men' && next !== 'women') return;
+  gender = next;
+  document.querySelectorAll('.tab').forEach(b => {
+    const on = b.getAttribute('data-gender') === gender;
+    b.classList.toggle('active', on);
+    b.setAttribute('aria-selected', on ? 'true' : 'false');
+  });
+  document.body.classList.toggle('gender-women', gender === 'women');
+  document.body.classList.toggle('gender-men', gender === 'men');
+  render();
 }
 
 async function load() {
+  loading = true;
+  app.innerHTML = '<div class="empty">読み込み中…</div>';
   try {
     const idx = await fetchJson('countries/index.json');
-    data = await Promise.all(idx.map(async c => {
-      const country = await fetchJson('countries/' + c.code + '.json');
-      let teamData = { leagues: [] };
-      try { teamData = await fetchJson('countries/' + c.code + '-teams.json'); } catch (e) {}
-      const teamMap = {};
-      for (const l of teamData.leagues || []) teamMap[l.name] = l.teams || [];
-      country.code = c.code;
-      const split = splitByGender(country.leagues, country.womenLeagues, teamMap);
-      country.entriesMen = split.men;
-      country.entriesWomen = split.women;
-      return country;
-    }));
-    render();
+    const results = await Promise.all(
+      idx.map(async c => {
+        try {
+          const country = await fetchJson('countries/' + c.code + '.json');
+          let teamData = { leagues: [] };
+          try {
+            teamData = await fetchJson('countries/' + c.code + '-teams.json');
+          } catch (_) {}
+          const teamMap = {};
+          for (const l of teamData.leagues || []) teamMap[l.name] = l.teams || [];
+          const split = splitByGender(country.leagues, country.womenLeagues, teamMap);
+          return {
+            code: c.code,
+            country: country.country || c.ja || c.code,
+            flag: country.flag || c.flag || '',
+            entriesMen: split.men || [],
+            entriesWomen: split.women || []
+          };
+        } catch (err) {
+          console.warn('skip', c.code, err);
+          return null;
+        }
+      })
+    );
+    data = results.filter(Boolean);
+    loading = false;
+    setGender(gender);
   } catch (e) {
-    app.innerHTML = '<div class="err">データの読み込みに失敗しました。ローカルでは CORS 制限のため表示できない場合があります。GitHub Pages など HTTP サーバー上で開いてください。</div>';
+    loading = false;
+    console.error(e);
+    app.innerHTML = '<div class="err">データの読み込みに失敗しました。<br>ローカルでは CORS の制限があります。GitHub Pages やローカルサーバーで開いてください。<br><small>' +
+      String(e.message || e) + '</small></div>';
   }
 }
 
@@ -141,16 +171,24 @@ function leagueEl(l) {
   const el = document.createElement('div');
   el.className = 'league' + (l.major ? ' major-league' : '');
   const b = badgeInfo(l);
-  const chips = (l.teamList || []).map(t => '<span class="chip">' + t + '</span>').join('');
+  const chips = (l.teamList || []).map(t => '<span class="chip">' + escapeHtml(t) + '</span>').join('');
   el.innerHTML =
     '<div class="league-top">' +
       '<span class="tier-badge ' + b.cls + '">' + b.text + '</span>' +
       (l.major ? '<span class="major-tag">主要</span>' : '') +
-      '<span class="league-name">' + l.name + '</span>' +
+      '<span class="league-name">' + escapeHtml(l.name) + '</span>' +
       '<span class="league-teams">' + (l.teams != null ? l.teams + ' チーム' : '') + '</span>' +
     '</div>' +
     (chips ? '<div class="teams">' + chips + '</div>' : '');
   return el;
+}
+
+function escapeHtml(s) {
+  return String(s == null ? '' : s)
+    .replace(/&/g, '&')
+    .replace(/</g, '<')
+    .replace(/>/g, '>')
+    .replace(/"/g, '"');
 }
 
 function groupEl(g, forceOpen) {
@@ -158,39 +196,48 @@ function groupEl(g, forceOpen) {
   details.className = 'league-group';
   if (forceOpen) details.open = true;
 
-  const majorN = g.children.filter(c => c.major).length;
+  const majorN = (g.children || []).filter(c => c.major).length;
   details.innerHTML =
     '<summary class="group-summary">' +
-      '<span class="group-name">' + g.name + '</span>' +
-      '<span class="group-meta">' + g.children.length + ' リーグ' +
+      '<span class="group-name">' + escapeHtml(g.name) + '</span>' +
+      '<span class="group-meta">' + (g.children || []).length + ' リーグ' +
         (majorN ? ' · 主要 ' + majorN : '') + '</span>' +
       '<span class="chev">▶</span>' +
     '</summary><div class="group-body"></div>';
   const body = details.querySelector('.group-body');
 
-  const sorted = [...g.children].sort((a, b) => {
+  const sorted = [...(g.children || [])].sort((a, b) => {
     if (a.major !== b.major) return a.major ? -1 : 1;
     const ga = a.gTier == null ? 999 : Number(a.gTier);
     const gb = b.gTier == null ? 999 : Number(b.gTier);
-    return ga - gb || a.name.localeCompare(b.name);
+    return ga - gb || String(a.name).localeCompare(String(b.name));
   });
   sorted.forEach(l => body.appendChild(leagueEl(l)));
   return details;
 }
 
 function render() {
+  if (loading) {
+    app.innerHTML = '<div class="empty">読み込み中…</div>';
+    return;
+  }
+
   const q = (search.value || '').trim().toLowerCase();
-  const onlyMajor = majorOnly.checked;
-  const tf = tierFilter.value;
+  const onlyMajor = !!(majorOnly && majorOnly.checked);
+  const tf = tierFilter ? tierFilter.value : '';
   const forceOpen = !!(q || onlyMajor || tf);
 
-  document.body.classList.toggle('gender-women', gender === 'women');
-  document.body.classList.toggle('gender-men', gender === 'men');
-
   app.innerHTML = '';
+  let shown = 0;
+
   for (const c of data) {
-    const entries = gender === 'women' ? c.entriesWomen : c.entriesMen;
-    const countryHit = q && c.country.toLowerCase().includes(q);
+    const entries = gender === 'women'
+      ? (c.entriesWomen || [])
+      : (c.entriesMen || []);
+
+    if (!entries.length) continue;
+
+    const countryHit = q && String(c.country || '').toLowerCase().includes(q);
     const filtered = [];
     for (const e of entries) {
       const m = entryMatches(e, countryHit ? '' : q, onlyMajor, tf);
@@ -205,8 +252,8 @@ function render() {
     div.className = 'country' + (forceOpen ? ' open' : '');
     div.innerHTML =
       '<div class="country-head">' +
-        '<span class="flag">' + c.flag + '</span>' +
-        '<h2>' + c.country + '</h2>' +
+        '<span class="flag">' + (c.flag || '') + '</span>' +
+        '<h2>' + escapeHtml(c.country) + '</h2>' +
         '<span class="count">主要 ' + majorCount + ' / 全 ' + allLeaves.length + '</span>' +
         '<span class="chev">▶</span>' +
       '</div>' +
@@ -218,29 +265,37 @@ function render() {
       else box.appendChild(leagueEl(e));
     }
 
-    div.querySelector('.country-head').addEventListener('click', () => div.classList.toggle('open'));
+    div.querySelector('.country-head').addEventListener('click', () => {
+      div.classList.toggle('open');
+    });
     app.appendChild(div);
+    shown++;
   }
-  if (!app.children.length) {
-    app.innerHTML = gender === 'women'
-      ? '<div class="empty">女子リーグのデータがまだありません（各国に womenLeagues を追加してください）</div>'
-      : '<div class="empty">該当する国・リーグが見つかりません</div>';
+
+  if (!shown) {
+    if (gender === 'women') {
+      app.innerHTML =
+        '<div class="empty">' +
+          '<p>表示できる女子リーグがありません。</p>' +
+          '<p class="hint">検索・フィルタを外すか、データがある国（日本・韓国・英・米・独・西・仏・伊など）を確認してください。</p>' +
+        '</div>';
+    } else {
+      app.innerHTML = '<div class="empty">該当する国・リーグが見つかりません</div>';
+    }
   }
 }
 
-document.querySelectorAll('.tab').forEach(btn => {
-  btn.addEventListener('click', () => {
-    gender = btn.dataset.gender;
-    document.querySelectorAll('.tab').forEach(b => {
-      const on = b === btn;
-      b.classList.toggle('active', on);
-      b.setAttribute('aria-selected', on ? 'true' : 'false');
-    });
-    render();
+if (tabsEl) {
+  tabsEl.addEventListener('click', (ev) => {
+    const btn = ev.target.closest('.tab');
+    if (!btn || !tabsEl.contains(btn)) return;
+    ev.preventDefault();
+    setGender(btn.getAttribute('data-gender'));
   });
-});
+}
 
-search.addEventListener('input', render);
-majorOnly.addEventListener('change', render);
-tierFilter.addEventListener('change', render);
+if (search) search.addEventListener('input', render);
+if (majorOnly) majorOnly.addEventListener('change', render);
+if (tierFilter) tierFilter.addEventListener('change', render);
+
 load();
