@@ -48,14 +48,31 @@
       ]
     },
     {
-      "name": "ユース・年齢制限",
+      "name": "年齢制限 Sub-23 / Sub-20",
       "group": true,
       "children": [
         { "name": "Brasileirão Sub-20", "gTier": 1, "teams": 20, "major": true },
+        { "name": "Copa do Brasil Sub-20", "nTier": true, "teams": 32, "major": true },
+        { "name": "Copa São Paulo de Futebol Júnior（Copinha）", "nTier": true, "teams": 128, "major": true },
+        { "name": "Torneio de Contagem / 州Sub-20", "nTier": true, "teams": 40, "major": false }
+      ]
+    },
+    {
+      "name": "年齢制限 Sub-17 / Sub-15",
+      "group": true,
+      "children": [
         { "name": "Brasileirão Sub-17", "gTier": 1, "teams": 20, "major": true },
-        { "name": "Copa do Brasil Sub-20", "nTier": true, "teams": 32, "major": false },
-        { "name": "Copa do Brasil Sub-17", "nTier": true, "teams": 32, "major": false },
-        { "name": "Copa São Paulo de Futebol Júnior（Copinha）", "nTier": true, "teams": 128, "major": true }
+        { "name": "Copa do Brasil Sub-17", "nTier": true, "teams": 32, "major": true },
+        { "name": "Brasileirão Sub-15", "gTier": 1, "teams": 20, "major": false },
+        { "name": "Copa Nike / 州Sub-15・Sub-17", "nTier": true, "teams": 64, "major": false }
+      ]
+    },
+    {
+      "name": "年齢制限 Sub-13 以下",
+      "group": true,
+      "children": [
+        { "name": "Campeonato Brasileiro Sub-13", "nTier": true, "teams": 20, "major": false },
+        { "name": "州選手権 Sub-13 / Sub-11", "nTier": true, "teams": 100, "major": false }
       ]
     },
     {
