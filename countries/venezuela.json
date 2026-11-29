@@ -1,0 +1,14 @@
+{
+  "country": "ベネズエラ",
+  "flag": "🇻🇪",
+  "leagues": [
+    {
+      "name": "FVF",
+      "group": true,
+      "children": [
+        { "name": "Liga FUTVE", "gTier": 1, "teams": 14, "major": true },
+        { "name": "Segunda División", "gTier": 2, "teams": 20, "major": false }
+      ]
+    }
+  ]
+}
