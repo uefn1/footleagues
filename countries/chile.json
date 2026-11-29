@@ -3,12 +3,28 @@
   "flag": "🇨🇱",
   "leagues": [
     {
-      "name": "ANFP",
+      "name": "ANFP プロ",
       "group": true,
       "children": [
         { "name": "Primera División", "gTier": 1, "teams": 16, "major": true },
         { "name": "Primera B", "gTier": 2, "teams": 16, "major": false },
-        { "name": "Segunda División", "gTier": 3, "teams": 14, "major": false }
+        { "name": "Segunda División Profesional", "gTier": 3, "teams": 14, "major": false }
+      ]
+    },
+    {
+      "name": "アマチュア",
+      "group": true,
+      "children": [
+        { "name": "Tercera División A", "gTier": 1, "teams": 16, "major": false },
+        { "name": "Tercera División B", "gTier": 2, "teams": 16, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Copa Chile", "nTier": true, "teams": 48, "major": true },
+        { "name": "Supercopa de Chile", "nTier": true, "teams": 2, "major": false }
       ]
     }
   ]
