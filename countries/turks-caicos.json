@@ -1,0 +1,7 @@
+{
+  "country": "タークス・カイコス",
+  "flag": "🇹🇨",
+  "leagues": [{ "name": "TCIFA", "group": true, "children": [
+    { "name": "Provo Premier League", "gTier": 1, "teams": 6, "major": true }
+  ] }]
+}
