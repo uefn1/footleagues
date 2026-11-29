@@ -1,0 +1,8 @@
+{
+  "country": "アルゼンチン",
+  "flag": "🇦🇷",
+  "leagues": [
+    { "name": "Liga Profesional", "tier": 1, "teams": 28 },
+    { "name": "Primera Nacional", "tier": 2, "teams": 38 }
+  ]
+}
