@@ -1,0 +1,7 @@
+{
+  "country": "キューバ",
+  "flag": "🇨🇺",
+  "leagues": [{ "name": "AFC", "group": true, "children": [
+    { "name": "Campeonato Nacional", "gTier": 1, "teams": 16, "major": true }
+  ] }]
+}
