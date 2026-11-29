@@ -1,0 +1,7 @@
+{
+  "country": "トーゴ",
+  "flag": "🇹🇬",
+  "leagues": [{ "name": "FTF", "group": true, "children": [
+    { "name": "Championnat National", "gTier": 1, "teams": 14, "major": true }
+  ] }]
+}
