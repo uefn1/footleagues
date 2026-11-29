@@ -3,11 +3,30 @@
   "flag": "🇳🇬",
   "leagues": [
     {
-      "name": "NFF",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "NPFL", "gTier": 1, "teams": 20, "major": true },
-        { "name": "Nigeria National League", "gTier": 2, "teams": 40, "major": false }
+        { "name": "Nigeria National League", "gTier": 2, "teams": 40, "major": false },
+        { "name": "Nigeria Nationwide League", "gTier": 3, "teams": 80, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Federation Cup", "nTier": true, "teams": 64, "major": true },
+        { "name": "Super Cup", "nTier": true, "teams": 2, "major": false }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "NWFL Premiership", "gTier": 1, "teams": 16, "major": true },
+        { "name": "NWFL Championship", "gTier": 2, "teams": 16, "major": false }
       ]
     }
   ]
