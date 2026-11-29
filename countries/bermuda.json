@@ -1,0 +1,7 @@
+{
+  "country": "バミューダ",
+  "flag": "🇧🇲",
+  "leagues": [{ "name": "BFA", "group": true, "children": [
+    { "name": "Premier Division", "gTier": 1, "teams": 10, "major": true }
+  ] }]
+}
