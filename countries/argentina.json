@@ -47,6 +47,15 @@
       ]
     },
     {
+      "name": "ユース・年齢制限",
+      "group": true,
+      "children": [
+        { "name": "Torneo de Reserva（予備チーム）", "gTier": 1, "teams": 30, "major": true },
+        { "name": "Cuarta División / Inferiores", "nTier": true, "teams": 200, "major": false },
+        { "name": "Torneo Juvenil AFA", "nTier": true, "teams": 100, "major": false }
+      ]
+    },
+    {
       "name": "カップ戦",
       "group": true,
       "children": [
