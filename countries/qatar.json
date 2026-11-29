@@ -3,11 +3,30 @@
   "flag": "🇶🇦",
   "leagues": [
     {
-      "name": "QFA",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "Qatar Stars League", "gTier": 1, "teams": 12, "major": true },
         { "name": "Qatari Second Division", "gTier": 2, "teams": 8, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Emir of Qatar Cup", "nTier": true, "teams": 16, "major": true },
+        { "name": "Qatar Cup", "nTier": true, "teams": 4, "major": false },
+        { "name": "Qatari Stars Cup", "nTier": true, "teams": 12, "major": false },
+        { "name": "Sheikh Jassim Cup", "nTier": true, "teams": 2, "major": false }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Qatar Women's League", "gTier": 1, "teams": 6, "major": true }
       ]
     }
   ]
