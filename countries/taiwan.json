@@ -1,0 +1,13 @@
+{
+  "country": "台湾",
+  "flag": "🇹🇼",
+  "leagues": [
+    {
+      "name": "CTFA",
+      "group": true,
+      "children": [
+        { "name": "Taiwan Football Premier League", "gTier": 1, "teams": 8, "major": true }
+      ]
+    }
+  ]
+}
