@@ -2,7 +2,9 @@
   "country": "スウェーデン",
   "flag": "🇸🇪",
   "leagues": [
-    { "name": "Allsvenskan", "tier": 1, "teams": 16 },
-    { "name": "Superettan", "tier": 2, "teams": 16 }
+    { "name": "Allsvenskan", "tier": 1, "teams": 16, "major": true },
+    { "name": "Superettan", "tier": 2, "teams": 16, "major": false },
+    { "name": "Ettan Norra", "tier": 3, "teams": 16, "major": false },
+    { "name": "Ettan Södra", "tier": 3, "teams": 16, "major": false }
   ]
 }
