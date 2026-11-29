@@ -39,9 +39,14 @@
       "children": [
         { "name": "東京都社会人サッカーリーグ", "nTier": true, "teams": 80, "major": false },
         { "name": "神奈川県社会人サッカーリーグ", "nTier": true, "teams": 60, "major": false },
+        { "name": "埼玉県社会人サッカーリーグ", "nTier": true, "teams": 50, "major": false },
+        { "name": "千葉県社会人サッカーリーグ", "nTier": true, "teams": 50, "major": false },
         { "name": "大阪府社会人サッカーリーグ", "nTier": true, "teams": 50, "major": false },
+        { "name": "兵庫県社会人サッカーリーグ", "nTier": true, "teams": 40, "major": false },
         { "name": "愛知県社会人サッカーリーグ", "nTier": true, "teams": 40, "major": false },
-        { "name": "その他都道府県リーグ", "nTier": true, "teams": 500, "major": false }
+        { "name": "福岡県社会人サッカーリーグ", "nTier": true, "teams": 30, "major": false },
+        { "name": "北海道地区リーグ", "nTier": true, "teams": 30, "major": false },
+        { "name": "その他都道府県リーグ", "nTier": true, "teams": 400, "major": false }
       ]
     },
     {
@@ -60,7 +65,7 @@
       "children": [
         { "name": "天皇杯 JFA 全日本サッカー選手権大会", "nTier": true, "teams": 88, "major": true },
         { "name": "JリーグYBCルヴァンカップ", "nTier": true, "teams": 20, "major": true },
-        { "name": "富士ゼロックススーパーカップ", "nTier": true, "teams": 2, "major": false },
+        { "name": "FUJIFILM SUPER CUP", "nTier": true, "teams": 2, "major": false },
         { "name": "全国社会人サッカー選手権大会", "nTier": true, "teams": 32, "major": false },
         { "name": "全国地域サッカーチャンピオンズリーグ", "nTier": true, "teams": 12, "major": false }
       ]
