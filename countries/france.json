@@ -1,0 +1,9 @@
+{
+  "country": "フランス",
+  "flag": "🇫🇷",
+  "leagues": [
+    { "name": "Ligue 1", "tier": 1, "teams": 18 },
+    { "name": "Ligue 2", "tier": 2, "teams": 18 },
+    { "name": "Championnat National", "tier": 3, "teams": 18 }
+  ]
+}
