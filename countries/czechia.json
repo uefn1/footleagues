@@ -1,0 +1,15 @@
+{
+  "country": "チェコ",
+  "flag": "🇨🇿",
+  "leagues": [
+    {
+      "name": "FACR",
+      "group": true,
+      "children": [
+        { "name": "Chance Liga", "gTier": 1, "teams": 16, "major": true },
+        { "name": "FNL", "gTier": 2, "teams": 16, "major": false },
+        { "name": "ČFL / MSFL", "gTier": 3, "teams": 32, "major": false }
+      ]
+    }
+  ]
+}
