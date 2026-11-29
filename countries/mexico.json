@@ -20,6 +20,16 @@
       ]
     },
     {
+      "name": "年齢制限 Fuerzas Básicas",
+      "group": true,
+      "children": [
+        { "name": "Liga MX Sub-20", "gTier": 1, "teams": 18, "major": true },
+        { "name": "Liga MX Sub-18", "gTier": 1, "teams": 18, "major": true },
+        { "name": "Liga MX Sub-17", "gTier": 1, "teams": 18, "major": false },
+        { "name": "Liga MX Sub-15 / Sub-13", "nTier": true, "teams": 36, "major": false }
+      ]
+    },
+    {
       "name": "カップ戦",
       "group": true,
       "children": [
