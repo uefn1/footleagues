@@ -73,6 +73,18 @@
       ]
     },
     {
+      "name": "Youth / Age-restricted",
+      "group": true,
+      "children": [
+        { "name": "Premier League 2（U-21）", "gTier": 1, "teams": 26, "major": true },
+        { "name": "Professional Development League", "gTier": 2, "teams": 20, "major": false },
+        { "name": "U18 Premier League", "gTier": 1, "teams": 26, "major": true },
+        { "name": "U18 Professional Development League", "gTier": 2, "teams": 20, "major": false },
+        { "name": "FA Youth Cup", "nTier": true, "teams": 400, "major": true },
+        { "name": "Premier League International Cup", "nTier": true, "teams": 24, "major": false }
+      ]
+    },
+    {
       "name": "カップ戦",
       "group": true,
       "children": [
