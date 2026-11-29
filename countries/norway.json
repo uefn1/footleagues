@@ -3,12 +3,30 @@
   "flag": "🇳🇴",
   "leagues": [
     {
-      "name": "Norsk pyramid",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "Eliteserien", "gTier": 1, "teams": 16, "major": true },
         { "name": "OBOS-ligaen", "gTier": 2, "teams": 16, "major": false },
-        { "name": "2. divisjon", "gTier": 3, "teams": 28, "major": false }
+        { "name": "2. divisjon", "gTier": 3, "teams": 28, "major": false },
+        { "name": "3. divisjon", "gTier": 4, "teams": 84, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Norwegian Cup", "nTier": true, "teams": 128, "major": true }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Toppserien", "gTier": 1, "teams": 10, "major": true },
+        { "name": "1. divisjon kvinner", "gTier": 2, "teams": 10, "major": false }
       ]
     }
   ]
