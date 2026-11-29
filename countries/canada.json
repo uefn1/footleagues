@@ -1,0 +1,7 @@
+{
+  "country": "カナダ",
+  "flag": "🇨🇦",
+  "leagues": [
+    { "name": "Canadian Premier League", "tier": 1, "teams": 8 }
+  ]
+}
