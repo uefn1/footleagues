@@ -2,7 +2,8 @@
   "country": "ギリシャ",
   "flag": "🇬🇷",
   "leagues": [
-    { "name": "Super League Greece", "tier": 1, "teams": 14 },
-    { "name": "Super League 2", "tier": 2, "teams": 20 }
+    { "name": "Super League Greece", "tier": 1, "teams": 14, "major": true },
+    { "name": "Super League 2", "tier": 2, "teams": 20, "major": false },
+    { "name": "Gamma Ethniki", "tier": 3, "teams": 72, "major": false }
   ]
 }
