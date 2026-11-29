@@ -20,6 +20,15 @@
       ]
     },
     {
+      "name": "年齢制限 Sub-21 / Sub-17",
+      "group": true,
+      "children": [
+        { "name": "Torneo de Proyección（Sub-21）", "gTier": 1, "teams": 16, "major": true },
+        { "name": "Campeonato Nacional Sub-17", "gTier": 1, "teams": 16, "major": true },
+        { "name": "Sub-15 / Sub-13 ANFP", "nTier": true, "teams": 32, "major": false }
+      ]
+    },
+    {
       "name": "カップ戦",
       "group": true,
       "children": [
