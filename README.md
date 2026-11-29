@@ -1,19 +1,27 @@
 # footleagues
 
-国別サッカーリーグ一覧。`countries/*.json` からすべてのリーグ情報を参照します。
+国別サッカーリーグ一覧。主要リーグとその他（下位）リーグを分けて表示します。
+
+## UI
+
+- **主要リーグ** … 緑バッジ「主要」＋強調カードで常時表示
+- **下位リーグ** … 国ごとに `<details>` プルダウンで開閉（明確な tier がある場合は Tier 2 / 3 / 4… とグループ化）
+- ツールバー
+  - 検索（国名・リーグ名）
+  - 「主要リーグのみ」チェック
+  - ティア絞り込みセレクト（全 / Tier1 / 2 / 3 / 4以下）
 
 ## 構成
 
 ```
 footleagues/
-├── index.html          # メインUI
-├── index.js            # countries/index.json と各国 JSON を読み込み表示
-├── index.css           # スタイル
+├── index.html
+├── index.js
+├── index.css
 └── countries/
-    ├── index.json      # 国一覧（code / ja / flag）
+    ├── index.json
     ├── japan.json
-    ├── england.json
-    └── ...             # 国ごとのリーグ定義
+    └── …
 ```
 
 ## 国別 JSON 形式
@@ -23,19 +31,29 @@ footleagues/
   "country": "日本",
   "flag": "🇯🇵",
   "leagues": [
-    { "name": "J1リーグ", "tier": 1, "teams": 20 }
+    { "name": "J1リーグ", "tier": 1, "teams": 20, "major": true },
+    { "name": "J2リーグ", "tier": 2, "teams": 20, "major": false },
+    { "name": "JFL", "tier": 4, "teams": 16, "major": false }
   ]
 }
 ```
 
-任意で `countries/{code}-teams.json` を置くと、リーグごとのチーム名チップを表示できます。
+- `major: true` … 主要リーグ（省略時は `tier === 1` を主要扱い）
+- `tier` … ピラミッド上の階層（1が最上位）
+- 任意で `countries/{code}-teams.json` を置くとチーム名チップを表示
+
+## 下位リーグの拡充例
+
+| 国 | 主な下位例 |
+|---|---|
+| 日本 | J2 / J3 / JFL / 地域リーグ |
+| イングランド | Championship〜National League South |
+| ドイツ | 2./3. Liga / Regionalliga 各地域 |
+| スペイン | Hypermotion / Primera〜Tercera Federación |
+| イタリア | Serie B / C / D |
 
 ## 使い方
 
-1. 国を追加する場合は `countries/{code}.json` を作成
-2. `countries/index.json` に `{ "code": "...", "ja": "...", "flag": "..." }` を追加
-3. GitHub Pages や任意の HTTP サーバーで `index.html` を開く（ローカル file:// では CORS で JSON が読めない場合があります）
-
-## 収録国（例）
-
-日本・イングランド・スペイン・イタリア・ドイツ・フランス・オランダ・ポルトガル・ベルギー・スコットランド・トルコ・スイス・オーストリア・デンマーク・スウェーデン・ノルウェー・ポーランド・ギリシャ・ウクライナ・ロシア・ブラジル・アルゼンチン・メキシコ・コロンビア・チリ・アメリカ・カナダ・韓国・中国・オーストラリア・サウジアラビア・エジプト・南アフリカ・インド
+1. `countries/{code}.json` を追加
+2. `countries/index.json` にエントリ追加
+3. GitHub Pages 等の HTTP サーバーで開く（`file://` は CORS で失敗しやすい）
