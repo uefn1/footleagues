@@ -6,17 +6,17 @@
       "name": "LaLiga",
       "group": true,
       "children": [
-        { "name": "LaLiga", "tier": 1, "teams": 20, "major": true },
-        { "name": "LaLiga Hypermotion", "tier": 2, "teams": 22, "major": false }
+        { "name": "LaLiga", "gTier": 1, "teams": 20, "major": true },
+        { "name": "LaLiga Hypermotion", "gTier": 2, "teams": 22, "major": false }
       ]
     },
     {
       "name": "RFEF",
       "group": true,
       "children": [
-        { "name": "Primera Federación", "tier": 3, "teams": 40, "major": false },
-        { "name": "Segunda Federación", "tier": 4, "teams": 90, "major": false },
-        { "name": "Tercera Federación", "tier": 5, "teams": 324, "major": false }
+        { "name": "Primera Federación", "gTier": 1, "teams": 40, "major": false },
+        { "name": "Segunda Federación", "gTier": 2, "teams": 90, "major": false },
+        { "name": "Tercera Federación", "gTier": 3, "teams": 324, "major": false }
       ]
     }
   ]
