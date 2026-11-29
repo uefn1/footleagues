@@ -1,0 +1,14 @@
+{
+  "country": "チュニジア",
+  "flag": "🇹🇳",
+  "leagues": [
+    {
+      "name": "FTF",
+      "group": true,
+      "children": [
+        { "name": "Ligue 1", "gTier": 1, "teams": 16, "major": true },
+        { "name": "Ligue 2", "gTier": 2, "teams": 28, "major": false }
+      ]
+    }
+  ]
+}
