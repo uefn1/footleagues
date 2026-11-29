@@ -20,6 +20,15 @@
       ]
     },
     {
+      "name": "年齢制限 U19 / U17",
+      "group": true,
+      "children": [
+        { "name": "P19 Allsvenskan", "gTier": 1, "teams": 16, "major": true },
+        { "name": "P17 Allsvenskan", "gTier": 1, "teams": 16, "major": true },
+        { "name": "P16 / P15 regional", "nTier": true, "teams": 40, "major": false }
+      ]
+    },
+    {
       "name": "カップ戦",
       "group": true,
       "children": [
