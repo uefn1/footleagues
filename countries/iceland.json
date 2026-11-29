@@ -1,0 +1,14 @@
+{
+  "country": "アイスランド",
+  "flag": "🇮🇸",
+  "leagues": [
+    {
+      "name": "KSÍ",
+      "group": true,
+      "children": [
+        { "name": "Besta deild karla", "gTier": 1, "teams": 12, "major": true },
+        { "name": "1. deild", "gTier": 2, "teams": 12, "major": false }
+      ]
+    }
+  ]
+}
