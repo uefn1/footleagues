@@ -1,0 +1,15 @@
+{
+  "country": "タイ",
+  "flag": "🇹🇭",
+  "leagues": [
+    {
+      "name": "FAT",
+      "group": true,
+      "children": [
+        { "name": "Thai League 1", "gTier": 1, "teams": 16, "major": true },
+        { "name": "Thai League 2", "gTier": 2, "teams": 18, "major": false },
+        { "name": "Thai League 3", "gTier": 3, "teams": 72, "major": false }
+      ]
+    }
+  ]
+}
