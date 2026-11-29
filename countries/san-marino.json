@@ -1,0 +1,7 @@
+{
+  "country": "サンマリノ",
+  "flag": "🇸🇲",
+  "leagues": [{ "name": "FSGC", "group": true, "children": [
+    { "name": "Campionato Sammarinese", "gTier": 1, "teams": 16, "major": true }
+  ] }]
+}
