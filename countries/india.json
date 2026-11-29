@@ -2,8 +2,14 @@
   "country": "インド",
   "flag": "🇮🇳",
   "leagues": [
-    { "name": "Indian Super League", "tier": 1, "teams": 13, "major": true },
-    { "name": "I-League", "tier": 2, "teams": 13, "major": false },
-    { "name": "I-League 2", "tier": 3, "teams": 8, "major": false }
+    {
+      "name": "Indian pyramid",
+      "group": true,
+      "children": [
+        { "name": "Indian Super League", "gTier": 1, "teams": 13, "major": true },
+        { "name": "I-League", "gTier": 2, "teams": 13, "major": false },
+        { "name": "I-League 2", "gTier": 3, "teams": 8, "major": false }
+      ]
+    }
   ]
 }
