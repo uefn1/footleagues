@@ -55,15 +55,6 @@
       ]
     },
     {
-      "name": "女子",
-      "group": true,
-      "children": [
-        { "name": "WEリーグ", "gTier": 1, "teams": 12, "major": true },
-        { "name": "なでしこリーグ1部", "gTier": 2, "teams": 12, "major": false },
-        { "name": "なでしこリーグ2部", "gTier": 3, "teams": 12, "major": false }
-      ]
-    },
-    {
       "name": "カップ戦",
       "group": true,
       "children": [
@@ -72,6 +63,33 @@
         { "name": "富士ゼロックススーパーカップ", "nTier": true, "teams": 2, "major": false },
         { "name": "全国社会人サッカー選手権大会", "nTier": true, "teams": 32, "major": false },
         { "name": "全国地域サッカーチャンピオンズリーグ", "nTier": true, "teams": 12, "major": false }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "WE / なでしこ",
+      "group": true,
+      "children": [
+        { "name": "WEリーグ", "gTier": 1, "teams": 12, "major": true },
+        { "name": "なでしこリーグ1部", "gTier": 2, "teams": 12, "major": false },
+        { "name": "なでしこリーグ2部", "gTier": 3, "teams": 12, "major": false }
+      ]
+    },
+    {
+      "name": "地域・その他",
+      "group": true,
+      "children": [
+        { "name": "地域女子リーグ", "nTier": true, "teams": 40, "major": false },
+        { "name": "大学女子サッカー", "nTier": true, "teams": 24, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "皇后杯 JFA 全日本女子サッカー選手権大会", "nTier": true, "teams": 48, "major": true },
+        { "name": "WEリーグカップ", "nTier": true, "teams": 12, "major": false }
       ]
     }
   ]
