@@ -3,11 +3,27 @@
   "flag": "🇺🇾",
   "leagues": [
     {
-      "name": "AUF",
+      "name": "プロリーグ",
       "group": true,
       "children": [
-        { "name": "Primera División", "gTier": 1, "teams": 16, "major": true },
-        { "name": "Segunda División", "gTier": 2, "teams": 14, "major": false }
+        { "name": "Primera División（Apertura/Clausura）", "gTier": 1, "teams": 16, "major": true },
+        { "name": "Segunda División Profesional", "gTier": 2, "teams": 14, "major": false }
+      ]
+    },
+    {
+      "name": "アマチュア",
+      "group": true,
+      "children": [
+        { "name": "Primera División Amateur", "gTier": 1, "teams": 24, "major": false },
+        { "name": "Segunda División Amateur", "gTier": 2, "teams": 16, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Copa Uruguay", "nTier": true, "teams": 64, "major": true },
+        { "name": "Supercopa Uruguaya", "nTier": true, "teams": 2, "major": false }
       ]
     }
   ]
