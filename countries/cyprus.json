@@ -1,0 +1,14 @@
+{
+  "country": "キプロス",
+  "flag": "🇨🇾",
+  "leagues": [
+    {
+      "name": "CFA",
+      "group": true,
+      "children": [
+        { "name": "Cyta Championship", "gTier": 1, "teams": 14, "major": true },
+        { "name": "Second Division", "gTier": 2, "teams": 16, "major": false }
+      ]
+    }
+  ]
+}
