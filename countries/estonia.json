@@ -1,0 +1,8 @@
+{
+  "country": "エストニア",
+  "flag": "🇪🇪",
+  "leagues": [{ "name": "EJL", "group": true, "children": [
+    { "name": "Meistriliiga", "gTier": 1, "teams": 10, "major": true },
+    { "name": "Esiliiga", "gTier": 2, "teams": 10, "major": false }
+  ] }]
+}
