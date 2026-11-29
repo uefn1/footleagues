@@ -11,12 +11,37 @@
       ]
     },
     {
-      "name": "National",
+      "name": "National（3〜5部）",
       "group": true,
       "children": [
         { "name": "Championnat National", "gTier": 1, "teams": 18, "major": false },
         { "name": "National 2", "gTier": 2, "teams": 48, "major": false },
         { "name": "National 3", "gTier": 3, "teams": 154, "major": false }
+      ]
+    },
+    {
+      "name": "Régional（6部）",
+      "group": true,
+      "children": [
+        { "name": "Régional 1", "nTier": true, "teams": 200, "major": false },
+        { "name": "Régional 2", "nTier": true, "teams": 300, "major": false },
+        { "name": "Régional 3", "nTier": true, "teams": 400, "major": false }
+      ]
+    },
+    {
+      "name": "Départemental（7部以下）",
+      "group": true,
+      "children": [
+        { "name": "Départemental 1〜5", "nTier": true, "teams": 5000, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Coupe de France", "nTier": true, "teams": 7000, "major": true },
+        { "name": "Trophée des Champions", "nTier": true, "teams": 2, "major": false },
+        { "name": "Coupe de la Ligue（廃止）", "nTier": true, "teams": 0, "major": false }
       ]
     }
   ]
