@@ -1,0 +1,7 @@
+{
+  "country": "グアム",
+  "flag": "🇬🇺",
+  "leagues": [{ "name": "GFA", "group": true, "children": [
+    { "name": "Budweiser Soccer League", "gTier": 1, "teams": 8, "major": true }
+  ] }]
+}
