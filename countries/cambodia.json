@@ -1,7 +1,21 @@
 {
   "country": "カンボジア",
   "flag": "🇰🇭",
-  "leagues": [{ "name": "FFC", "group": true, "children": [
-    { "name": "Cambodian Premier League", "gTier": 1, "teams": 11, "major": true }
-  ] }]
+  "leagues": [
+    {
+      "name": "全国リーグ",
+      "group": true,
+      "children": [
+        { "name": "Cambodian Premier League", "gTier": 1, "teams": 11, "major": true },
+        { "name": "Cambodian League 2", "gTier": 2, "teams": 8, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Hun Sen Cup", "nTier": true, "teams": 24, "major": true }
+      ]
+    }
+  ]
 }
