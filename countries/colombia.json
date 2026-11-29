@@ -3,11 +3,26 @@
   "flag": "🇨🇴",
   "leagues": [
     {
-      "name": "DIMAYOR",
+      "name": "DIMAYOR プロ",
       "group": true,
       "children": [
-        { "name": "Categoría Primera A", "gTier": 1, "teams": 20, "major": true },
+        { "name": "Categoría Primera A（Apertura/Finalización）", "gTier": 1, "teams": 20, "major": true },
         { "name": "Categoría Primera B", "gTier": 2, "teams": 16, "major": false }
+      ]
+    },
+    {
+      "name": "3部",
+      "group": true,
+      "children": [
+        { "name": "Primera C", "gTier": 1, "teams": 36, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Copa Colombia", "nTier": true, "teams": 36, "major": true },
+        { "name": "Superliga Colombiana", "nTier": true, "teams": 2, "major": false }
       ]
     }
   ]
