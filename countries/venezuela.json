@@ -3,11 +3,20 @@
   "flag": "🇻🇪",
   "leagues": [
     {
-      "name": "FVF",
+      "name": "プロリーグ",
       "group": true,
       "children": [
-        { "name": "Liga FUTVE", "gTier": 1, "teams": 14, "major": true },
-        { "name": "Segunda División", "gTier": 2, "teams": 20, "major": false }
+        { "name": "Liga FUTVE（Primera División）", "gTier": 1, "teams": 14, "major": true },
+        { "name": "Segunda División", "gTier": 2, "teams": 20, "major": false },
+        { "name": "Tercera División", "gTier": 3, "teams": 40, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Copa Venezuela", "nTier": true, "teams": 40, "major": true },
+        { "name": "Supercopa de Venezuela", "nTier": true, "teams": 2, "major": false }
       ]
     }
   ]
