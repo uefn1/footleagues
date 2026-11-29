@@ -47,12 +47,21 @@
       ]
     },
     {
-      "name": "ユース・年齢制限",
+      "name": "年齢制限 Reserva / Inferiores",
       "group": true,
       "children": [
-        { "name": "Torneo de Reserva（予備チーム）", "gTier": 1, "teams": 30, "major": true },
-        { "name": "Cuarta División / Inferiores", "nTier": true, "teams": 200, "major": false },
-        { "name": "Torneo Juvenil AFA", "nTier": true, "teams": 100, "major": false }
+        { "name": "Torneo de Reserva", "gTier": 1, "teams": 30, "major": true },
+        { "name": "Cuarta División", "gTier": 2, "teams": 30, "major": false },
+        { "name": "Quinta / Sexta División", "nTier": true, "teams": 60, "major": false }
+      ]
+    },
+    {
+      "name": "年齢制限 Juveniles",
+      "group": true,
+      "children": [
+        { "name": "Torneo Juvenil AFA（各カテゴリ）", "nTier": true, "teams": 100, "major": true },
+        { "name": "Novena / Octava / Séptima", "nTier": true, "teams": 150, "major": false },
+        { "name": "Infantiles AFA", "nTier": true, "teams": 200, "major": false }
       ]
     },
     {
