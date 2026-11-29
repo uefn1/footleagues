@@ -1,0 +1,7 @@
+{
+  "country": "南スーダン",
+  "flag": "🇸🇸",
+  "leagues": [{ "name": "SSFA", "group": true, "children": [
+    { "name": "South Sudan Football Championship", "gTier": 1, "teams": 12, "major": true }
+  ] }]
+}
