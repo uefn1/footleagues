@@ -2,7 +2,9 @@
   "country": "トルコ",
   "flag": "🇹🇷",
   "leagues": [
-    { "name": "Süper Lig", "tier": 1, "teams": 19 },
-    { "name": "TFF 1. Lig", "tier": 2, "teams": 18 }
+    { "name": "Süper Lig", "tier": 1, "teams": 19, "major": true },
+    { "name": "TFF 1. Lig", "tier": 2, "teams": 18, "major": false },
+    { "name": "TFF 2. Lig", "tier": 3, "teams": 36, "major": false },
+    { "name": "TFF 3. Lig", "tier": 4, "teams": 52, "major": false }
   ]
 }
