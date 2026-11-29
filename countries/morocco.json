@@ -1,0 +1,14 @@
+{
+  "country": "モロッコ",
+  "flag": "🇲🇦",
+  "leagues": [
+    {
+      "name": "FRMF",
+      "group": true,
+      "children": [
+        { "name": "Botola Pro", "gTier": 1, "teams": 16, "major": true },
+        { "name": "Botola 2", "gTier": 2, "teams": 16, "major": false }
+      ]
+    }
+  ]
+}
