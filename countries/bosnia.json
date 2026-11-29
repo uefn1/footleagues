@@ -3,12 +3,28 @@
   "flag": "🇧🇦",
   "leagues": [
     {
-      "name": "N/FSBiH",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "Premier League", "gTier": 1, "teams": 12, "major": true },
         { "name": "First League FBiH", "nTier": true, "teams": 16, "major": false },
         { "name": "First League RS", "nTier": true, "teams": 18, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Bosnia and Herzegovina Cup", "nTier": true, "teams": 32, "major": true }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Women's Premier League", "gTier": 1, "teams": 8, "major": true }
       ]
     }
   ]
