@@ -36,6 +36,16 @@
       ]
     },
     {
+      "name": "ユース・年齢制限",
+      "group": true,
+      "children": [
+        { "name": "División de Honor Juvenil（U-19）", "gTier": 1, "teams": 112, "major": true },
+        { "name": "Liga Nacional Juvenil", "gTier": 2, "teams": 300, "major": false },
+        { "name": "Copa de Campeones Juvenil", "nTier": true, "teams": 7, "major": false },
+        { "name": "Copa del Rey Juvenil", "nTier": true, "teams": 32, "major": true }
+      ]
+    },
+    {
       "name": "カップ戦",
       "group": true,
       "children": [
