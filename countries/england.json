@@ -73,15 +73,33 @@
       ]
     },
     {
-      "name": "Youth / Age-restricted",
+      "name": "年齢制限 U-21 / U-23",
       "group": true,
       "children": [
         { "name": "Premier League 2（U-21）", "gTier": 1, "teams": 26, "major": true },
-        { "name": "Professional Development League", "gTier": 2, "teams": 20, "major": false },
-        { "name": "U18 Premier League", "gTier": 1, "teams": 26, "major": true },
+        { "name": "Professional Development League（U-21）", "gTier": 2, "teams": 20, "major": false },
+        { "name": "Premier League International Cup", "nTier": true, "teams": 24, "major": false },
+        { "name": "EFL Trophy（U-21枠）", "nTier": true, "teams": 16, "major": false }
+      ]
+    },
+    {
+      "name": "年齢制限 U-18",
+      "group": true,
+      "children": [
+        { "name": "U18 Premier League North", "gTier": 1, "teams": 13, "major": true },
+        { "name": "U18 Premier League South", "gTier": 1, "teams": 13, "major": true },
         { "name": "U18 Professional Development League", "gTier": 2, "teams": 20, "major": false },
-        { "name": "FA Youth Cup", "nTier": true, "teams": 400, "major": true },
-        { "name": "Premier League International Cup", "nTier": true, "teams": 24, "major": false }
+        { "name": "FA Youth Cup", "nTier": true, "teams": 400, "major": true }
+      ]
+    },
+    {
+      "name": "年齢制限 U-16 以下",
+      "group": true,
+      "children": [
+        { "name": "U16 Premier League", "nTier": true, "teams": 26, "major": false },
+        { "name": "U15 / U14 Academy Leagues", "nTier": true, "teams": 50, "major": false },
+        { "name": "U13 / U12 Academy Leagues", "nTier": true, "teams": 50, "major": false },
+        { "name": "FA Girls' Youth Cup", "nTier": true, "teams": 100, "major": false }
       ]
     },
     {
