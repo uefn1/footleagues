@@ -3,12 +3,29 @@
   "flag": "🇷🇴",
   "leagues": [
     {
-      "name": "FRF",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "SuperLiga", "gTier": 1, "teams": 16, "major": true },
         { "name": "Liga II", "gTier": 2, "teams": 20, "major": false },
         { "name": "Liga III", "gTier": 3, "teams": 100, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Cupa României", "nTier": true, "teams": 160, "major": true },
+        { "name": "Supercupa României", "nTier": true, "teams": 2, "major": false }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "Liga I Feminin", "gTier": 1, "teams": 12, "major": true }
       ]
     }
   ]
