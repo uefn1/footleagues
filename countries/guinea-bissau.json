@@ -1,0 +1,7 @@
+{
+  "country": "ギニアビサウ",
+  "flag": "🇬🇼",
+  "leagues": [{ "name": "FFGB", "group": true, "children": [
+    { "name": "Campeonato Nacional", "gTier": 1, "teams": 14, "major": true }
+  ] }]
+}
