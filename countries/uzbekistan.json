@@ -1,0 +1,14 @@
+{
+  "country": "ウズベキスタン",
+  "flag": "🇺🇿",
+  "leagues": [
+    {
+      "name": "UFA",
+      "group": true,
+      "children": [
+        { "name": "Uzbekistan Super League", "gTier": 1, "teams": 14, "major": true },
+        { "name": "Pro League", "gTier": 2, "teams": 16, "major": false }
+      ]
+    }
+  ]
+}
