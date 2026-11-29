@@ -2,8 +2,14 @@
   "country": "ベルギー",
   "flag": "🇧🇪",
   "leagues": [
-    { "name": "Pro League", "tier": 1, "teams": 16, "major": true },
-    { "name": "Challenger Pro League", "tier": 2, "teams": 16, "major": false },
-    { "name": "Nationale 1", "tier": 3, "teams": 16, "major": false }
+    {
+      "name": "Belgian pyramid",
+      "group": true,
+      "children": [
+        { "name": "Pro League", "gTier": 1, "teams": 16, "major": true },
+        { "name": "Challenger Pro League", "gTier": 2, "teams": 16, "major": false },
+        { "name": "Nationale 1", "gTier": 3, "teams": 16, "major": false }
+      ]
+    }
   ]
 }
