@@ -2,8 +2,10 @@
   "country": "フランス",
   "flag": "🇫🇷",
   "leagues": [
-    { "name": "Ligue 1", "tier": 1, "teams": 18 },
-    { "name": "Ligue 2", "tier": 2, "teams": 18 },
-    { "name": "Championnat National", "tier": 3, "teams": 18 }
+    { "name": "Ligue 1", "tier": 1, "teams": 18, "major": true },
+    { "name": "Ligue 2", "tier": 2, "teams": 18, "major": false },
+    { "name": "Championnat National", "tier": 3, "teams": 18, "major": false },
+    { "name": "National 2", "tier": 4, "teams": 48, "major": false },
+    { "name": "National 3", "tier": 5, "teams": 154, "major": false }
   ]
 }
