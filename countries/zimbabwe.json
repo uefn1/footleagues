@@ -1,0 +1,7 @@
+{
+  "country": "ジンバブエ",
+  "flag": "🇿🇼",
+  "leagues": [{ "name": "ZIFA", "group": true, "children": [
+    { "name": "Premier Soccer League", "gTier": 1, "teams": 18, "major": true }
+  ] }]
+}
