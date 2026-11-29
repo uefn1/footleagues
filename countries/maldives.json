@@ -1,0 +1,7 @@
+{
+  "country": "モルディブ",
+  "flag": "🇲🇻",
+  "leagues": [{ "name": "FAM", "group": true, "children": [
+    { "name": "Dhivehi Premier League", "gTier": 1, "teams": 8, "major": true }
+  ] }]
+}
