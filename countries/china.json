@@ -20,6 +20,16 @@
       ]
     },
     {
+      "name": "年齢制限 U21 / U19 / U17",
+      "group": true,
+      "children": [
+        { "name": "中国U21联赛", "gTier": 1, "teams": 16, "major": true },
+        { "name": "中国U19联赛", "gTier": 1, "teams": 16, "major": true },
+        { "name": "中国U17联赛", "gTier": 1, "teams": 16, "major": false },
+        { "name": "全国青少年足球联赛 U15 / U13", "nTier": true, "teams": 64, "major": false }
+      ]
+    },
+    {
       "name": "カップ戦",
       "group": true,
       "children": [
