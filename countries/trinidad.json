@@ -1,0 +1,7 @@
+{
+  "country": "トリニダード・トバゴ",
+  "flag": "🇹🇹",
+  "leagues": [{ "name": "TTFA", "group": true, "children": [
+    { "name": "TT Premier Football League", "gTier": 1, "teams": 12, "major": true }
+  ] }]
+}
