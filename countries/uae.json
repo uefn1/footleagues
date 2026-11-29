@@ -3,11 +3,30 @@
   "flag": "🇦🇪",
   "leagues": [
     {
-      "name": "UAE FA",
+      "name": "全国リーグ",
       "group": true,
       "children": [
         { "name": "UAE Pro League", "gTier": 1, "teams": 14, "major": true },
-        { "name": "First Division League", "gTier": 2, "teams": 15, "major": false }
+        { "name": "First Division League", "gTier": 2, "teams": 15, "major": false },
+        { "name": "Second Division League", "gTier": 3, "teams": 12, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "UAE President's Cup", "nTier": true, "teams": 16, "major": true },
+        { "name": "UAE League Cup", "nTier": true, "teams": 14, "major": false },
+        { "name": "UAE Super Cup", "nTier": true, "teams": 2, "major": false }
+      ]
+    }
+  ],
+  "womenLeagues": [
+    {
+      "name": "女子",
+      "group": true,
+      "children": [
+        { "name": "UAE Women's Football League", "gTier": 1, "teams": 8, "major": true }
       ]
     }
   ]
