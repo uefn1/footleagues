@@ -1,0 +1,7 @@
+{
+  "country": "シエラレオネ",
+  "flag": "🇸🇱",
+  "leagues": [{ "name": "SLFA", "group": true, "children": [
+    { "name": "Premier League", "gTier": 1, "teams": 18, "major": true }
+  ] }]
+}
