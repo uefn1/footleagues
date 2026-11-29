@@ -1,0 +1,7 @@
+{
+  "country": "チャド",
+  "flag": "🇹🇩",
+  "leagues": [{ "name": "FTFA", "group": true, "children": [
+    { "name": "Premier League", "gTier": 1, "teams": 12, "major": true }
+  ] }]
+}
