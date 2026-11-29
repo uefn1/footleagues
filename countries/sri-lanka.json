@@ -1,0 +1,7 @@
+{
+  "country": "スリランカ",
+  "flag": "🇱🇰",
+  "leagues": [{ "name": "FFSL", "group": true, "children": [
+    { "name": "Super League", "gTier": 1, "teams": 10, "major": true }
+  ] }]
+}
