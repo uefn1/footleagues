@@ -1,0 +1,7 @@
+{
+  "country": "ネパール",
+  "flag": "🇳🇵",
+  "leagues": [{ "name": "ANFA", "group": true, "children": [
+    { "name": "Martyr's Memorial A Division", "gTier": 1, "teams": 14, "major": true }
+  ] }]
+}
