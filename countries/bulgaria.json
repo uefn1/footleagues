@@ -1,0 +1,14 @@
+{
+  "country": "ブルガリア",
+  "flag": "🇧🇬",
+  "leagues": [
+    {
+      "name": "BFU",
+      "group": true,
+      "children": [
+        { "name": "efbet League", "gTier": 1, "teams": 16, "major": true },
+        { "name": "Second League", "gTier": 2, "teams": 18, "major": false }
+      ]
+    }
+  ]
+}
