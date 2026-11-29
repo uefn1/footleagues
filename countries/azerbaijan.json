@@ -1,0 +1,8 @@
+{
+  "country": "アゼルバイジャン",
+  "flag": "🇦🇿",
+  "leagues": [{ "name": "AFFA", "group": true, "children": [
+    { "name": "Premyer Liqa", "gTier": 1, "teams": 10, "major": true },
+    { "name": "First Division", "gTier": 2, "teams": 10, "major": false }
+  ] }]
+}
