@@ -1,0 +1,7 @@
+{
+  "country": "ザンビア",
+  "flag": "🇿🇲",
+  "leagues": [{ "name": "FAZ", "group": true, "children": [
+    { "name": "Super League", "gTier": 1, "teams": 18, "major": true }
+  ] }]
+}
