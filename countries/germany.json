@@ -2,8 +2,13 @@
   "country": "ドイツ",
   "flag": "🇩🇪",
   "leagues": [
-    { "name": "Bundesliga", "tier": 1, "teams": 18 },
-    { "name": "2. Bundesliga", "tier": 2, "teams": 18 },
-    { "name": "3. Liga", "tier": 3, "teams": 20 }
+    { "name": "Bundesliga", "tier": 1, "teams": 18, "major": true },
+    { "name": "2. Bundesliga", "tier": 2, "teams": 18, "major": false },
+    { "name": "3. Liga", "tier": 3, "teams": 20, "major": false },
+    { "name": "Regionalliga Nord", "tier": 4, "teams": 18, "major": false },
+    { "name": "Regionalliga Nordost", "tier": 4, "teams": 18, "major": false },
+    { "name": "Regionalliga West", "tier": 4, "teams": 18, "major": false },
+    { "name": "Regionalliga Südwest", "tier": 4, "teams": 18, "major": false },
+    { "name": "Regionalliga Bayern", "tier": 4, "teams": 18, "major": false }
   ]
 }
