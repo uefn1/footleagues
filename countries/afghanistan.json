@@ -1,0 +1,7 @@
+{
+  "country": "アフガニスタン",
+  "flag": "🇦🇫",
+  "leagues": [{ "name": "AFF", "group": true, "children": [
+    { "name": "Afghan Premier League", "gTier": 1, "teams": 8, "major": true }
+  ] }]
+}
