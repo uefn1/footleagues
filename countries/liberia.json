@@ -1,0 +1,7 @@
+{
+  "country": "リベリア",
+  "flag": "🇱🇷",
+  "leagues": [{ "name": "LFA", "group": true, "children": [
+    { "name": "First Division", "gTier": 1, "teams": 14, "major": true }
+  ] }]
+}
