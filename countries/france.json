@@ -44,5 +44,23 @@
         { "name": "Coupe de la Ligue（廃止）", "nTier": true, "teams": 0, "major": false }
       ]
     }
+  ],
+  "womenLeagues": [
+    {
+      "name": "D1 / D2 Arkema",
+      "group": true,
+      "children": [
+        { "name": "Première Ligue（D1 Arkema）", "gTier": 1, "teams": 12, "major": true },
+        { "name": "Seconde Ligue", "gTier": 2, "teams": 12, "major": false },
+        { "name": "Division 3 Féminine", "gTier": 3, "teams": 24, "major": false }
+      ]
+    },
+    {
+      "name": "カップ戦",
+      "group": true,
+      "children": [
+        { "name": "Coupe de France Féminine", "nTier": true, "teams": 300, "major": true }
+      ]
+    }
   ]
 }
